@@ -1,17 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-11-27T18:58:12.144011+00:00",
+  "updatedAt": "2026-11-28T17:31:52.012932+00:00",
   "snapshots": [
-    {
-      "date": "2026-11-21",
-      "vins": [
-        "7JDE23KLXSG000680",
-        "7JDE23VK5SG000718",
-        "7JDE23VL5SG000517",
-        "7JDEV3KK8SG006296",
-        "7JDEV3VK9SG010031"
-      ]
-    },
     {
       "date": "2026-11-22",
       "vins": [
@@ -67,6 +57,15 @@
         "7JDEV3KK8SG006296",
         "7JDEV3VK9SG010031"
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "vins": [
+        "7JDE23KLXSG000680",
+        "7JDE23VK5SG000718",
+        "7JDEV3KK8SG006296",
+        "7JDEV3VK9SG010031"
+      ]
     }
   ],
   "vehicles": {
@@ -80,8 +79,8 @@
         "trim": "Twin Motor Performance Ultra",
         "price": 58750,
         "mileage": 5645,
-        "exteriorColor": "Silver",
-        "interiorColor": "Black",
+        "exteriorColor": "Silver Dawn Metallic",
+        "interiorColor": "Charcoal",
         "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -90,7 +89,7 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98004",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
@@ -102,12 +101,6 @@
         "firstSeenDate": "2026-09-08"
       },
       "observations": [
-        {
-          "date": "2026-11-21",
-          "price": 60400,
-          "mileage": 5645,
-          "dealer": "Volvo Cars Bellevue"
-        },
         {
           "date": "2026-11-22",
           "price": 60400,
@@ -140,6 +133,12 @@
         },
         {
           "date": "2026-11-27",
+          "price": 58750,
+          "mileage": 5645,
+          "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-11-28",
           "price": 58750,
           "mileage": 5645,
           "dealer": "Volvo Cars Bellevue"
@@ -179,12 +178,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-21",
-          "price": 57388,
-          "mileage": 25698,
-          "dealer": "Volvo Cars Bellevue"
-        },
-        {
           "date": "2026-11-22",
           "price": 57388,
           "mileage": 25698,
@@ -216,6 +209,12 @@
         },
         {
           "date": "2026-11-27",
+          "price": 57388,
+          "mileage": 25698,
+          "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-11-28",
           "price": 57388,
           "mileage": 25698,
           "dealer": "Volvo Cars Bellevue"
@@ -254,12 +253,6 @@
         "firstSeenDate": "2026-10-14"
       },
       "observations": [
-        {
-          "date": "2026-11-21",
-          "price": 60425,
-          "mileage": 3300,
-          "dealer": "Volvo Cars Bellevue"
-        },
         {
           "date": "2026-11-22",
           "price": 60625,
@@ -307,12 +300,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-21",
-          "price": 82140,
-          "mileage": 78,
-          "dealer": "Volvo Cars Tacoma"
-        },
-        {
           "date": "2026-11-22",
           "price": 82140,
           "mileage": 78,
@@ -347,6 +334,12 @@
           "price": 82140,
           "mileage": 78,
           "dealer": "Volvo Cars Tacoma"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 82140,
+          "mileage": 78,
+          "dealer": "Volvo Cars Tacoma"
         }
       ]
     },
@@ -360,8 +353,8 @@
         "trim": "Twin Motor Plus",
         "price": 59575,
         "mileage": 19063,
-        "exteriorColor": "Blue",
-        "interiorColor": "Tan",
+        "exteriorColor": "Denim Blue Metallic",
+        "interiorColor": "Cardamom",
         "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -370,7 +363,7 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98004",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
@@ -382,12 +375,6 @@
         "firstSeenDate": "2026-11-13"
       },
       "observations": [
-        {
-          "date": "2026-11-21",
-          "price": 61234,
-          "mileage": 19063,
-          "dealer": "Volvo Cars Bellevue"
-        },
         {
           "date": "2026-11-22",
           "price": 61234,
@@ -420,6 +407,12 @@
         },
         {
           "date": "2026-11-27",
+          "price": 59575,
+          "mileage": 19063,
+          "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-11-28",
           "price": 59575,
           "mileage": 19063,
           "dealer": "Volvo Cars Bellevue"
