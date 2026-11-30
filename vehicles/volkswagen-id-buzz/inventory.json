@@ -504,5 +504,10 @@
       "isNew": false,
       "firstSeenDate": "2026-11-25"
     }
-  ]
+  ],
+  "refreshWarning": {
+    "date": "2026-11-30",
+    "code": "implausible-result",
+    "message": "The latest refresh returned only 5 listings, fewer than the 8 expected from the prior snapshot. Inventory may be temporarily low; the last successful snapshot is shown."
+  }
 }
