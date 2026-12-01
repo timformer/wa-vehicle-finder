@@ -1,67 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-11-29T17:50:29.172442+00:00",
+  "updatedAt": "2026-12-01T09:58:35.131531+00:00",
   "snapshots": [
-    {
-      "date": "2026-11-23",
-      "vins": [
-        "5NMMADTB0TH046547",
-        "5NMMADTB1SH026175",
-        "5NMMADTB1SH031750",
-        "5NMMADTB2SH031708",
-        "5NMMADTB2TH045223",
-        "5NMMADTB4SH031810",
-        "5NMMADTB9SH031799",
-        "5NMMADTB9SH032273",
-        "5NMMBDTB5TH043494",
-        "5NMMCDTC0RH013401",
-        "5NMMCDTC1SH024199",
-        "5NMMCDTC2SH027757",
-        "5NMMCDTC3RH006104",
-        "5NMMCDTC5SH025114",
-        "5NMMCDTC8SH027584",
-        "5NMMCDTC9SH019381",
-        "5NMMCDTCXSH030826",
-        "5NMMCET10RH001656",
-        "5NMMCET11RH002265",
-        "5NMMCET17RH001315",
-        "5NMMCET18SH004472",
-        "5NMMEDTC0TH038722",
-        "5NMMEDTC6TH045061",
-        "5NMMEDTC7TH042895",
-        "5NMMEDTC8TH047166",
-        "5NMMEDTCXTH041661",
-        "KMUMADTB0NU026260",
-        "KMUMADTB0SU207127",
-        "KMUMADTB0TU249069",
-        "KMUMADTB1SU216404",
-        "KMUMADTB1TU249047",
-        "KMUMADTB2NU051791",
-        "KMUMADTB3SU203640",
-        "KMUMADTB3TU230113",
-        "KMUMADTB4PU088991",
-        "KMUMADTB4SU207180",
-        "KMUMADTB5PU093472",
-        "KMUMADTB5SU180197",
-        "KMUMADTB6SU200120",
-        "KMUMADTB7NU058946",
-        "KMUMADTB8SU222040",
-        "KMUMADTB9SU199092",
-        "KMUMADTB9SU212259",
-        "KMUMADTB9SU216456",
-        "KMUMADTB9TU251922",
-        "KMUMADTBXTU251928",
-        "KMUMCDTC3SU199849",
-        "KMUMCDTC7NU012598",
-        "KMUMCDTCXNU037057",
-        "KMUMDDTC2TU251793",
-        "KMUMEDTC0TU252292",
-        "KMUMEDTC1TU242337",
-        "KMUMEDTC5TU251784",
-        "KMUMEDTC9TU249357",
-        "KMUMEDTC9TU251965"
-      ]
-    },
     {
       "date": "2026-11-25",
       "vins": [
@@ -236,49 +176,66 @@
         "KMUMEDTC9TU249357",
         "KMUMEDTC9TU251965"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "vins": [
+        "5NMMADTB0TH046547",
+        "5NMMADTB1SH026175",
+        "5NMMADTB1SH031750",
+        "5NMMADTB2SH031708",
+        "5NMMADTB2TH045223",
+        "5NMMADTB4SH031810",
+        "5NMMADTB7RH000657",
+        "5NMMADTB9SH031799",
+        "5NMMADTB9SH032273",
+        "5NMMBDTB5TH043494",
+        "5NMMCDTC0RH013401",
+        "5NMMCDTC1SH024199",
+        "5NMMCDTC2SH027757",
+        "5NMMCDTC3RH006104",
+        "5NMMCDTC5SH025114",
+        "5NMMCDTC8SH027584",
+        "5NMMCDTC9SH019381",
+        "5NMMCDTCXSH030826",
+        "5NMMCET10RH001656",
+        "5NMMCET17RH001315",
+        "5NMMCET18SH004472",
+        "5NMMEDTC0TH038722",
+        "5NMMEDTC6TH045061",
+        "5NMMEDTC7TH042895",
+        "5NMMEDTC8TH047166",
+        "5NMMEDTCXTH041661",
+        "KMUMADTB0NU026260",
+        "KMUMADTB0SU207127",
+        "KMUMADTB0TU249069",
+        "KMUMADTB1SU216404",
+        "KMUMADTB1TU249047",
+        "KMUMADTB2NU051791",
+        "KMUMADTB3SU203640",
+        "KMUMADTB3TU230113",
+        "KMUMADTB4SU207180",
+        "KMUMADTB5PU093472",
+        "KMUMADTB5SU180197",
+        "KMUMADTB6SU200120",
+        "KMUMADTB7NU058946",
+        "KMUMADTB8SU222040",
+        "KMUMADTB9SU216456",
+        "KMUMADTB9TU251922",
+        "KMUMADTBXTU251928",
+        "KMUMCDTC3SU199849",
+        "KMUMCDTC7NU012598",
+        "KMUMCDTCXNU037057",
+        "KMUMDDTC2TU251793",
+        "KMUMEDTC0TU252292",
+        "KMUMEDTC1TU242337",
+        "KMUMEDTC5TU251784",
+        "KMUMEDTC9TU249357",
+        "KMUMEDTC9TU251965"
+      ]
     }
   ],
   "vehicles": {
-    "KMUMADTB9SU212259": {
-      "lastKnown": {
-        "id": "kmumadtb9su212259",
-        "vin": "KMUMADTB9SU212259",
-        "year": 2025,
-        "make": "Genesis",
-        "model": "GV70",
-        "trim": "2.5T",
-        "price": 28998,
-        "mileage": 38853,
-        "exteriorColor": "Gray",
-        "interiorColor": "Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Gasoline",
-        "dealer": "CarMax - Lynnwood",
-        "officialBrandDealer": false,
-        "city": "Lynnwood",
-        "state": "WA",
-        "zip": "98036",
-        "cpo": false,
-        "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Rental Use",
-        "image": "https://retail.photos.vin/KMUMADTB9SU212259-1.jpg",
-        "photoCount": 30,
-        "url": "https://www.carmax.com/car/29118330",
-        "listedAt": "2026-09-13 01:10:28",
-        "firstSeenDate": "2026-10-02"
-      },
-      "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 28998,
-          "mileage": 38853,
-          "dealer": "CarMax - Lynnwood"
-        }
-      ]
-    },
     "5NMMADTB1SH026175": {
       "lastKnown": {
         "id": "5nmmadtb1sh026175",
@@ -312,12 +269,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 27998,
-          "mileage": 39977,
-          "dealer": "CarMax Lynnwood"
-        },
-        {
           "date": "2026-11-25",
           "price": 27998,
           "mileage": 39977,
@@ -331,6 +282,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 27998,
+          "mileage": 39977,
+          "dealer": "CarMax Lynnwood"
+        },
+        {
+          "date": "2026-12-01",
           "price": 27998,
           "mileage": 39977,
           "dealer": "CarMax Lynnwood"
@@ -370,12 +327,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 31998,
-          "mileage": 28584,
-          "dealer": "CarMax Spokane"
-        },
-        {
           "date": "2026-11-25",
           "price": 31998,
           "mileage": 28584,
@@ -389,6 +340,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 31998,
+          "mileage": 28584,
+          "dealer": "CarMax Spokane"
+        },
+        {
+          "date": "2026-12-01",
           "price": 31998,
           "mileage": 28584,
           "dealer": "CarMax Spokane"
@@ -406,7 +363,7 @@
         "price": 39991,
         "mileage": 21794,
         "exteriorColor": "Vik Black",
-        "interiorColor": "Obsidian Black",
+        "interiorColor": "Black/Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
@@ -417,9 +374,9 @@
         "zip": "98036",
         "cpo": false,
         "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Corporate Fleet",
+        "accidentFree": false,
+        "accidentCount": 1,
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/5NMMCDTC3RH006104-1.jpg",
         "photoCount": 73,
         "url": "https://pierreauto.com/used/Genesis/2024-Genesis-GV70-b8408ca2ac184067335a66be63e169aa.htm",
@@ -427,12 +384,6 @@
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 40191,
-          "mileage": 21794,
-          "dealer": "Pierre Ford Lincoln of Lynnwood"
-        },
         {
           "date": "2026-11-25",
           "price": 40191,
@@ -450,6 +401,12 @@
           "price": 39991,
           "mileage": 21794,
           "dealer": "Pierre Ford Lincoln of Lynnwood"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 39991,
+          "mileage": 21794,
+          "dealer": "Pierre Ford Lincoln of Lynnwood"
         }
       ]
     },
@@ -463,7 +420,7 @@
         "trim": "2.5T",
         "price": 28802,
         "mileage": 38564,
-        "exteriorColor": "Barossa Burgundy",
+        "exteriorColor": "Burgundy",
         "interiorColor": "Beige",
         "seats": 5,
         "drivetrain": "AWD",
@@ -477,7 +434,7 @@
         "oneOwner": false,
         "accidentFree": false,
         "accidentCount": 1,
-        "usageType": "Corporate Fleet",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/KMUMADTB2NU051791-1.jpg",
         "photoCount": 78,
         "url": "https://pierreauto.com/used/Genesis/2022-Genesis-GV70-4fc67113ac1828b62a7f52c8e9dcb2d5.htm",
@@ -485,12 +442,6 @@
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 29002,
-          "mileage": 38564,
-          "dealer": "Pierre Ford Lincoln of Lynnwood"
-        },
         {
           "date": "2026-11-25",
           "price": 29002,
@@ -505,6 +456,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 28802,
+          "mileage": 38564,
+          "dealer": "Pierre Ford Lincoln of Lynnwood"
+        },
+        {
+          "date": "2026-12-01",
           "price": 28802,
           "mileage": 38564,
           "dealer": "Pierre Ford Lincoln of Lynnwood"
@@ -531,24 +488,18 @@
         "city": "Kirkland",
         "state": "WA",
         "zip": "98034",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/5NMMCDTC1SH024199-1.jpg",
         "photoCount": 109,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2025-Genesis-GV70-4f1c84e3ac183ebb689d7c6d956f9d83.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2025-genesis-gv70-35t-sport/122871992/",
         "listedAt": "2026-07-11 07:00:00",
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 49995,
-          "mileage": 7273,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 49995,
@@ -566,6 +517,12 @@
           "price": 49195,
           "mileage": 7273,
           "dealer": "Genesis of Kirkland"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 49195,
+          "mileage": 7273,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -580,7 +537,7 @@
         "price": 50195,
         "mileage": 5604,
         "exteriorColor": "Mauna Red",
-        "interiorColor": "Obsidian Black",
+        "interiorColor": "Black/Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
@@ -589,24 +546,18 @@
         "city": "Kirkland",
         "state": "WA",
         "zip": "98034",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/5NMMCDTC2SH027757-1.jpg",
         "photoCount": 115,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2025-Genesis-GV70-eb1153f5ac183eeaa4084aa0f0323fc2.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2025-genesis-gv70-35t-sport-advanced/116874368/",
         "listedAt": "2025-12-04 15:00:14",
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 50995,
-          "mileage": 5604,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 50995,
@@ -624,6 +575,12 @@
           "price": 50195,
           "mileage": 5604,
           "dealer": "Genesis of Kirkland"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 50195,
+          "mileage": 5604,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -635,7 +592,7 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "3.5T Sport",
-        "price": 52995,
+        "price": 49195,
         "mileage": 21591,
         "exteriorColor": "Savile Silver",
         "interiorColor": "Black/Black",
@@ -654,17 +611,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/5NMMCDTC5SH025114-1.jpg",
         "photoCount": 115,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2025-Genesis-GV70-45d271a2ac184d1de9bca12d9b4940af.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2025-genesis-gv70-35t-sport-advanced/116874341/",
         "listedAt": "2026-01-28 15:00:14",
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 49195,
-          "mileage": 21591,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 49195,
@@ -682,6 +633,12 @@
           "price": 52995,
           "mileage": 21591,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 49195,
+          "mileage": 21591,
+          "dealer": "Hyundai of Everett"
         }
       ]
     },
@@ -696,7 +653,7 @@
         "price": 51195,
         "mileage": 5681,
         "exteriorColor": "Mauna Red",
-        "interiorColor": "Obsidian Black",
+        "interiorColor": "Black/Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
@@ -705,24 +662,18 @@
         "city": "Kirkland",
         "state": "WA",
         "zip": "98034",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/5NMMCDTC8SH027584-1.jpg",
         "photoCount": 114,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2025-Genesis-GV70-df9e3ea3ac183015ccecacdb32b259ec.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2025-genesis-gv70-35t-sport-advanced/116874494/",
         "listedAt": "2026-01-09 15:00:14",
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 51495,
-          "mileage": 5681,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 51495,
@@ -740,6 +691,12 @@
           "price": 51195,
           "mileage": 5681,
           "dealer": "Genesis of Kirkland"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 51195,
+          "mileage": 5681,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -751,18 +708,18 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "3.5T Sport",
-        "price": 61995,
+        "price": 55195,
         "mileage": 6102,
         "exteriorColor": "Vik Black",
         "interiorColor": "Black/Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -770,17 +727,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/5NMMCDTCXSH030826-1.jpg",
         "photoCount": 118,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2025-Genesis-GV70-891a03e9ac1829183c4ab8fd8a4aaff4.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2025-genesis-gv70-35t-sport-prestige/116874497/",
         "listedAt": "2026-01-09 15:00:14",
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 55495,
-          "mileage": 6102,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 55495,
@@ -798,6 +749,12 @@
           "price": 61995,
           "mileage": 6102,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 55195,
+          "mileage": 6102,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -809,7 +766,7 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "2.5T",
-        "price": 25995,
+        "price": 26195,
         "mileage": 87305,
         "exteriorColor": "Savile Silver",
         "interiorColor": "Brown",
@@ -828,17 +785,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/KMUMADTB0NU026260-1.jpg",
         "photoCount": 79,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2022-Genesis-GV70-71747e67ac181c46cdfd0dfef679c984.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2022-genesis-gv70-25t/123137759/",
         "listedAt": "2026-07-17 15:00:28",
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 27595,
-          "mileage": 87305,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 27595,
@@ -856,6 +807,12 @@
           "price": 25995,
           "mileage": 87305,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 26195,
+          "mileage": 87305,
+          "dealer": "Hyundai of Everett"
         }
       ]
     },
@@ -867,18 +824,18 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "3.5T Sport",
-        "price": 50995,
+        "price": 48195,
         "mileage": 4539,
         "exteriorColor": "Makalu Gray",
         "interiorColor": "Black/Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -886,17 +843,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/KMUMCDTC3SU199849-1.jpg",
         "photoCount": 115,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2025-Genesis-GV70-c41cf044ac181cdd372de4aae049a482.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2025-genesis-gv70-35t-sport/107062570/",
         "listedAt": "2025-07-01 07:00:00",
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 48995,
-          "mileage": 4539,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 48995,
@@ -914,6 +865,12 @@
           "price": 50995,
           "mileage": 4539,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 48195,
+          "mileage": 4539,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -950,12 +907,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 50888,
-          "mileage": 9307,
-          "dealer": "Titus-Will Ford"
-        },
-        {
           "date": "2026-11-25",
           "price": 50079,
           "mileage": 9307,
@@ -969,6 +920,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 50079,
+          "mileage": 9307,
+          "dealer": "Titus-Will Toyota"
+        },
+        {
+          "date": "2026-12-01",
           "price": 50079,
           "mileage": 9307,
           "dealer": "Titus-Will Toyota"
@@ -1008,12 +965,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 30593,
-          "mileage": 42078,
-          "dealer": "Tituswillmartinway Vinsolutions Only Used"
-        },
-        {
           "date": "2026-11-25",
           "price": 30393,
           "mileage": 42078,
@@ -1027,6 +978,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 29940,
+          "mileage": 42078,
+          "dealer": "Tituswillmartinway Vinsolutions Only Used"
+        },
+        {
+          "date": "2026-12-01",
           "price": 29940,
           "mileage": 42078,
           "dealer": "Tituswillmartinway Vinsolutions Only Used"
@@ -1066,12 +1023,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 26998,
-          "mileage": 48766,
-          "dealer": "CarMax Tulalip"
-        },
-        {
           "date": "2026-11-25",
           "price": 26998,
           "mileage": 48766,
@@ -1085,6 +1036,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 26998,
+          "mileage": 48766,
+          "dealer": "CarMax Tulalip"
+        },
+        {
+          "date": "2026-12-01",
           "price": 26998,
           "mileage": 48766,
           "dealer": "CarMax Tulalip"
@@ -1115,7 +1072,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Corporate Fleet",
+        "usageType": "Rental Use",
         "image": "https://retail.photos.vin/KMUMADTB4SU207180-1.jpg",
         "photoCount": 59,
         "url": "https://www.carmax.com/car/29032415",
@@ -1123,12 +1080,6 @@
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 27998,
-          "mileage": 42471,
-          "dealer": "CarMax Tulalip"
-        },
         {
           "date": "2026-11-25",
           "price": 27998,
@@ -1146,6 +1097,12 @@
           "price": 27998,
           "mileage": 42471,
           "dealer": "CarMax Tulalip"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 27998,
+          "mileage": 42471,
+          "dealer": "CarMax Tulalip"
         }
       ]
     },
@@ -1159,8 +1116,8 @@
         "trim": "2.5T",
         "price": 29700,
         "mileage": 38614,
-        "exteriorColor": "Makalu Gray",
-        "interiorColor": "Black/Black",
+        "exteriorColor": "Gray",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
@@ -1182,12 +1139,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 29000,
-          "mileage": 38614,
-          "dealer": "Go Kia Tacoma"
-        },
-        {
           "date": "2026-11-25",
           "price": 29000,
           "mileage": 38614,
@@ -1201,6 +1152,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 29700,
+          "mileage": 38614,
+          "dealer": "Go Kia Tacoma"
+        },
+        {
+          "date": "2026-12-01",
           "price": 29700,
           "mileage": 38614,
           "dealer": "Go Kia Tacoma"
@@ -1229,8 +1186,8 @@
         "zip": "98057",
         "cpo": false,
         "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
+        "accidentFree": false,
+        "accidentCount": 1,
         "usageType": "Rental Use",
         "image": "https://retail.photos.vin/5NMMADTB4SH031810-1.jpg",
         "photoCount": 58,
@@ -1239,12 +1196,6 @@
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 28998,
-          "mileage": 38284,
-          "dealer": "CarMax Renton"
-        },
         {
           "date": "2026-11-25",
           "price": 28998,
@@ -1262,6 +1213,12 @@
           "price": 28998,
           "mileage": 38284,
           "dealer": "CarMax Renton"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 28998,
+          "mileage": 38284,
+          "dealer": "CarMax Renton"
         }
       ]
     },
@@ -1273,10 +1230,10 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "2.5T",
-        "price": 28844,
+        "price": 28444,
         "mileage": 33890,
         "exteriorColor": "Gray",
-        "interiorColor": "Black/Black",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
@@ -1292,17 +1249,11 @@
         "usageType": "Rental Use",
         "image": "https://retail.photos.vin/KMUMADTB1SU216404-1.jpg",
         "photoCount": 34,
-        "url": "https://www.auburnchevrolet.com/inventory/used-2025-genesis-gv70-2-5t-awd-4d-sport-utility-kmumadtb1su216404/",
+        "url": "https://www.enumclawchryslerjeepdodge.net/used-Enumclaw-2025-Genesis-GV70-25T-KMUMADTB1SU216404",
         "listedAt": "2026-09-24 15:24:47",
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 28644,
-          "mileage": 33890,
-          "dealer": "Auburn Chevrolet"
-        },
         {
           "date": "2026-11-25",
           "price": 28644,
@@ -1318,6 +1269,12 @@
         {
           "date": "2026-11-29",
           "price": 28844,
+          "mileage": 33890,
+          "dealer": "Auburn Chevrolet"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 28444,
           "mileage": 33890,
           "dealer": "Auburn Chevrolet"
         }
@@ -1355,12 +1312,6 @@
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 35950,
-          "mileage": 35409,
-          "dealer": "By Design Auto Group"
-        },
         {
           "date": "2026-11-25",
           "price": 35950,
@@ -1408,12 +1359,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 47995,
-          "mileage": 6850,
-          "dealer": "Doug's Hyundai"
-        },
-        {
           "date": "2026-11-25",
           "price": 47995,
           "mileage": 6850,
@@ -1427,6 +1372,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 47995,
+          "mileage": 6850,
+          "dealer": "Doug's Hyundai"
+        },
+        {
+          "date": "2026-12-01",
           "price": 47995,
           "mileage": 6850,
           "dealer": "Doug's Hyundai"
@@ -1466,12 +1417,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 27800,
-          "mileage": 42061,
-          "dealer": "Go Kia Tacoma"
-        },
-        {
           "date": "2026-11-25",
           "price": 27800,
           "mileage": 42061,
@@ -1485,6 +1430,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 28000,
+          "mileage": 42061,
+          "dealer": "Go Kia Tacoma"
+        },
+        {
+          "date": "2026-12-01",
           "price": 28000,
           "mileage": 42061,
           "dealer": "Go Kia Tacoma"
@@ -1524,12 +1475,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 28500,
-          "mileage": 43910,
-          "dealer": "Go Kia Tacoma"
-        },
-        {
           "date": "2026-11-25",
           "price": 28500,
           "mileage": 43910,
@@ -1546,6 +1491,12 @@
           "price": 28700,
           "mileage": 43910,
           "dealer": "Go Kia Tacoma"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 28700,
+          "mileage": 43910,
+          "dealer": "Go Kia Tacoma"
         }
       ]
     },
@@ -1557,18 +1508,18 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "2.5T Select",
-        "price": 40995,
+        "price": 41195,
         "mileage": 5278,
-        "exteriorColor": "Uyuni White",
-        "interiorColor": "Vanilla Beige/Black",
+        "exteriorColor": "White",
+        "interiorColor": "White",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -1581,12 +1532,6 @@
         "firstSeenDate": "2026-10-10"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 42995,
-          "mileage": 5278,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 42995,
@@ -1604,6 +1549,12 @@
           "price": 40995,
           "mileage": 5278,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 41195,
+          "mileage": 5278,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -1616,7 +1567,7 @@
         "model": "GV70",
         "trim": "Advanced",
         "price": 36995,
-        "mileage": 43131,
+        "mileage": 43182,
         "exteriorColor": "Vik Black",
         "interiorColor": "Black",
         "seats": 5,
@@ -1640,12 +1591,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 37995,
-          "mileage": 43127,
-          "dealer": "Hyundai of Everett"
-        },
-        {
           "date": "2026-11-25",
           "price": 37995,
           "mileage": 43131,
@@ -1661,6 +1606,12 @@
           "date": "2026-11-29",
           "price": 36995,
           "mileage": 43131,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 36995,
+          "mileage": 43182,
           "dealer": "Hyundai of Everett"
         }
       ]
@@ -1698,12 +1649,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 34995,
-          "mileage": 28849,
-          "dealer": "Hyundai of Everett"
-        },
-        {
           "date": "2026-11-25",
           "price": 34995,
           "mileage": 28849,
@@ -1717,6 +1662,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 34295,
+          "mileage": 28849,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
           "price": 34295,
           "mileage": 28849,
           "dealer": "Hyundai of Everett"
@@ -1731,18 +1682,18 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "3.5T Sport Prestige",
-        "price": 61995,
+        "price": 62195,
         "mileage": 3865,
         "exteriorColor": "Vik Black",
         "interiorColor": "Sevilla Red/Obsidian Blk",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -1750,17 +1701,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/5NMMEDTC7TH042895-1.jpg",
         "photoCount": 115,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2026-Genesis-GV70-656ac547ac18224eefc6e7de6bf008c4.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2026-genesis-gv70-35t-sport-prestige/126983983/",
         "listedAt": "2026-10-06 15:00:14",
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 62495,
-          "mileage": 3865,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 62495,
@@ -1778,6 +1723,12 @@
           "price": 61995,
           "mileage": 3865,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 62195,
+          "mileage": 3865,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -1789,18 +1740,18 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "3.5T Sport Prestige",
-        "price": 61995,
+        "price": 62195,
         "mileage": 3300,
         "exteriorColor": "Uyuni White",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -1808,17 +1759,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/KMUMEDTC1TU242337-1.jpg",
         "photoCount": 115,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2026-Genesis-GV70-656ac305ac1855aa99cc24c3f9e9a8db.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2026-genesis-gv70-35t-sport-prestige/126983985/",
         "listedAt": "2026-10-06 15:00:14",
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 62995,
-          "mileage": 3300,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 62995,
@@ -1836,6 +1781,12 @@
           "price": 61995,
           "mileage": 3300,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 62195,
+          "mileage": 3300,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -1854,11 +1805,11 @@
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -1871,12 +1822,6 @@
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 63795,
-          "mileage": 4896,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 63795,
@@ -1894,6 +1839,12 @@
           "price": 62995,
           "mileage": 4896,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 62995,
+          "mileage": 4896,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -1924,17 +1875,11 @@
         "usageType": "Rental Use",
         "image": "https://retail.photos.vin/5NMMADTB2TH045223-1.jpg",
         "photoCount": 61,
-        "url": "https://www.kendallautogroup.com/inventory/used-2026-genesis-gv70-2-5t-awd-4d-sport-utility-5nmmadtb2th045223/",
+        "url": "https://www.kendallsubarumarysville.com/inventory/used-2026-genesis-gv70-2-5t-awd-4d-sport-utility-5nmmadtb2th045223/",
         "listedAt": "2026-10-21 07:00:00",
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 36971,
-          "mileage": 27904,
-          "dealer": "Kendall Subaru of Marysville"
-        },
         {
           "date": "2026-11-25",
           "price": 36971,
@@ -1949,6 +1894,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 36971,
+          "mileage": 27904,
+          "dealer": "Kendall Subaru of Marysville"
+        },
+        {
+          "date": "2026-12-01",
           "price": 36971,
           "mileage": 27904,
           "dealer": "Kendall Subaru of Marysville"
@@ -1988,12 +1939,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 27888,
-          "mileage": 40535,
-          "dealer": "Toyota of Olympia"
-        },
-        {
           "date": "2026-11-25",
           "price": 27888,
           "mileage": 40535,
@@ -2007,6 +1952,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 27888,
+          "mileage": 40535,
+          "dealer": "Toyota of Olympia"
+        },
+        {
+          "date": "2026-12-01",
           "price": 27888,
           "mileage": 40535,
           "dealer": "Toyota of Olympia"
@@ -2046,12 +1997,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 53199,
-          "mileage": 8915,
-          "dealer": "Lee Johnson Hyundai of Everett"
-        },
-        {
           "date": "2026-11-25",
           "price": 53199,
           "mileage": 8915,
@@ -2065,6 +2010,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 55185,
+          "mileage": 8915,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
           "price": 55185,
           "mileage": 8915,
           "dealer": "Hyundai of Everett"
@@ -2090,12 +2041,12 @@
         "officialBrandDealer": false,
         "city": "Vancouver",
         "state": "WA",
-        "zip": "98682",
+        "zip": "98662",
         "cpo": false,
-        "oneOwner": true,
+        "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Rental Use",
+        "usageType": "Multiple Use",
         "image": "https://retail.photos.vin/KMUMADTB6SU200120-1.jpg",
         "photoCount": 30,
         "url": "https://www.carmax.com/car/29228575",
@@ -2103,12 +2054,6 @@
         "firstSeenDate": "2026-11-05"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 34998,
-          "mileage": 17325,
-          "dealer": "CarMax Vancouver"
-        },
         {
           "date": "2026-11-25",
           "price": 34998,
@@ -2123,6 +2068,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 34998,
+          "mileage": 17325,
+          "dealer": "CarMax Vancouver"
+        },
+        {
+          "date": "2026-12-01",
           "price": 34998,
           "mileage": 17325,
           "dealer": "CarMax Vancouver"
@@ -2162,12 +2113,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 28998,
-          "mileage": 44079,
-          "dealer": "CarMax Lynnwood"
-        },
-        {
           "date": "2026-11-25",
           "price": 28998,
           "mileage": 44079,
@@ -2181,6 +2126,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 27998,
+          "mileage": 44079,
+          "dealer": "CarMax Lynnwood"
+        },
+        {
+          "date": "2026-12-01",
           "price": 27998,
           "mileage": 44079,
           "dealer": "CarMax Lynnwood"
@@ -2220,12 +2171,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 31590,
-          "mileage": 30516,
-          "dealer": "Carvana - Seattle"
-        },
-        {
           "date": "2026-11-25",
           "price": 31590,
           "mileage": 30516,
@@ -2239,6 +2184,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 30990,
+          "mileage": 30516,
+          "dealer": "Carvana - Seattle"
+        },
+        {
+          "date": "2026-12-01",
           "price": 30990,
           "mileage": 30516,
           "dealer": "Carvana - Seattle"
@@ -2278,12 +2229,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 30590,
-          "mileage": 31897,
-          "dealer": "Carvana"
-        },
-        {
           "date": "2026-11-25",
           "price": 30590,
           "mileage": 31897,
@@ -2300,46 +2245,12 @@
           "price": 30590,
           "mileage": 31897,
           "dealer": "Carvana"
-        }
-      ]
-    },
-    "5NMMCET11RH002265": {
-      "lastKnown": {
-        "id": "5nmmcet11rh002265",
-        "vin": "5NMMCET11RH002265",
-        "year": 2024,
-        "make": "Genesis",
-        "model": "GV70",
-        "trim": "Advanced",
-        "price": 37200,
-        "mileage": 42684,
-        "exteriorColor": "Gray",
-        "interiorColor": "Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Electric",
-        "dealer": "Go Hyundai of Renton",
-        "officialBrandDealer": false,
-        "city": "Renton",
-        "state": "WA",
-        "zip": "98057",
-        "cpo": false,
-        "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Personal Use",
-        "image": "https://retail.photos.vin/5NMMCET11RH002265-1.jpg",
-        "photoCount": 45,
-        "url": "https://gohyundaiofrenton.com/used/Genesis/2024-Genesis-Electrified-GV70-c2c29d75ac1824e7f85c288f5334e408.htm",
-        "listedAt": "2026-11-10 00:00:00",
-        "firstSeenDate": "2026-11-11"
-      },
-      "observations": [
+        },
         {
-          "date": "2026-11-23",
-          "price": 37200,
-          "mileage": 42684,
-          "dealer": "Go Hyundai of Renton"
+          "date": "2026-12-01",
+          "price": 30590,
+          "mileage": 31897,
+          "dealer": "Carvana"
         }
       ]
     },
@@ -2376,12 +2287,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 41998,
-          "mileage": 26242,
-          "dealer": "CarMax Spokane"
-        },
-        {
           "date": "2026-11-25",
           "price": 41998,
           "mileage": 26242,
@@ -2395,6 +2300,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 41998,
+          "mileage": 26242,
+          "dealer": "CarMax Spokane"
+        },
+        {
+          "date": "2026-12-01",
           "price": 41998,
           "mileage": 26242,
           "dealer": "CarMax Spokane"
@@ -2434,12 +2345,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 29699,
-          "mileage": 38519,
-          "dealer": "Enterprise Car Sales Seattle"
-        },
-        {
           "date": "2026-11-25",
           "price": 29199,
           "mileage": 38519,
@@ -2462,11 +2367,11 @@
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -2474,17 +2379,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/KMUMADTB1TU249047-1.jpg",
         "photoCount": 77,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2026-Genesis-GV70-656ac716ac181f6a0691195db627032f.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2026-genesis-gv70-25t/126984060/",
         "listedAt": "2026-10-06 15:00:28",
         "firstSeenDate": "2026-11-17"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 200,
-          "mileage": 9744,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 200,
@@ -2502,6 +2401,12 @@
           "price": 200,
           "mileage": 9744,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 200,
+          "mileage": 9744,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -2538,12 +2443,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 38995,
-          "mileage": 23597,
-          "dealer": "Hyundai of Everett"
-        },
-        {
           "date": "2026-11-25",
           "price": 38995,
           "mileage": 23597,
@@ -2557,6 +2456,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 37995,
+          "mileage": 23785,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
           "price": 37995,
           "mileage": 23785,
           "dealer": "Hyundai of Everett"
@@ -2571,18 +2476,18 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "2.5T",
-        "price": 47290,
+        "price": 47490,
         "mileage": 8940,
         "exteriorColor": "Uyuni White",
         "interiorColor": "Obsidian Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -2590,17 +2495,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/5NMMADTB0TH046547-1.jpg",
         "photoCount": 79,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2026-Genesis-GV70-e73e187dac18309f1bab8146fa68d28e.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2026-genesis-gv70-25t-select/127292592/",
         "listedAt": "2026-09-04 15:24:40",
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 47290,
-          "mileage": 8940,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 47290,
@@ -2618,6 +2517,12 @@
           "price": 47290,
           "mileage": 8940,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 47490,
+          "mileage": 8940,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -2629,18 +2534,18 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "2.5T Advanced",
-        "price": 48995,
+        "price": 49195,
         "mileage": 7089,
         "exteriorColor": "Vik Black",
         "interiorColor": "Frozen Gray/Urban Brown",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -2648,17 +2553,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/5NMMBDTB5TH043494-1.jpg",
         "photoCount": 79,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2026-Genesis-GV70-e73e1ef6ac181c5df25549c1527ecc05.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2026-genesis-gv70-25t-advanced/127292532/",
         "listedAt": "2026-09-04 15:24:40",
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 49842,
-          "mileage": 7089,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 49842,
@@ -2676,6 +2575,12 @@
           "price": 48995,
           "mileage": 7089,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 49195,
+          "mileage": 7089,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -2687,18 +2592,18 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "3.5T Sport Prestige",
-        "price": 61995,
+        "price": 62195,
         "mileage": 957,
         "exteriorColor": "Uyuni White",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -2706,17 +2611,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/5NMMEDTC0TH038722-1.jpg",
         "photoCount": 71,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2026-Genesis-GV70-e73e2210ac183cda1b0d4633d4bee1ca.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2026-genesis-gv70-35t-sport-prestige/127292637/",
         "listedAt": "2026-07-02 15:24:40",
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 62789,
-          "mileage": 957,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 62789,
@@ -2734,6 +2633,12 @@
           "price": 61995,
           "mileage": 957,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 62195,
+          "mileage": 957,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -2770,12 +2675,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 64102,
-          "mileage": 6521,
-          "dealer": "Hyundai of Everett"
-        },
-        {
           "date": "2026-11-25",
           "price": 64102,
           "mileage": 6521,
@@ -2789,6 +2688,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 63995,
+          "mileage": 6521,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
           "price": 63995,
           "mileage": 6521,
           "dealer": "Hyundai of Everett"
@@ -2828,12 +2733,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 62701,
-          "mileage": 8567,
-          "dealer": "Hyundai of Everett"
-        },
-        {
           "date": "2026-11-25",
           "price": 62701,
           "mileage": 8567,
@@ -2850,6 +2749,12 @@
           "price": 61995,
           "mileage": 8567,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 61995,
+          "mileage": 8567,
+          "dealer": "Hyundai of Everett"
         }
       ]
     },
@@ -2861,7 +2766,7 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "3.5T Sport Prestige",
-        "price": 60995,
+        "price": 61195,
         "mileage": 8653,
         "exteriorColor": "Uyuni White",
         "interiorColor": "Blue",
@@ -2880,17 +2785,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/5NMMEDTCXTH041661-1.jpg",
         "photoCount": 67,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2026-Genesis-GV70-e73e1d77ac180c588c5d2936bce11591.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2026-genesis-gv70-35t-sport-prestige/127292612/",
         "listedAt": "2026-09-04 15:24:40",
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 61826,
-          "mileage": 8659,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 61826,
@@ -2906,6 +2805,12 @@
         {
           "date": "2026-11-29",
           "price": 60995,
+          "mileage": 8653,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 61195,
           "mileage": 8653,
           "dealer": "Hyundai of Everett"
         }
@@ -2919,18 +2824,18 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "2.5T Select",
-        "price": 43995,
+        "price": 44195,
         "mileage": 6368,
         "exteriorColor": "Uyuni White",
         "interiorColor": "Obsidian Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -2938,17 +2843,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/KMUMADTB0TU249069-1.jpg",
         "photoCount": 79,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2026-Genesis-GV70-e73e2375ac18232f7e1aa2842d31b5f0.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2026-genesis-gv70-25t/127292679/",
         "listedAt": "2026-10-06 15:24:40",
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 48740,
-          "mileage": 6368,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 48740,
@@ -2966,6 +2865,12 @@
           "price": 43995,
           "mileage": 6368,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 44195,
+          "mileage": 6368,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -2984,11 +2889,11 @@
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -3002,12 +2907,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 48090,
-          "mileage": 5177,
-          "dealer": "Hyundai of Everett"
-        },
-        {
           "date": "2026-11-25",
           "price": 48090,
           "mileage": 5177,
@@ -3024,6 +2923,12 @@
           "price": 47995,
           "mileage": 5177,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 47995,
+          "mileage": 5177,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -3035,18 +2940,18 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "2.5T",
-        "price": 47995,
+        "price": 48195,
         "mileage": 3086,
         "exteriorColor": "Uyuni White",
         "interiorColor": "Obsidian Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -3054,17 +2959,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/KMUMADTBXTU251928-1.jpg",
         "photoCount": 79,
-        "url": "https://hyundaiofeverett.com/used/Genesis/2026-Genesis-GV70-e73e2511ac18232f7e1aa2844ac77652.htm",
+        "url": "https://www.mazdaofseattle.com/auto/used-2026-genesis-gv70-25t-select/127292475/",
         "listedAt": "2026-10-07 15:24:40",
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 49802,
-          "mileage": 3086,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 49802,
@@ -3082,6 +2981,12 @@
           "price": 47995,
           "mileage": 3086,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 48195,
+          "mileage": 3086,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -3118,12 +3023,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 56980,
-          "mileage": 8998,
-          "dealer": "Hyundai of Everett"
-        },
-        {
           "date": "2026-11-25",
           "price": 56980,
           "mileage": 13456,
@@ -3137,6 +3036,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 56295,
+          "mileage": 13456,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
           "price": 56295,
           "mileage": 13456,
           "dealer": "Hyundai of Everett"
@@ -3176,12 +3081,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 62961,
-          "mileage": 11809,
-          "dealer": "Hyundai of Everett"
-        },
-        {
           "date": "2026-11-25",
           "price": 62961,
           "mileage": 11809,
@@ -3195,6 +3094,12 @@
         },
         {
           "date": "2026-11-29",
+          "price": 61995,
+          "mileage": 11809,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
           "price": 61995,
           "mileage": 11809,
           "dealer": "Hyundai of Everett"
@@ -3216,11 +3121,11 @@
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -3233,12 +3138,6 @@
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 62453,
-          "mileage": 4041,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 62453,
@@ -3256,6 +3155,12 @@
           "price": 61995,
           "mileage": 4041,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 61995,
+          "mileage": 4041,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -3274,11 +3179,11 @@
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -3291,12 +3196,6 @@
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-11-23",
-          "price": 62642,
-          "mileage": 5733,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-11-25",
           "price": 62642,
@@ -3314,6 +3213,12 @@
           "price": 61995,
           "mileage": 5733,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 61995,
+          "mileage": 5733,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -3350,12 +3255,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-23",
-          "price": 34295,
-          "mileage": 50792,
-          "dealer": "Auto City"
-        },
-        {
           "date": "2026-11-25",
           "price": 36195,
           "mileage": 50792,
@@ -3372,6 +3271,12 @@
           "price": 34495,
           "mileage": 50792,
           "dealer": "Auto City"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 34495,
+          "mileage": 50792,
+          "dealer": "Auto City"
         }
       ]
     },
@@ -3383,7 +3288,7 @@
         "make": "Genesis",
         "model": "GV70",
         "trim": "2.5T",
-        "price": 34965,
+        "price": 34465,
         "mileage": 37227,
         "exteriorColor": "Gray",
         "interiorColor": "Black/Sevilla Red",
@@ -3401,8 +3306,8 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/5NMMADTB7RH000657-1.jpg",
-        "photoCount": 34,
-        "url": "https://www.lexusofseattle.com/inventory/used-2024-genesis-gv70-2-5t-awd-4d-sport-utility-5nmmadtb7rh000657/",
+        "photoCount": 36,
+        "url": "https://www.lexusofseattle.com/inventory/5NMMADTB7RH000657",
         "listedAt": "2026-11-11 08:00:00",
         "firstSeenDate": "2026-11-13"
       },
@@ -3422,6 +3327,12 @@
         {
           "date": "2026-11-29",
           "price": 34965,
+          "mileage": 37227,
+          "dealer": "Lexus of Seattle"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 34465,
           "mileage": 37227,
           "dealer": "Lexus of Seattle"
         }
