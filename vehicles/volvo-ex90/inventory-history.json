@@ -1,16 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-01T09:58:20.639583+00:00",
+  "updatedAt": "2026-12-02T11:50:33.585671+00:00",
   "snapshots": [
-    {
-      "date": "2026-11-25",
-      "vins": [
-        "7JDE23KLXSG000680",
-        "7JDE23VK5SG000718",
-        "7JDEV3KK8SG006296",
-        "7JDEV3VK9SG010031"
-      ]
-    },
     {
       "date": "2026-11-26",
       "vins": [
@@ -65,6 +56,14 @@
         "7JDEV3KK8SG006296",
         "7JDEV3VK9SG010031"
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "vins": [
+        "7JDE23VK5SG000718",
+        "7JDEV3KK8SG006296",
+        "7JDEV3VK9SG010031"
+      ]
     }
   ],
   "vehicles": {
@@ -100,12 +99,6 @@
         "firstSeenDate": "2026-09-08"
       },
       "observations": [
-        {
-          "date": "2026-11-25",
-          "price": 60400,
-          "mileage": 5645,
-          "dealer": "Volvo Cars Bellevue"
-        },
         {
           "date": "2026-11-26",
           "price": 60600,
@@ -177,12 +170,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-25",
-          "price": 57388,
-          "mileage": 25698,
-          "dealer": "Volvo Cars Bellevue"
-        },
-        {
           "date": "2026-11-26",
           "price": 57588,
           "mileage": 25698,
@@ -214,6 +201,12 @@
         },
         {
           "date": "2026-12-01",
+          "price": 58383,
+          "mileage": 25698,
+          "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-12-02",
           "price": 58383,
           "mileage": 25698,
           "dealer": "Volvo Cars Bellevue"
@@ -253,12 +246,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-25",
-          "price": 82140,
-          "mileage": 78,
-          "dealer": "Volvo Cars Tacoma"
-        },
-        {
           "date": "2026-11-26",
           "price": 82140,
           "mileage": 78,
@@ -290,6 +277,12 @@
         },
         {
           "date": "2026-12-01",
+          "price": 82140,
+          "mileage": 78,
+          "dealer": "Volvo Cars Tacoma"
+        },
+        {
+          "date": "2026-12-02",
           "price": 82140,
           "mileage": 78,
           "dealer": "Volvo Cars Tacoma"
@@ -329,12 +322,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-25",
-          "price": 61234,
-          "mileage": 19063,
-          "dealer": "Volvo Cars Bellevue"
-        },
-        {
           "date": "2026-11-26",
           "price": 61434,
           "mileage": 19063,
@@ -366,6 +353,12 @@
         },
         {
           "date": "2026-12-01",
+          "price": 60870,
+          "mileage": 19063,
+          "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-12-02",
           "price": 60870,
           "mileage": 19063,
           "dealer": "Volvo Cars Bellevue"
