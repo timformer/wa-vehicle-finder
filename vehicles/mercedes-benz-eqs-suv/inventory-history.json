@@ -1,21 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-03T11:35:01.190634+00:00",
+  "updatedAt": "2026-12-05T17:58:12.472880+00:00",
   "snapshots": [
-    {
-      "date": "2026-11-27",
-      "vins": [
-        "4JGDM2DB0PA021833",
-        "4JGDM2EB4PA014964",
-        "4JGDM2EB7PA020340",
-        "4JGDM2EBXPA017058",
-        "4JGDM4EB0PA017484",
-        "4JGDM4EB4PA016774",
-        "4JGDM4EB5PA025239",
-        "4JGDM4EB8PA017166",
-        "4JGDM4EB9PA014227"
-      ]
-    },
     {
       "date": "2026-11-29",
       "vins": [
@@ -59,6 +45,18 @@
         "4JGDM4EB8PA017166",
         "4JGDM4EB9PA014227"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "vins": [
+        "4JGDM2EB5PA028467",
+        "4JGDM2EB7PA020340",
+        "4JGDM2EBXPA005251",
+        "4JGDM4EB4PA028374",
+        "4JGDM4EB5PA025239",
+        "4JGDM4EB8PA017166",
+        "4JGDM4EB9PA014227"
+      ]
     }
   ],
   "vehicles": {
@@ -94,12 +92,6 @@
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-11-27",
-          "price": 43987,
-          "mileage": 26855,
-          "dealer": "Maxx Autos Plus"
-        },
         {
           "date": "2026-11-29",
           "price": 43987,
@@ -153,12 +145,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-27",
-          "price": 44980,
-          "mileage": 26577,
-          "dealer": "J&A Auto Sales"
-        },
-        {
           "date": "2026-12-01",
           "price": 45180,
           "mileage": 26577,
@@ -199,17 +185,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGDM4EB9PA014227-1.jpg",
         "photoCount": 24,
-        "url": "https://mbvansorlandpark.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQS-920c49baac1844b031b8418e7a40358b.htm",
+        "url": "https://fieldspreownedstaugustine.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQS-920c49baac1844b031b8418e7a40358b.htm",
         "listedAt": "2026-03-08 20:16:13",
         "firstSeenDate": "2026-11-05"
       },
       "observations": [
-        {
-          "date": "2026-11-27",
-          "price": 49190,
-          "mileage": 47295,
-          "dealer": "Mercedes-Benz of Lynnwood"
-        },
         {
           "date": "2026-11-29",
           "price": 48990,
@@ -224,6 +204,12 @@
         },
         {
           "date": "2026-12-03",
+          "price": 48750,
+          "mileage": 47295,
+          "dealer": "Mercedes-Benz of Lynnwood"
+        },
+        {
+          "date": "2026-12-05",
           "price": 48750,
           "mileage": 47295,
           "dealer": "Mercedes-Benz of Lynnwood"
@@ -262,12 +248,6 @@
         "firstSeenDate": "2026-11-13"
       },
       "observations": [
-        {
-          "date": "2026-11-27",
-          "price": 54991,
-          "mileage": 17939,
-          "dealer": "Legend Auto Sales"
-        },
         {
           "date": "2026-12-01",
           "price": 54991,
@@ -315,12 +295,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-27",
-          "price": 52500,
-          "mileage": 27605,
-          "dealer": "Brotherton Cadillac Northwest"
-        },
-        {
           "date": "2026-12-01",
           "price": 52500,
           "mileage": 27605,
@@ -361,17 +335,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGDM4EB5PA025239-1.jpg",
         "photoCount": 6,
-        "url": "https://mbvansorlandpark.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQS-cca4a347ac183689e79dc097b3fffc79.htm",
+        "url": "https://fieldspreownedstaugustine.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQS-cca4a347ac183689e79dc097b3fffc79.htm",
         "listedAt": "2026-11-13 21:21:38",
         "firstSeenDate": "2026-11-15"
       },
       "observations": [
-        {
-          "date": "2026-11-27",
-          "price": 58950,
-          "mileage": 12498,
-          "dealer": "Mercedes-Benz of Lynnwood"
-        },
         {
           "date": "2026-11-29",
           "price": 58750,
@@ -386,6 +354,12 @@
         },
         {
           "date": "2026-12-03",
+          "price": 58750,
+          "mileage": 12498,
+          "dealer": "Mercedes-Benz of Lynnwood"
+        },
+        {
+          "date": "2026-12-05",
           "price": 58750,
           "mileage": 12498,
           "dealer": "Mercedes-Benz of Lynnwood"
@@ -400,10 +374,10 @@
         "make": "Mercedes-Benz",
         "model": "EQS",
         "trim": "EQS 580 4MATIC",
-        "price": 51250,
+        "price": 51450,
         "mileage": 36630,
-        "exteriorColor": "Obsidian Black Metallic",
-        "interiorColor": "Black/Space Gray",
+        "exteriorColor": "Black",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -412,8 +386,8 @@
         "city": "Bellingham",
         "state": "WA",
         "zip": "98229",
-        "cpo": true,
-        "oneOwner": false,
+        "cpo": false,
+        "oneOwner": true,
         "accidentFree": false,
         "accidentCount": 1,
         "usageType": "Personal Use",
@@ -425,12 +399,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-27",
-          "price": 51990,
-          "mileage": 36630,
-          "dealer": "Mercedes-Benz of Bellingham"
-        },
-        {
           "date": "2026-12-01",
           "price": 51250,
           "mileage": 36630,
@@ -439,6 +407,12 @@
         {
           "date": "2026-12-03",
           "price": 51250,
+          "mileage": 36630,
+          "dealer": "Mercedes-Benz of Bellingham"
+        },
+        {
+          "date": "2026-12-05",
+          "price": 51450,
           "mileage": 36630,
           "dealer": "Mercedes-Benz of Bellingham"
         }
@@ -452,11 +426,11 @@
         "make": "Mercedes-Benz",
         "model": "EQS",
         "trim": "EQS 450 4MATIC",
-        "price": 39990,
+        "price": 39790,
         "mileage": 42355,
         "exteriorColor": "Gray",
         "interiorColor": "Black",
-        "seats": 5,
+        "seats": 7,
         "drivetrain": "AWD",
         "powertrain": "Electric",
         "dealer": "Mercedes-Benz of Bellevue",
@@ -470,18 +444,12 @@
         "accidentCount": 1,
         "usageType": "Commercial Use",
         "image": "https://retail.photos.vin/4JGDM2EB7PA020340-1.jpg",
-        "photoCount": 32,
+        "photoCount": 33,
         "url": "https://www.autonation.com/cars/4jgdm2eb7pa020340/mercedes-benz-eqs-2023",
         "listedAt": "2026-11-14 08:00:00",
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-11-27",
-          "price": 39790,
-          "mileage": 42355,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
         {
           "date": "2026-11-29",
           "price": 39990,
@@ -497,6 +465,12 @@
         {
           "date": "2026-12-03",
           "price": 39990,
+          "mileage": 42355,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-05",
+          "price": 39790,
           "mileage": 42355,
           "dealer": "Mercedes-Benz of Bellevue"
         }
@@ -534,12 +508,6 @@
         "firstSeenDate": "2026-10-04"
       },
       "observations": [
-        {
-          "date": "2026-11-27",
-          "price": 45950,
-          "mileage": 15514,
-          "dealer": "Mercedes-Benz of Bellingham"
-        },
         {
           "date": "2026-12-01",
           "price": 45750,
@@ -651,7 +619,7 @@
         "price": 44191,
         "mileage": 23130,
         "exteriorColor": "Black",
-        "interiorColor": "Black",
+        "interiorColor": "Black/Space Grey",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -668,7 +636,7 @@
         "image": "https://retail.photos.vin/4JGDM2EB5PA028467-1.jpg",
         "photoCount": 22,
         "url": "https://www.autonation.com/cars/4jgdm2eb5pa028467/mercedes-benz-eqs-2023",
-        "listedAt": "2026-11-28 16:25:22",
+        "listedAt": "2026-11-27 20:42:11",
         "firstSeenDate": "2026-12-01"
       },
       "observations": [
@@ -680,6 +648,12 @@
         },
         {
           "date": "2026-12-03",
+          "price": 44191,
+          "mileage": 23130,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-05",
           "price": 44191,
           "mileage": 23130,
           "dealer": "Mercedes-Benz of Bellevue"
@@ -713,13 +687,19 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGDM4EB4PA028374-1.jpg",
         "photoCount": 6,
-        "url": "https://mbvansorlandpark.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQS-3440e602ac1858097af3a71ed0f3f2fd.htm",
+        "url": "https://fieldspreownedstaugustine.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQS-3440e602ac1858097af3a71ed0f3f2fd.htm",
         "listedAt": "2026-12-02 00:00:00",
         "firstSeenDate": "2026-12-03"
       },
       "observations": [
         {
           "date": "2026-12-03",
+          "price": 52495,
+          "mileage": 28554,
+          "dealer": "Mercedes-Benz of Lynnwood"
+        },
+        {
+          "date": "2026-12-05",
           "price": 52495,
           "mileage": 28554,
           "dealer": "Mercedes-Benz of Lynnwood"
@@ -736,8 +716,8 @@
         "trim": "EQS 450 4MATIC",
         "price": 41790,
         "mileage": 45475,
-        "exteriorColor": "White",
-        "interiorColor": "Black",
+        "exteriorColor": "Polar White",
+        "interiorColor": "Black/Sable Brown",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -747,19 +727,25 @@
         "state": "WA",
         "zip": "98005",
         "cpo": true,
-        "oneOwner": null,
-        "accidentFree": null,
-        "accidentCount": null,
-        "usageType": "Not listed",
+        "oneOwner": true,
+        "accidentFree": false,
+        "accidentCount": 1,
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGDM2EBXPA005251-1.jpg",
-        "photoCount": 2,
+        "photoCount": 1,
         "url": "https://www.autonation.com/cars/4jgdm2ebxpa005251/mercedes-benz-eqs-2023",
-        "listedAt": "2026-12-02 00:00:00",
+        "listedAt": "2026-12-01 20:42:11",
         "firstSeenDate": "2026-12-03"
       },
       "observations": [
         {
           "date": "2026-12-03",
+          "price": 41790,
+          "mileage": 45475,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-05",
           "price": 41790,
           "mileage": 45475,
           "dealer": "Mercedes-Benz of Bellevue"
