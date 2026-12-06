@@ -1,16 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-05T17:58:07.119951+00:00",
+  "updatedAt": "2026-12-06T17:52:16.254006+00:00",
   "snapshots": [
-    {
-      "date": "2026-11-29",
-      "vins": [
-        "7JDE23KLXSG000680",
-        "7JDE23VK5SG000718",
-        "7JDEV3KK8SG006296",
-        "7JDEV3VK9SG010031"
-      ]
-    },
     {
       "date": "2026-11-30",
       "vins": [
@@ -61,6 +52,14 @@
         "7JDEV3KK8SG006296",
         "7JDEV3VK9SG010031"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "vins": [
+        "7JDE23VK5SG000718",
+        "7JDEV3KK8SG006296",
+        "7JDEV3VK9SG010031"
+      ]
     }
   ],
   "vehicles": {
@@ -97,12 +96,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-29",
-          "price": 60045,
-          "mileage": 5645,
-          "dealer": "Volvo Cars Bellevue"
-        },
-        {
           "date": "2026-11-30",
           "price": 58750,
           "mileage": 5645,
@@ -124,10 +117,10 @@
         "make": "Volvo",
         "model": "EX90",
         "trim": "Twin Motor Performance Plus",
-        "price": 56088,
+        "price": 57383,
         "mileage": 25698,
-        "exteriorColor": "Purple",
-        "interiorColor": "Tan",
+        "exteriorColor": "Mulberry",
+        "interiorColor": "Cardamom",
         "seats": 7,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -136,7 +129,7 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98004",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
@@ -148,12 +141,6 @@
         "firstSeenDate": "2026-10-01"
       },
       "observations": [
-        {
-          "date": "2026-11-29",
-          "price": 58683,
-          "mileage": 25698,
-          "dealer": "Volvo Cars Bellevue"
-        },
         {
           "date": "2026-11-30",
           "price": 57388,
@@ -187,6 +174,12 @@
         {
           "date": "2026-12-05",
           "price": 56088,
+          "mileage": 25698,
+          "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 57383,
           "mileage": 25698,
           "dealer": "Volvo Cars Bellevue"
         }
@@ -225,12 +218,6 @@
       },
       "observations": [
         {
-          "date": "2026-11-29",
-          "price": 82140,
-          "mileage": 78,
-          "dealer": "Volvo Cars Tacoma"
-        },
-        {
           "date": "2026-11-30",
           "price": 82140,
           "mileage": 78,
@@ -265,6 +252,12 @@
           "price": 82140,
           "mileage": 78,
           "dealer": "Volvo Cars Tacoma"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 82140,
+          "mileage": 78,
+          "dealer": "Volvo Cars Tacoma"
         }
       ]
     },
@@ -276,10 +269,10 @@
         "make": "Volvo",
         "model": "EX90",
         "trim": "Twin Motor Plus",
-        "price": 57425,
+        "price": 58720,
         "mileage": 19063,
-        "exteriorColor": "Blue",
-        "interiorColor": "Tan",
+        "exteriorColor": "Denim Blue",
+        "interiorColor": "Cardamom",
         "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -288,24 +281,18 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98004",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
         "usageType": "Multiple Use",
         "image": "https://retail.photos.vin/7JDEV3KK8SG006296-1.jpg",
-        "photoCount": 32,
+        "photoCount": 37,
         "url": "https://smolichvolvovcna.cms.dealer.com/certified/Volvo/2025-Volvo-EX90-d089e4bdac185c1036044b328d0e79ca.htm",
         "listedAt": "2026-11-13 01:00:54",
         "firstSeenDate": "2026-11-13"
       },
       "observations": [
-        {
-          "date": "2026-11-29",
-          "price": 60870,
-          "mileage": 19063,
-          "dealer": "Volvo Cars Bellevue"
-        },
         {
           "date": "2026-11-30",
           "price": 59575,
@@ -339,6 +326,12 @@
         {
           "date": "2026-12-05",
           "price": 57425,
+          "mileage": 19063,
+          "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 58720,
           "mileage": 19063,
           "dealer": "Volvo Cars Bellevue"
         }
