@@ -1,68 +1,26 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-11-30T22:33:21.414583+00:00",
+  "updatedAt": "2026-12-07T22:51:28.888569+00:00",
   "snapshots": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "vins": [
-        "7SAXCAE5XPF384755",
+        "7SAXCBE52PF376705",
         "7SAXCBE57PF365585",
-        "7SAXCBE60NF351291",
+        "7SAXCBE62NF351678",
         "7SAXCBE62PF372825",
         "7SAXCBE63NF349275",
-        "7SAXCBE68PF427519",
         "7SAXCDE50RF444594",
         "7SAXCDE50SF461238",
         "7SAXCDE51PF413870",
         "7SAXCDE56PF380638",
         "7SAXCDE57NF358760",
         "7SAXCDE57PF368188",
-        "7SAXCDE58RF444407",
-        "7SAXCDE5XPF426939"
+        "7SAXCDE58RF444407"
       ]
     }
   ],
   "vehicles": {
-    "7SAXCAE5XPF384755": {
-      "lastKnown": {
-        "id": "7saxcae5xpf384755",
-        "vin": "7SAXCAE5XPF384755",
-        "year": 2023,
-        "make": "Tesla",
-        "model": "Model X",
-        "trim": "Standard Range",
-        "price": 56495,
-        "mileage": 56235,
-        "exteriorColor": "Black",
-        "interiorColor": "Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Electric",
-        "dealer": "Bill Korum's Puyallup Nissan",
-        "officialBrandDealer": false,
-        "city": "Puyallup",
-        "state": "WA",
-        "zip": "98371",
-        "cpo": false,
-        "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Personal Use",
-        "image": "https://retail.photos.vin/7SAXCAE5XPF384755-1.jpg",
-        "photoCount": 34,
-        "url": "https://puyallupnissan.com/used/Tesla/2023-Tesla-Model-X-6a5c080bac1859f7ab7450ad985e54bc.htm",
-        "listedAt": "2026-09-02 16:00:29",
-        "firstSeenDate": "2026-09-08"
-      },
-      "observations": [
-        {
-          "date": "2026-11-30",
-          "price": 56495,
-          "mileage": 56235,
-          "dealer": "Bill Korum's Puyallup Nissan"
-        }
-      ]
-    },
     "7SAXCDE57PF368188": {
       "lastKnown": {
         "id": "7saxcde57pf368188",
@@ -71,7 +29,7 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 51700,
+        "price": 51500,
         "mileage": 65750,
         "exteriorColor": "Other",
         "interiorColor": "Unspecified",
@@ -89,15 +47,15 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/7SAXCDE57PF368188-1.jpg",
-        "photoCount": 57,
-        "url": "https://www.chevroletgmcofmadras.com/used-Madras-2023-Tesla-Model+X-+-7SAXCDE57PF368188",
+        "photoCount": 56,
+        "url": "https://www.gmcofriverfrontpark.com/used-Spokane-2023-Tesla-Model+X-+-7SAXCDE57PF368188",
         "listedAt": "2026-07-21 07:00:00",
         "firstSeenDate": "2026-09-08"
       },
       "observations": [
         {
-          "date": "2026-11-30",
-          "price": 51700,
+          "date": "2026-12-07",
+          "price": 51500,
           "mileage": 65750,
           "dealer": "GMC of Riverfront Park"
         }
@@ -111,7 +69,7 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 63695,
+        "price": 63595,
         "mileage": 57361,
         "exteriorColor": "Red",
         "interiorColor": "White",
@@ -129,15 +87,15 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/7SAXCDE50RF444594-1.jpg",
-        "photoCount": 78,
+        "photoCount": 28,
         "url": "https://www.dwaynelanechevrolet.com/inventory/used-2024-tesla-model-x-base-awd-4d-sport-utility-7saxcde50rf444594/",
         "listedAt": "2026-09-22 16:00:28",
         "firstSeenDate": "2026-09-26"
       },
       "observations": [
         {
-          "date": "2026-11-30",
-          "price": 63695,
+          "date": "2026-12-07",
+          "price": 63595,
           "mileage": 57361,
           "dealer": "Dwayne Lane's Arlington Chevrolet"
         }
@@ -169,14 +127,14 @@
         "accidentCount": null,
         "usageType": "Not listed",
         "image": "https://retail.photos.vin/7SAXCBE57PF365585-1.jpg",
-        "photoCount": 93,
+        "photoCount": 31,
         "url": "https://www.rsmotorsllc.com/details/used-2023-tesla-model-x/132144436",
         "listedAt": "2026-10-11 16:00:30",
         "firstSeenDate": "2026-10-16"
       },
       "observations": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-07",
           "price": 59995,
           "mileage": 25512,
           "dealer": "RS Motors"
@@ -191,7 +149,7 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Plaid",
-        "price": 63694,
+        "price": 60844,
         "mileage": 32574,
         "exteriorColor": "White",
         "interiorColor": "Black",
@@ -210,14 +168,14 @@
         "usageType": "Not listed",
         "image": "https://retail.photos.vin/7SAXCBE63NF349275-1.jpg",
         "photoCount": 51,
-        "url": "https://fieldspreowned.com/used/Tesla/2022-Tesla-Model-X-8fc9794dac182386d24f5e389846920a.htm",
-        "listedAt": "2026-10-30 19:00:38",
+        "url": "https://fieldspreownedstaugustine.com/used/Tesla/2022-Tesla-Model-X-8fc6206bac185c3a4b66caaa7f0967dd.htm",
+        "listedAt": "2026-10-30 17:21:10",
         "firstSeenDate": "2026-11-01"
       },
       "observations": [
         {
-          "date": "2026-11-30",
-          "price": 63694,
+          "date": "2026-12-07",
+          "price": 60844,
           "mileage": 32574,
           "dealer": "Fields Motorcars Seattle"
         }
@@ -231,7 +189,7 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 56974,
+        "price": 55788,
         "mileage": 97082,
         "exteriorColor": "Gray",
         "interiorColor": "Black",
@@ -249,97 +207,17 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/7SAXCDE58RF444407-1.jpg",
-        "photoCount": 21,
+        "photoCount": 20,
         "url": "https://www.kirklandhonda.com/inventory/used-2024-tesla-model-x-base-all-wheel-drive-4d-sport-utility-7saxcde58rf444407/",
         "listedAt": "2026-11-14 08:00:00",
         "firstSeenDate": "2026-11-16"
       },
       "observations": [
         {
-          "date": "2026-11-30",
-          "price": 56974,
+          "date": "2026-12-07",
+          "price": 55788,
           "mileage": 97082,
           "dealer": "Honda of Kirkland"
-        }
-      ]
-    },
-    "7SAXCBE60NF351291": {
-      "lastKnown": {
-        "id": "7saxcbe60nf351291",
-        "vin": "7SAXCBE60NF351291",
-        "year": 2022,
-        "make": "Tesla",
-        "model": "Model X",
-        "trim": "Plaid",
-        "price": 59100,
-        "mileage": 41984,
-        "exteriorColor": "WHITE",
-        "interiorColor": "BLACK",
-        "seats": 6,
-        "drivetrain": null,
-        "powertrain": "Electric",
-        "dealer": "Tesla Liberty Lake",
-        "officialBrandDealer": true,
-        "city": "Liberty Lake",
-        "state": "WA",
-        "zip": "",
-        "cpo": false,
-        "oneOwner": null,
-        "accidentFree": null,
-        "accidentCount": null,
-        "usageType": "Not listed",
-        "image": "https://retail.photos.vin/7SAXCBE60NF351291-1.jpg",
-        "photoCount": 14,
-        "url": "https://www.tesla.com/mx/order/7SAXCBE60NF351291?titleStatus=used",
-        "listedAt": "2026-11-13 23:32:25",
-        "firstSeenDate": "2026-11-16"
-      },
-      "observations": [
-        {
-          "date": "2026-11-30",
-          "price": 59100,
-          "mileage": 41984,
-          "dealer": "Tesla Liberty Lake"
-        }
-      ]
-    },
-    "7SAXCBE68PF427519": {
-      "lastKnown": {
-        "id": "7saxcbe68pf427519",
-        "vin": "7SAXCBE68PF427519",
-        "year": 2023,
-        "make": "Tesla",
-        "model": "Model X",
-        "trim": "Plaid",
-        "price": 99900,
-        "mileage": 12583,
-        "exteriorColor": "RED",
-        "interiorColor": "WHITE",
-        "seats": 6,
-        "drivetrain": null,
-        "powertrain": "Electric",
-        "dealer": "Tesla Tesla Renton",
-        "officialBrandDealer": true,
-        "city": "Renton",
-        "state": "WA",
-        "zip": "",
-        "cpo": false,
-        "oneOwner": null,
-        "accidentFree": null,
-        "accidentCount": null,
-        "usageType": "Not listed",
-        "image": "https://retail.photos.vin/7SAXCBE68PF427519-1.jpg",
-        "photoCount": 14,
-        "url": "https://www.tesla.com/mx/order/7SAXCBE68PF427519?titleStatus=used",
-        "listedAt": "2026-11-13 23:32:25",
-        "firstSeenDate": "2026-11-16"
-      },
-      "observations": [
-        {
-          "date": "2026-11-30",
-          "price": 99900,
-          "mileage": 12583,
-          "dealer": "Tesla Tesla Renton"
         }
       ]
     },
@@ -351,7 +229,7 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 86195,
+        "price": 83199,
         "mileage": 34961,
         "exteriorColor": "Unspecified",
         "interiorColor": "Unspecified",
@@ -369,57 +247,17 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/7SAXCDE50SF461238-1.jpg",
-        "photoCount": 7,
+        "photoCount": 43,
         "url": "https://pierreauto.com/used/Tesla/2025-Tesla-Model-X-f3b7d366ac180819575792f7fb1797af.htm",
         "listedAt": "2026-11-17 08:00:00",
         "firstSeenDate": "2026-11-23"
       },
       "observations": [
         {
-          "date": "2026-11-30",
-          "price": 86195,
+          "date": "2026-12-07",
+          "price": 83199,
           "mileage": 34961,
           "dealer": "Burlington Used Car Superstore"
-        }
-      ]
-    },
-    "7SAXCDE5XPF426939": {
-      "lastKnown": {
-        "id": "7saxcde5xpf426939",
-        "vin": "7SAXCDE5XPF426939",
-        "year": 2023,
-        "make": "Tesla",
-        "model": "Model X",
-        "trim": "Trim not listed",
-        "price": 57197,
-        "mileage": 61208,
-        "exteriorColor": "Gray",
-        "interiorColor": "Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Electric",
-        "dealer": "Landmark Motors",
-        "officialBrandDealer": false,
-        "city": "Bellevue",
-        "state": "WA",
-        "zip": "98005",
-        "cpo": false,
-        "oneOwner": true,
-        "accidentFree": false,
-        "accidentCount": 1,
-        "usageType": "Personal Use",
-        "image": "https://retail.photos.vin/7SAXCDE5XPF426939-1.jpg",
-        "photoCount": 2,
-        "url": null,
-        "listedAt": "2026-11-13 22:22:07",
-        "firstSeenDate": "2026-11-23"
-      },
-      "observations": [
-        {
-          "date": "2026-11-30",
-          "price": 57197,
-          "mileage": 61208,
-          "dealer": "Landmark Motors"
         }
       ]
     },
@@ -449,14 +287,14 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/7SAXCBE62PF372825-1.jpg",
-        "photoCount": 15,
+        "photoCount": 10,
         "url": "https://www.gamblinmotors.com/used-Enumclaw-2023-Tesla-Model+X-Plaid-7SAXCBE62PF372825",
-        "listedAt": "2026-11-13 21:58:23",
+        "listedAt": "2026-11-13 21:42:53",
         "firstSeenDate": "2026-11-23"
       },
       "observations": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-07",
           "price": 74991,
           "mileage": 47065,
           "dealer": "Art Gamblin Motors, Inc."
@@ -471,10 +309,10 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 56088,
+        "price": 56171,
         "mileage": 56045,
         "exteriorColor": "Blue",
-        "interiorColor": "Unspecified",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -489,15 +327,15 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/7SAXCDE51PF413870-1.jpg",
-        "photoCount": 1,
+        "photoCount": 24,
         "url": "https://obrienautogroup.com/used/Tesla/2023-Tesla-Model-X-12a2835cac18583511ff7a66f6dd83a1.htm",
-        "listedAt": "2026-11-24 22:22:02",
+        "listedAt": "2026-11-24 21:42:54",
         "firstSeenDate": "2026-11-30"
       },
       "observations": [
         {
-          "date": "2026-11-30",
-          "price": 56088,
+          "date": "2026-12-07",
+          "price": 56171,
           "mileage": 56045,
           "dealer": "Volkswagen of Kirkland"
         }
@@ -511,35 +349,35 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 62991,
+        "price": 62750,
         "mileage": 21460,
         "exteriorColor": "Blue",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Legend Auto Sales",
+        "dealer": "Prestige Motors, Inc",
         "officialBrandDealer": false,
-        "city": "Burien",
+        "city": "Pasco",
         "state": "WA",
-        "zip": "98168",
+        "zip": "99301",
         "cpo": false,
         "oneOwner": false,
         "accidentFree": false,
         "accidentCount": 1,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/7SAXCDE56PF380638-1.jpg",
-        "photoCount": 60,
+        "photoCount": 61,
         "url": null,
         "listedAt": "2026-06-19 20:05:46",
         "firstSeenDate": "2026-09-08"
       },
       "observations": [
         {
-          "date": "2026-11-30",
-          "price": 62991,
+          "date": "2026-12-07",
+          "price": 62750,
           "mileage": 21460,
-          "dealer": "Legend Auto Sales"
+          "dealer": "Prestige Motors, Inc"
         }
       ]
     },
@@ -551,7 +389,7 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 53191,
+        "price": 52991,
         "mileage": 54951,
         "exteriorColor": "Gray",
         "interiorColor": "Tan",
@@ -560,26 +398,106 @@
         "powertrain": "Electric",
         "dealer": "Legend Auto Sales",
         "officialBrandDealer": false,
-        "city": "Burien",
+        "city": "Puyallup",
         "state": "WA",
-        "zip": "98168",
+        "zip": "98371",
         "cpo": false,
-        "oneOwner": null,
-        "accidentFree": null,
-        "accidentCount": null,
-        "usageType": "Not listed",
+        "oneOwner": true,
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/7SAXCDE57NF358760-1.jpg",
         "photoCount": 2,
         "url": null,
-        "listedAt": "2026-11-26 00:00:00",
+        "listedAt": "2026-11-25 21:42:55",
         "firstSeenDate": "2026-11-30"
       },
       "observations": [
         {
-          "date": "2026-11-30",
-          "price": 53191,
+          "date": "2026-12-07",
+          "price": 52991,
           "mileage": 54951,
           "dealer": "Legend Auto Sales"
+        }
+      ]
+    },
+    "7SAXCBE62NF351678": {
+      "lastKnown": {
+        "id": "7saxcbe62nf351678",
+        "vin": "7SAXCBE62NF351678",
+        "year": 2022,
+        "make": "Tesla",
+        "model": "Model X",
+        "trim": "Plaid",
+        "price": 63893,
+        "mileage": 49019,
+        "exteriorColor": "Black",
+        "interiorColor": "Black",
+        "seats": 6,
+        "drivetrain": "AWD",
+        "powertrain": "Electric",
+        "dealer": "Cadillac of Bellevue",
+        "officialBrandDealer": false,
+        "city": "Bellevue",
+        "state": "WA",
+        "zip": "98005",
+        "cpo": false,
+        "oneOwner": true,
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Personal Use",
+        "image": "https://retail.photos.vin/7SAXCBE62NF351678-1.jpg",
+        "photoCount": 3,
+        "url": "https://www.seedrivesmile.com/used-Bellevue-2022-Tesla-Model+X-Plaid-7SAXCBE62NF351678",
+        "listedAt": "2026-11-24 21:42:55",
+        "firstSeenDate": "2026-12-07"
+      },
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "price": 63893,
+          "mileage": 49019,
+          "dealer": "Cadillac of Bellevue"
+        }
+      ]
+    },
+    "7SAXCBE52PF376705": {
+      "lastKnown": {
+        "id": "7saxcbe52pf376705",
+        "vin": "7SAXCBE52PF376705",
+        "year": 2023,
+        "make": "Tesla",
+        "model": "Model X",
+        "trim": "Trim not listed",
+        "price": 65380,
+        "mileage": 29245,
+        "exteriorColor": "Blue",
+        "interiorColor": "Black",
+        "seats": 5,
+        "drivetrain": "AWD",
+        "powertrain": "Electric",
+        "dealer": "Evergreen Chevrolet",
+        "officialBrandDealer": false,
+        "city": "Issaquah",
+        "state": "WA",
+        "zip": "98027",
+        "cpo": false,
+        "oneOwner": true,
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Personal Use",
+        "image": "https://retail.photos.vin/7SAXCBE52PF376705-1.jpg",
+        "photoCount": 5,
+        "url": "https://autoloansnw.com/used/Tesla/2023-Tesla-Model-X-3ff3d92fac1821046063ba7c34460608.htm",
+        "listedAt": "2026-12-03 21:42:55",
+        "firstSeenDate": "2026-12-07"
+      },
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "price": 65380,
+          "mileage": 29245,
+          "dealer": "Evergreen Chevrolet"
         }
       ]
     }

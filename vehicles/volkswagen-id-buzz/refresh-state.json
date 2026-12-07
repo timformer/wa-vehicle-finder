@@ -1,7 +1,7 @@
 {
   "lastAttemptDate": "2026-12-07",
-  "lastAttemptCalls": 0,
-  "lastError": null,
+  "lastAttemptCalls": 1,
+  "lastError": "Refresh returned only 3 listings; at least 6 were required.",
   "lastSuccessfulRefreshDate": "2026-12-06",
   "knownVins": {
     "WVG6YVEB5SH006984": "2026-09-08",
@@ -43,5 +43,5 @@
     "WVG6YVEB9SH046131": "2026-11-25",
     "WVG6YVEB8SH007126": "2026-12-04"
   },
-  "lastErrorCode": null
+  "lastErrorCode": "implausible-result"
 }
