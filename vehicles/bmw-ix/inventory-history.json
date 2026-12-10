@@ -1,73 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-08T21:21:26.051498+00:00",
+  "updatedAt": "2026-12-10T00:04:55.249317+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-02",
-      "vins": [
-        "WB523CF00RCN12776",
-        "WB523CF00RCN42540",
-        "WB523CF00RCN96890",
-        "WB523CF00RCR19741",
-        "WB523CF01NCK60529",
-        "WB523CF01PCM02929",
-        "WB523CF01PCM04311",
-        "WB523CF01PCM04664",
-        "WB523CF01PCM04972",
-        "WB523CF01RCN65955",
-        "WB523CF01RCP30385",
-        "WB523CF01RCP66268",
-        "WB523CF02PCM08206",
-        "WB523CF02RCP66702",
-        "WB523CF02RCS00135",
-        "WB523CF03PCM04990",
-        "WB523CF03PCM41327",
-        "WB523CF03PCM89460",
-        "WB523CF03RCN62359",
-        "WB523CF03RCN95524",
-        "WB523CF03RCP11319",
-        "WB523CF04PCM04352",
-        "WB523CF04RCN61060",
-        "WB523CF04RCP09191",
-        "WB523CF04RCP20708",
-        "WB523CF04RCR05969",
-        "WB523CF04RCR22884",
-        "WB523CF05RCN44641",
-        "WB523CF05RCN81205",
-        "WB523CF05RCN95699",
-        "WB523CF05RCP51773",
-        "WB523CF06RCP20922",
-        "WB523CF06RCP34349",
-        "WB523CF06RCP57405",
-        "WB523CF06RCR07660",
-        "WB523CF06SCU36177",
-        "WB523CF07NCK45131",
-        "WB523CF07PCM04684",
-        "WB523CF07RCR10745",
-        "WB523CF08RCN48957",
-        "WB523CF08RCP11199",
-        "WB523CF08RCP23529",
-        "WB523CF08RCP32585",
-        "WB523CF08RCP32621",
-        "WB523CF09RCP08408",
-        "WB523CF09RCP88275",
-        "WB523CF09SCU06364",
-        "WB523CF0XPCM05022",
-        "WB523CF0XRCP35813",
-        "WB523CF0XRCP93288",
-        "WB523CF0XRCR18810",
-        "WB533CF02PCK57629",
-        "WB533CF02PCM83489",
-        "WB533CF07RCP13613",
-        "WB533CF07RCP21856",
-        "WB533CF09PCM96837",
-        "WB543CF00TCV27455",
-        "WB543CF01TCW55221",
-        "WB543CF07TCW78549",
-        "WB543CF09TCW23150",
-        "WB543CF09TCW59730"
-      ]
-    },
     {
       "date": "2026-12-03",
       "vins": [
@@ -454,6 +388,73 @@
         "WB543CF09TCW23150",
         "WB543CF09TCW59730"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "vins": [
+        "WB523CF00RCN12776",
+        "WB523CF00RCN42540",
+        "WB523CF00RCN96890",
+        "WB523CF00RCP98872",
+        "WB523CF00RCR13499",
+        "WB523CF00RCR19741",
+        "WB523CF01PCM02929",
+        "WB523CF01PCM04664",
+        "WB523CF01PCM04972",
+        "WB523CF01PCM58451",
+        "WB523CF01RCN65955",
+        "WB523CF01RCP30385",
+        "WB523CF01RCP66268",
+        "WB523CF02PCM08206",
+        "WB523CF02RCN15078",
+        "WB523CF02RCP66702",
+        "WB523CF02RCS00135",
+        "WB523CF03PCM04990",
+        "WB523CF03PCM41327",
+        "WB523CF03PCM89460",
+        "WB523CF03RCN62359",
+        "WB523CF03RCN95524",
+        "WB523CF04NCK46446",
+        "WB523CF04PCM04352",
+        "WB523CF04RCP09191",
+        "WB523CF04RCP20708",
+        "WB523CF04RCP50064",
+        "WB523CF04RCR05969",
+        "WB523CF05RCN95766",
+        "WB523CF06RCP20922",
+        "WB523CF06RCP34349",
+        "WB523CF06RCP57405",
+        "WB523CF06RCR07660",
+        "WB523CF06SCU36177",
+        "WB523CF07PCM04684",
+        "WB523CF07RCP15504",
+        "WB523CF07RCP85469",
+        "WB523CF08RCN48957",
+        "WB523CF08RCP11199",
+        "WB523CF08RCP32585",
+        "WB523CF09RCP08408",
+        "WB523CF09RCP57544",
+        "WB523CF09RCP88275",
+        "WB523CF0XPCM05022",
+        "WB523CF0XRCN62343",
+        "WB523CF0XRCP35813",
+        "WB523CF0XRCP83084",
+        "WB523CF0XRCP93288",
+        "WB523CF0XRCP93369",
+        "WB523CF0XRCR07595",
+        "WB523CF0XRCR18810",
+        "WB533CF02PCK57629",
+        "WB533CF02PCM83489",
+        "WB533CF07RCP13613",
+        "WB533CF07RCP21856",
+        "WB533CF09PCM96837",
+        "WB533CF09RCP36990",
+        "WB543CF00TCV27455",
+        "WB543CF05TCU73909",
+        "WB543CF07TCW78549",
+        "WB543CF09TCW23150",
+        "WB543CF09TCW59730"
+      ]
     }
   ],
   "vehicles": {
@@ -465,10 +466,10 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 43990,
+        "price": 43450,
         "mileage": 24047,
-        "exteriorColor": "Aventurin Red Metallic",
-        "interiorColor": "Amido",
+        "exteriorColor": "Red",
+        "interiorColor": "Unspecified",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -477,7 +478,7 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98005",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
@@ -489,12 +490,6 @@
         "firstSeenDate": "2026-09-07"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 43990,
-          "mileage": 24047,
-          "dealer": "BMW of Bellevue"
-        },
         {
           "date": "2026-12-03",
           "price": 43990,
@@ -530,6 +525,12 @@
           "price": 43990,
           "mileage": 24047,
           "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 43450,
+          "mileage": 24047,
+          "dealer": "BMW of Bellevue"
         }
       ]
     },
@@ -543,7 +544,7 @@
         "trim": "xDrive50",
         "price": 30495,
         "mileage": 58068,
-        "exteriorColor": "Gray",
+        "exteriorColor": "Oxide Grey Metallic",
         "interiorColor": "Stonegray",
         "seats": 5,
         "drivetrain": "AWD",
@@ -560,17 +561,11 @@
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB523CF01PCM04972-1.jpg",
         "photoCount": 41,
-        "url": "https://bmwofmiddleburgheights.com/used/BMW/2023-BMW-iX-d4a9907cac1800cb2c48f8b617ac78b4.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2023-BMW-iX-xDrive50-WB523CF01PCM04972",
         "listedAt": "2026-08-09 03:30:16",
         "firstSeenDate": "2026-09-07"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 30295,
-          "mileage": 58068,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 30295,
@@ -603,6 +598,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 30495,
+          "mileage": 58068,
+          "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
           "price": 30495,
           "mileage": 58068,
           "dealer": "BMW of Spokane"
@@ -619,8 +620,8 @@
         "trim": "xDrive50",
         "price": 41995,
         "mileage": 29546,
-        "exteriorColor": "Blue",
-        "interiorColor": "White",
+        "exteriorColor": "Blue Ridge Mountain Metallic",
+        "interiorColor": "Oyster",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -636,17 +637,11 @@
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB523CF01PCM04664-1.jpg",
         "photoCount": 44,
-        "url": "https://bmwofmiddleburgheights.com/certified/BMW/2023-BMW-iX-6a006f80ac1849bfafd15ef5490b5cc4.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2023-BMW-iX-xDrive50-WB523CF01PCM04664",
         "listedAt": "2026-09-21 14:06:07",
         "firstSeenDate": "2026-09-07"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 41795,
-          "mileage": 29546,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 41795,
@@ -679,6 +674,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 41995,
+          "mileage": 29546,
+          "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
           "price": 41995,
           "mileage": 29546,
           "dealer": "BMW of Spokane"
@@ -717,12 +718,6 @@
         "firstSeenDate": "2026-09-07"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 40141,
-          "mileage": 26330,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 40341,
@@ -782,12 +777,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 47800,
-          "mileage": 14568,
-          "dealer": "Platinum Auto Sales"
-        },
-        {
           "date": "2026-12-03",
           "price": 47800,
           "mileage": 14568,
@@ -819,6 +808,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 47800,
+          "mileage": 14568,
+          "dealer": "Platinum Auto Sales"
+        },
+        {
+          "date": "2026-12-09",
           "price": 47800,
           "mileage": 14568,
           "dealer": "Platinum Auto Sales"
@@ -845,11 +840,11 @@
         "city": "Fife",
         "state": "WA",
         "zip": "98424",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF0XPCM05022-1.jpg",
         "photoCount": 31,
         "url": "https://bmwnorthwest.com/inventory/Used-2023-BMW-iX-xDrive50-WB523CF0XPCM05022",
@@ -857,12 +852,6 @@
         "firstSeenDate": "2026-09-07"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 43797,
-          "mileage": 35014,
-          "dealer": "BMW Northwest"
-        },
         {
           "date": "2026-12-03",
           "price": 43197,
@@ -895,6 +884,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 43197,
+          "mileage": 35014,
+          "dealer": "BMW Northwest"
+        },
+        {
+          "date": "2026-12-09",
           "price": 43197,
           "mileage": 35014,
           "dealer": "BMW Northwest"
@@ -921,24 +916,18 @@
         "city": "Spokane",
         "state": "WA",
         "zip": "99207",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
         "usageType": "Corporate Fleet",
         "image": "https://retail.photos.vin/WB523CF02RCS00135-1.jpg",
         "photoCount": 69,
-        "url": "https://bmwofmiddleburgheights.com/certified/BMW/2024-BMW-iX-aec62396ac184a9bba130ec3d762fcf6.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2024-BMW-iX-xDrive50-WB523CF02RCS00135",
         "listedAt": "2025-09-10 14:06:07",
         "firstSeenDate": "2026-09-07"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 45947,
-          "mileage": 21041,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 45947,
@@ -974,6 +963,12 @@
           "price": 46147,
           "mileage": 21041,
           "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 46147,
+          "mileage": 21041,
+          "dealer": "BMW of Spokane"
         }
       ]
     },
@@ -985,14 +980,14 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 47199,
+        "price": 46999,
         "mileage": 18946,
         "exteriorColor": "Blue",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Seattle Finest Motors",
+        "dealer": "Seattle Finest Motors LLC",
         "officialBrandDealer": false,
         "city": "Lynnwood",
         "state": "WA",
@@ -1001,7 +996,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF03RCN62359-1.jpg",
         "photoCount": 67,
         "url": "https://www.seattlefinestmotors.com/pre-owned-cars/detail/x/1572725",
@@ -1009,12 +1004,6 @@
         "firstSeenDate": "2026-09-07"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 47500,
-          "mileage": 18946,
-          "dealer": "Seattle Finest Motors"
-        },
         {
           "date": "2026-12-03",
           "price": 47500,
@@ -1050,6 +1039,12 @@
           "price": 47199,
           "mileage": 18946,
           "dealer": "Seattle Finest Motors"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 46999,
+          "mileage": 18946,
+          "dealer": "Seattle Finest Motors LLC"
         }
       ]
     },
@@ -1061,14 +1056,14 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 52195,
+        "price": 51995,
         "mileage": 13100,
         "exteriorColor": "Black",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Landmark Motors",
+        "dealer": "Landmark Motors Inc",
         "officialBrandDealer": false,
         "city": "Bellevue",
         "state": "WA",
@@ -1085,12 +1080,6 @@
         "firstSeenDate": "2026-09-07"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 52695,
-          "mileage": 13100,
-          "dealer": "Landmark Motors"
-        },
         {
           "date": "2026-12-03",
           "price": 52495,
@@ -1126,6 +1115,12 @@
           "price": 52195,
           "mileage": 13100,
           "dealer": "Landmark Motors"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 51995,
+          "mileage": 13100,
+          "dealer": "Landmark Motors Inc"
         }
       ]
     },
@@ -1137,23 +1132,23 @@
         "make": "BMW",
         "model": "iX",
         "trim": "M60",
-        "price": 62196,
+        "price": 61996,
         "mileage": 26172,
         "exteriorColor": "Gray",
-        "interiorColor": "Amido Perforated leather",
+        "interiorColor": "Unspecified",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Landmark Motors",
+        "dealer": "Landmark Motors Inc",
         "officialBrandDealer": false,
         "city": "Bellevue",
         "state": "WA",
         "zip": "98005",
         "cpo": false,
         "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Lease",
+        "accidentFree": false,
+        "accidentCount": 1,
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB533CF07RCP13613-1.jpg",
         "photoCount": 2,
         "url": "https://www.carfax.com/vehicle/WB533CF07RCP13613",
@@ -1161,12 +1156,6 @@
         "firstSeenDate": "2026-09-07"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 62196,
-          "mileage": 26172,
-          "dealer": "Landmark Motors"
-        },
         {
           "date": "2026-12-03",
           "price": 62196,
@@ -1202,46 +1191,12 @@
           "price": 62196,
           "mileage": 26172,
           "dealer": "Landmark Motors"
-        }
-      ]
-    },
-    "WB543CF01TCW55221": {
-      "lastKnown": {
-        "id": "wb543cf01tcw55221",
-        "vin": "WB543CF01TCW55221",
-        "year": 2026,
-        "make": "BMW",
-        "model": "iX",
-        "trim": "xDrive45",
-        "price": 63367,
-        "mileage": 1275,
-        "exteriorColor": "Dune Gray",
-        "interiorColor": "Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Electric",
-        "dealer": "BMW of Spokane",
-        "officialBrandDealer": true,
-        "city": "Spokane",
-        "state": "WA",
-        "zip": "99207",
-        "cpo": false,
-        "oneOwner": false,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Personal Use",
-        "image": "https://retail.photos.vin/WB543CF01TCW55221-1.jpg",
-        "photoCount": 70,
-        "url": "https://bmwofmiddleburgheights.com/used/BMW/2026-BMW-iX-00e14495ac1828a51474883996bbe80b.htm",
-        "listedAt": "2026-05-07 14:06:08",
-        "firstSeenDate": "2026-09-07"
-      },
-      "observations": [
+        },
         {
-          "date": "2026-12-02",
-          "price": 63367,
-          "mileage": 1275,
-          "dealer": "BMW of Spokane"
+          "date": "2026-12-09",
+          "price": 61996,
+          "mileage": 26172,
+          "dealer": "Landmark Motors Inc"
         }
       ]
     },
@@ -1255,8 +1210,8 @@
         "trim": "xDrive45",
         "price": 63495,
         "mileage": 5220,
-        "exteriorColor": "Beige",
-        "interiorColor": "Black",
+        "exteriorColor": "Dune Grey Metallic",
+        "interiorColor": "Black/Atlas Grey",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -1272,17 +1227,11 @@
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB543CF07TCW78549-1.jpg",
         "photoCount": 42,
-        "url": "https://bmwofmiddleburgheights.com/used/BMW/2026-BMW-iX-08299893ac1820d641fd65999d568998.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2026-BMW-iX-xDrive45-WB543CF07TCW78549",
         "listedAt": "2026-08-16 19:56:35",
         "firstSeenDate": "2026-09-07"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 63295,
-          "mileage": 5220,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 63295,
@@ -1315,6 +1264,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 63495,
+          "mileage": 5220,
+          "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
           "price": 63495,
           "mileage": 5220,
           "dealer": "BMW of Spokane"
@@ -1331,8 +1286,8 @@
         "trim": "xDrive45",
         "price": 62495,
         "mileage": 9926,
-        "exteriorColor": "White",
-        "interiorColor": "Black",
+        "exteriorColor": "Mineral White Metallic",
+        "interiorColor": "Black/Atlas Grey",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -1348,17 +1303,11 @@
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB543CF09TCW59730-1.jpg",
         "photoCount": 59,
-        "url": "https://bmwofmiddleburgheights.com/used/BMW/2026-BMW-iX-83c0d961ac1813b262e6ac101e69c553.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2026-BMW-iX-xDrive45-WB543CF09TCW59730",
         "listedAt": "2026-09-09 03:50:57",
         "firstSeenDate": "2026-09-11"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 62295,
-          "mileage": 9926,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 62295,
@@ -1391,6 +1340,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 62495,
+          "mileage": 9926,
+          "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
           "price": 62495,
           "mileage": 9926,
           "dealer": "BMW of Spokane"
@@ -1430,12 +1385,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 38283,
-          "mileage": 26649,
-          "dealer": "BMW of Lynnwood"
-        },
-        {
           "date": "2026-12-03",
           "price": 35999,
           "mileage": 26649,
@@ -1461,6 +1410,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 36199,
+          "mileage": 26649,
+          "dealer": "BMW of Lynnwood"
+        },
+        {
+          "date": "2026-12-09",
           "price": 36199,
           "mileage": 26649,
           "dealer": "BMW of Lynnwood"
@@ -1491,7 +1446,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF00RCN42540-1.jpg",
         "photoCount": 31,
         "url": "https://www.spencersautosale.com/Inventory/Details/51e9ac79-766c-4068-8e14-82b19a7bdb7e",
@@ -1499,12 +1454,6 @@
         "firstSeenDate": "2026-09-24"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 39191,
-          "mileage": 55286,
-          "dealer": "Spencer's Auto Sales"
-        },
         {
           "date": "2026-12-03",
           "price": 39191,
@@ -1537,6 +1486,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 38691,
+          "mileage": 55286,
+          "dealer": "Spencer's Auto Sales"
+        },
+        {
+          "date": "2026-12-09",
           "price": 38691,
           "mileage": 55286,
           "dealer": "Spencer's Auto Sales"
@@ -1576,12 +1531,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 39750,
-          "mileage": 34902,
-          "dealer": "Mercedes-Benz of Bellingham"
-        },
-        {
           "date": "2026-12-03",
           "price": 39750,
           "mileage": 34902,
@@ -1597,7 +1546,7 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 38691,
+        "price": 37991,
         "mileage": 44304,
         "exteriorColor": "White",
         "interiorColor": "Unspecified",
@@ -1621,12 +1570,6 @@
         "firstSeenDate": "2026-09-25"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 38691,
-          "mileage": 44304,
-          "dealer": "Legend Auto Sales"
-        },
         {
           "date": "2026-12-03",
           "price": 38691,
@@ -1660,6 +1603,12 @@
         {
           "date": "2026-12-08",
           "price": 38691,
+          "mileage": 44304,
+          "dealer": "Legend Auto Sales"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 37991,
           "mileage": 44304,
           "dealer": "Legend Auto Sales"
         }
@@ -1685,11 +1634,11 @@
         "city": "Seattle",
         "state": "WA",
         "zip": "98134",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WB543CF09TCW23150-1.jpg",
         "photoCount": 31,
         "url": "https://www.bmwseattle.com/inventory/certified-used-2026-bmw-ix-xdrive45-awd-suv-wb543cf09tcw23150/",
@@ -1697,12 +1646,6 @@
         "firstSeenDate": "2026-09-27"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 72714,
-          "mileage": 6737,
-          "dealer": "BMW Seattle"
-        },
         {
           "date": "2026-12-03",
           "price": 72714,
@@ -1735,6 +1678,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 72714,
+          "mileage": 6737,
+          "dealer": "BMW Seattle"
+        },
+        {
+          "date": "2026-12-09",
           "price": 72714,
           "mileage": 6737,
           "dealer": "BMW Seattle"
@@ -1768,17 +1717,11 @@
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB523CF04RCR05969-1.jpg",
         "photoCount": 42,
-        "url": "https://www.libertybayauto.com/inventory/used-2024-bmw-ix-xdrive50-awd-4d-sport-utility-wb523cf04rcr05969/",
+        "url": "https://www.ruddellauto.com/used-Port+Angeles-2024-BMW-iX-xDrive50-WB523CF04RCR05969",
         "listedAt": "2026-10-16 23:05:13",
         "firstSeenDate": "2026-10-17"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 46683,
-          "mileage": 35017,
-          "dealer": "Liberty Bay Auto Center"
-        },
         {
           "date": "2026-12-03",
           "price": 46683,
@@ -1811,6 +1754,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 46483,
+          "mileage": 35017,
+          "dealer": "Liberty Bay Auto"
+        },
+        {
+          "date": "2026-12-09",
           "price": 46483,
           "mileage": 35017,
           "dealer": "Liberty Bay Auto"
@@ -1825,7 +1774,7 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 47137,
+        "price": 46937,
         "mileage": 35340,
         "exteriorColor": "Black",
         "interiorColor": "Brown",
@@ -1838,7 +1787,7 @@
         "state": "WA",
         "zip": "99019",
         "cpo": false,
-        "oneOwner": true,
+        "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
         "usageType": "Personal Use",
@@ -1849,12 +1798,6 @@
         "firstSeenDate": "2026-10-22"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 46937,
-          "mileage": 35340,
-          "dealer": "Mercedes-Benz of Spokane"
-        },
         {
           "date": "2026-12-03",
           "price": 46937,
@@ -1890,6 +1833,12 @@
           "price": 47137,
           "mileage": 35340,
           "dealer": "Mercedes-Benz of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 46937,
+          "mileage": 35340,
+          "dealer": "Mercedes-Benz of Spokane"
         }
       ]
     },
@@ -1901,7 +1850,7 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 41904,
+        "price": 39813,
         "mileage": 48058,
         "exteriorColor": "Black",
         "interiorColor": "Black",
@@ -1920,17 +1869,11 @@
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB523CF01RCN65955-1.jpg",
         "photoCount": 38,
-        "url": "https://bmwofmiddleburgheights.com/used/BMW/2024-BMW-iX-6b7dfe92ac181183f6af7e15d6bba53b.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2024-BMW-iX-xDrive50-WB523CF01RCN65955",
         "listedAt": "2026-10-23 14:06:08",
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 41904,
-          "mileage": 48058,
-          "dealer": "BMW of Spokane"
-        },
         {
           "date": "2026-12-03",
           "price": 41704,
@@ -1966,6 +1909,12 @@
           "price": 41904,
           "mileage": 48058,
           "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 39813,
+          "mileage": 48058,
+          "dealer": "BMW of Spokane"
         }
       ]
     },
@@ -1977,10 +1926,10 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 47022,
+        "price": 44963,
         "mileage": 21949,
-        "exteriorColor": "Blue",
-        "interiorColor": "White",
+        "exteriorColor": "Blue Ridge Mountain Metallic",
+        "interiorColor": "Oyster",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -1989,24 +1938,18 @@
         "city": "Spokane",
         "state": "WA",
         "zip": "99207",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB523CF04RCP09191-1.jpg",
         "photoCount": 38,
-        "url": "https://bmwofmiddleburgheights.com/certified/BMW/2024-BMW-iX-6b7dffa2ac180c02c600039436cd32eb.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2024-BMW-iX-xDrive50-WB523CF04RCP09191",
         "listedAt": "2026-10-24 03:26:24",
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 47022,
-          "mileage": 21949,
-          "dealer": "BMW of Spokane"
-        },
         {
           "date": "2026-12-03",
           "price": 46822,
@@ -2042,6 +1985,12 @@
           "price": 47022,
           "mileage": 21949,
           "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 44963,
+          "mileage": 21949,
+          "dealer": "BMW of Spokane"
         }
       ]
     },
@@ -2053,10 +2002,10 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 49309,
+        "price": 47715,
         "mileage": 15939,
         "exteriorColor": "Gray",
-        "interiorColor": "White",
+        "interiorColor": "Oyster",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -2072,17 +2021,11 @@
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB523CF06RCP20922-1.jpg",
         "photoCount": 38,
-        "url": "https://bmwofmiddleburgheights.com/used/BMW/2024-BMW-iX-6b7e0503ac180c02c6000394231b805a.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2024-BMW-iX-xDrive50-WB523CF06RCP20922",
         "listedAt": "2026-10-23 14:06:07",
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 49109,
-          "mileage": 15939,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 49109,
@@ -2116,6 +2059,12 @@
         {
           "date": "2026-12-08",
           "price": 49309,
+          "mileage": 15939,
+          "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 47715,
           "mileage": 15939,
           "dealer": "BMW of Spokane"
         }
@@ -2129,10 +2078,10 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 46216,
+        "price": 43081,
         "mileage": 28595,
-        "exteriorColor": "Gray",
-        "interiorColor": "White",
+        "exteriorColor": "Oxide Grey Metallic",
+        "interiorColor": "Oyster",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -2141,24 +2090,18 @@
         "city": "Spokane",
         "state": "WA",
         "zip": "99207",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB523CF09RCP88275-1.jpg",
         "photoCount": 38,
-        "url": "https://bmwofmiddleburgheights.com/certified/BMW/2024-BMW-iX-6b7e02c1ac18224eefc6e7de339b17ad.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2024-BMW-iX-xDrive50-WB523CF09RCP88275",
         "listedAt": "2026-10-23 14:06:07",
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 46216,
-          "mileage": 28579,
-          "dealer": "BMW of Spokane"
-        },
         {
           "date": "2026-12-03",
           "price": 46216,
@@ -2192,6 +2135,12 @@
         {
           "date": "2026-12-08",
           "price": 46216,
+          "mileage": 28595,
+          "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 43081,
           "mileage": 28595,
           "dealer": "BMW of Spokane"
         }
@@ -2208,7 +2157,7 @@
         "price": 43043,
         "mileage": 40977,
         "exteriorColor": "Black",
-        "interiorColor": "Brown",
+        "interiorColor": "Castanea Chestnut",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -2224,17 +2173,11 @@
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB523CF0XRCR18810-1.jpg",
         "photoCount": 23,
-        "url": "https://bmwofmiddleburgheights.com/used/BMW/2024-BMW-iX-6b7e061cac181f3d0fc7ccd97880de4b.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2024-BMW-iX-xDrive50-WB523CF0XRCR18810",
         "listedAt": "2026-10-23 14:06:07",
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 43043,
-          "mileage": 40977,
-          "dealer": "BMW of Spokane"
-        },
         {
           "date": "2026-12-03",
           "price": 42843,
@@ -2270,6 +2213,12 @@
           "price": 43043,
           "mileage": 40977,
           "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 43043,
+          "mileage": 40977,
+          "dealer": "BMW of Spokane"
         }
       ]
     },
@@ -2293,24 +2242,18 @@
         "city": "Spokane",
         "state": "WA",
         "zip": "99207",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB533CF02PCK57629-1.jpg",
         "photoCount": 37,
-        "url": "https://bmwofmiddleburgheights.com/certified/BMW/2023-BMW-iX-6b7dfc1eac1855aa99cc24c38a7afbef.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2023-BMW-iX-M60-WB533CF02PCK57629",
         "listedAt": "2026-10-23 14:06:07",
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 47176,
-          "mileage": 53514,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 47176,
@@ -2346,6 +2289,12 @@
           "price": 47376,
           "mileage": 53514,
           "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 47376,
+          "mileage": 53514,
+          "dealer": "BMW of Spokane"
         }
       ]
     },
@@ -2357,23 +2306,23 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 39995,
+        "price": 40195,
         "mileage": 36471,
         "exteriorColor": "Blue",
         "interiorColor": "White",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Energy Auto Sales Monroe",
+        "dealer": "Energy Auto Sales",
         "officialBrandDealer": false,
         "city": "Monroe",
         "state": "WA",
         "zip": "98272",
         "cpo": false,
         "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Lease",
+        "accidentFree": false,
+        "accidentCount": 1,
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF02PCM08206-1.jpg",
         "photoCount": 33,
         "url": "https://www.energyautosales.com/auto/used-2023-bmw-ix-xdrive50/126987529/",
@@ -2381,12 +2330,6 @@
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 41429,
-          "mileage": 36471,
-          "dealer": "Energy Auto Sales"
-        },
         {
           "date": "2026-12-03",
           "price": 39995,
@@ -2422,6 +2365,12 @@
           "price": 39995,
           "mileage": 36471,
           "dealer": "Energy Auto Sales Monroe"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 40195,
+          "mileage": 36471,
+          "dealer": "Energy Auto Sales"
         }
       ]
     },
@@ -2458,12 +2407,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 46680,
-          "mileage": 23466,
-          "dealer": "Elliot Bay Ineos Grenadier"
-        },
-        {
           "date": "2026-12-03",
           "price": 46680,
           "mileage": 23466,
@@ -2488,7 +2431,7 @@
         "price": 47286,
         "mileage": 22590,
         "exteriorColor": "Gray",
-        "interiorColor": "Tan",
+        "interiorColor": "Mocha",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -2497,24 +2440,18 @@
         "city": "Spokane",
         "state": "WA",
         "zip": "99207",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB523CF01RCP30385-1.jpg",
         "photoCount": 26,
-        "url": "https://bmwofmiddleburgheights.com/certified/BMW/2024-BMW-iX-7af0e036ac18580b14c5a8bcd931474f.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2024-BMW-iX-xDrive50-WB523CF01RCP30385",
         "listedAt": "2026-10-27 13:27:45",
         "firstSeenDate": "2026-10-27"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 47086,
-          "mileage": 22590,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 47086,
@@ -2550,6 +2487,12 @@
           "price": 47286,
           "mileage": 22590,
           "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 47286,
+          "mileage": 22590,
+          "dealer": "BMW of Spokane"
         }
       ]
     },
@@ -2561,10 +2504,10 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 38969,
+        "price": 38090,
         "mileage": 64491,
         "exteriorColor": "Black",
-        "interiorColor": "White",
+        "interiorColor": "Oyster",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -2580,17 +2523,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF06RCP57405-1.jpg",
         "photoCount": 37,
-        "url": "https://bmwofmiddleburgheights.com/used/BMW/2024-BMW-iX-82e49fb6ac181f93afca8f15c282ba32.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2024-BMW-iX-xDrive50-WB523CF06RCP57405",
         "listedAt": "2026-10-27 14:06:08",
         "firstSeenDate": "2026-10-29"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 38769,
-          "mileage": 64491,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 38969,
@@ -2624,6 +2561,12 @@
         {
           "date": "2026-12-08",
           "price": 38969,
+          "mileage": 64491,
+          "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 38090,
           "mileage": 64491,
           "dealer": "BMW of Spokane"
         }
@@ -2637,7 +2580,7 @@
         "make": "BMW",
         "model": "iX",
         "trim": "M60",
-        "price": 53461,
+        "price": 52551,
         "mileage": 42317,
         "exteriorColor": "Black",
         "interiorColor": "Black",
@@ -2649,24 +2592,18 @@
         "city": "Spokane",
         "state": "WA",
         "zip": "99207",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB533CF07RCP21856-1.jpg",
         "photoCount": 38,
-        "url": "https://bmwofmiddleburgheights.com/certified/BMW/2024-BMW-iX-853cc330ac183c2372e0860bde255a91.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2024-BMW-iX-M60-WB533CF07RCP21856",
         "listedAt": "2026-10-29 03:46:19",
         "firstSeenDate": "2026-10-29"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 53261,
-          "mileage": 42330,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 53261,
@@ -2700,6 +2637,12 @@
         {
           "date": "2026-12-08",
           "price": 53461,
+          "mileage": 42317,
+          "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 52551,
           "mileage": 42317,
           "dealer": "BMW of Spokane"
         }
@@ -2715,7 +2658,7 @@
         "trim": "xDrive50",
         "price": 43500,
         "mileage": 45714,
-        "exteriorColor": "Storm Bay Metallic",
+        "exteriorColor": "Gray",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
@@ -2725,7 +2668,7 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98005",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
@@ -2737,12 +2680,6 @@
         "firstSeenDate": "2026-10-31"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 44990,
-          "mileage": 45714,
-          "dealer": "BMW of Bellevue"
-        },
         {
           "date": "2026-12-03",
           "price": 43500,
@@ -2775,6 +2712,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 43500,
+          "mileage": 45714,
+          "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-09",
           "price": 43500,
           "mileage": 45714,
           "dealer": "BMW of Bellevue"
@@ -2808,17 +2751,11 @@
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WB533CF09PCM96837-1.jpg",
         "photoCount": 22,
-        "url": "https://bmwofmiddleburgheights.com/used/BMW/2023-BMW-iX-8f8b1459ac18369ad684f9fd5c5cb4bc.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2023-BMW-iX-M60-WB533CF09PCM96837",
         "listedAt": "2026-10-31 03:47:02",
         "firstSeenDate": "2026-10-31"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 53795,
-          "mileage": 34430,
-          "dealer": "Driveway"
-        },
         {
           "date": "2026-12-03",
           "price": 53795,
@@ -2851,6 +2788,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 53995,
+          "mileage": 34430,
+          "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-09",
           "price": 53995,
           "mileage": 34430,
           "dealer": "BMW of Spokane"
@@ -2889,12 +2832,6 @@
         "firstSeenDate": "2026-11-02"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 44580,
-          "mileage": 30084,
-          "dealer": "J&A Auto Sales"
-        },
         {
           "date": "2026-12-03",
           "price": 44580,
@@ -2936,12 +2873,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 51597,
-          "mileage": 29349,
-          "dealer": "BMW Northwest"
-        },
-        {
           "date": "2026-12-03",
           "price": 51597,
           "mileage": 29349,
@@ -2977,7 +2908,7 @@
         "trim": "xDrive50",
         "price": 44990,
         "mileage": 32444,
-        "exteriorColor": "Oxide Grey Metallic",
+        "exteriorColor": "Gray",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
@@ -2991,7 +2922,7 @@
         "oneOwner": true,
         "accidentFree": false,
         "accidentCount": 1,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF08RCP11199-1.jpg",
         "photoCount": 31,
         "url": "https://www.autonation.com/cars/wb523cf08rcp11199/bmw-ix-2024",
@@ -2999,12 +2930,6 @@
         "firstSeenDate": "2026-11-10"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 44990,
-          "mileage": 32444,
-          "dealer": "BMW of Bellevue"
-        },
         {
           "date": "2026-12-03",
           "price": 44990,
@@ -3040,6 +2965,12 @@
           "price": 44990,
           "mileage": 32444,
           "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 44990,
+          "mileage": 32444,
+          "dealer": "BMW of Bellevue"
         }
       ]
     },
@@ -3053,12 +2984,12 @@
         "trim": "xDrive50",
         "price": 40998,
         "mileage": 36762,
-        "exteriorColor": "Black Sapphire Metallic",
-        "interiorColor": "Black Perforated SensaTec leatherette",
+        "exteriorColor": "Black",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "CarMax Lynnwood",
+        "dealer": "CarMax - Lynnwood",
         "officialBrandDealer": false,
         "city": "Lynnwood",
         "state": "WA",
@@ -3076,12 +3007,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 41998,
-          "mileage": 36762,
-          "dealer": "CarMax - Lynnwood"
-        },
-        {
           "date": "2026-12-03",
           "price": 41998,
           "mileage": 36762,
@@ -3116,6 +3041,12 @@
           "price": 40998,
           "mileage": 36762,
           "dealer": "CarMax Lynnwood"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 40998,
+          "mileage": 36762,
+          "dealer": "CarMax - Lynnwood"
         }
       ]
     },
@@ -3151,12 +3082,6 @@
         "firstSeenDate": "2026-11-12"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 45191,
-          "mileage": 31794,
-          "dealer": "Legend Auto Sales"
-        },
         {
           "date": "2026-12-03",
           "price": 45191,
@@ -3197,7 +3122,7 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 41999,
+        "price": 42199,
         "mileage": 29687,
         "exteriorColor": "Black",
         "interiorColor": "Unspecified",
@@ -3221,12 +3146,6 @@
         "firstSeenDate": "2026-11-13"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 42199,
-          "mileage": 29687,
-          "dealer": "Infiniti of Lynnwood"
-        },
         {
           "date": "2026-12-03",
           "price": 42199,
@@ -3260,6 +3179,12 @@
         {
           "date": "2026-12-08",
           "price": 41999,
+          "mileage": 29687,
+          "dealer": "Infiniti of Lynnwood"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 42199,
           "mileage": 29687,
           "dealer": "Infiniti of Lynnwood"
         }
@@ -3297,12 +3222,6 @@
         "firstSeenDate": "2026-11-14"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 46300,
-          "mileage": 29493,
-          "dealer": "BMW of Bellevue"
-        },
         {
           "date": "2026-12-03",
           "price": 45990,
@@ -3368,12 +3287,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 51400,
-          "mileage": 16753,
-          "dealer": "BMW of Bellevue"
-        },
-        {
           "date": "2026-12-03",
           "price": 50700,
           "mileage": 16753,
@@ -3421,8 +3334,8 @@
         "trim": "xDrive50",
         "price": 49750,
         "mileage": 20505,
-        "exteriorColor": "Black Sapphire Metallic",
-        "interiorColor": "Stonegray",
+        "exteriorColor": "Black",
+        "interiorColor": "Unspecified",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -3431,7 +3344,7 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98005",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
@@ -3443,12 +3356,6 @@
         "firstSeenDate": "2026-11-17"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 49750,
-          "mileage": 20505,
-          "dealer": "BMW of Bellevue"
-        },
         {
           "date": "2026-12-03",
           "price": 49750,
@@ -3481,6 +3388,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 49750,
+          "mileage": 20505,
+          "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-09",
           "price": 49750,
           "mileage": 20505,
           "dealer": "BMW of Bellevue"
@@ -3502,7 +3415,7 @@
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Elliott Bay Ineos Grenadier",
+        "dealer": "Elliot Bay Ineos Grenadier",
         "officialBrandDealer": false,
         "city": "Seattle",
         "state": "WA",
@@ -3519,12 +3432,6 @@
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 49680,
-          "mileage": 20954,
-          "dealer": "Elliot Bay Ineos Grenadier"
-        },
         {
           "date": "2026-12-03",
           "price": 49680,
@@ -3560,6 +3467,12 @@
           "price": 49680,
           "mileage": 20954,
           "dealer": "Elliott Bay Ineos Grenadier"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 49680,
+          "mileage": 20954,
+          "dealer": "Elliot Bay Ineos Grenadier"
         }
       ]
     },
@@ -3596,12 +3509,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 46879,
-          "mileage": 30019,
-          "dealer": "BMW of Tri-Cities"
-        },
-        {
           "date": "2026-12-03",
           "price": 46879,
           "mileage": 30019,
@@ -3633,6 +3540,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 46879,
+          "mileage": 30019,
+          "dealer": "BMW of Tri-Cities"
+        },
+        {
+          "date": "2026-12-09",
           "price": 46879,
           "mileage": 30019,
           "dealer": "BMW of Tri-Cities"
@@ -3671,12 +3584,6 @@
         "firstSeenDate": "2026-11-20"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 43998,
-          "mileage": 27434,
-          "dealer": "CarMax Spokane"
-        },
         {
           "date": "2026-12-03",
           "price": 43998,
@@ -3739,7 +3646,7 @@
         "oneOwner": false,
         "accidentFree": false,
         "accidentCount": 1,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF03PCM41327-1.jpg",
         "photoCount": 49,
         "url": "https://obrienautogroup.com/used/BMW/2023-BMW-iX-fbe6f3d6ac183dfb8bcccbedad17c325.htm",
@@ -3747,12 +3654,6 @@
         "firstSeenDate": "2026-11-21"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 42500,
-          "mileage": 20835,
-          "dealer": "Volkswagen of Kirkland"
-        },
         {
           "date": "2026-12-03",
           "price": 42500,
@@ -3788,6 +3689,12 @@
           "price": 42171,
           "mileage": 20835,
           "dealer": "Volkswagen of Kirkland"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 42171,
+          "mileage": 20835,
+          "dealer": "Volkswagen of Kirkland"
         }
       ]
     },
@@ -3801,34 +3708,28 @@
         "trim": "M60",
         "price": 55195,
         "mileage": 27769,
-        "exteriorColor": "Black Sapphire Metallic",
-        "interiorColor": "Castanea Chestnut",
+        "exteriorColor": "Black",
+        "interiorColor": "Brown",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Hyundai of Everett",
+        "dealer": "Genesis of Kirkland",
         "officialBrandDealer": false,
-        "city": "Everett",
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
+        "zip": "98034",
         "cpo": false,
         "oneOwner": false,
         "accidentFree": false,
         "accidentCount": 1,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB533CF02PCM83489-1.jpg",
-        "photoCount": 19,
-        "url": "https://www.speedwaychevrolet.com/used-Monroe-2023-BMW-iX-Sports+Activity+Vehicle-WB533CF02PCM83489",
+        "photoCount": 14,
+        "url": "https://www.leejohnsonchevrolet.com/used-Kirkland-2023-BMW-iX-Sports+Activity+Vehicle-WB533CF02PCM83489",
         "listedAt": "2026-11-21 00:00:00",
         "firstSeenDate": "2026-11-22"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 56195,
-          "mileage": 27769,
-          "dealer": "Genesis of Kirkland"
-        },
         {
           "date": "2026-12-03",
           "price": 55995,
@@ -3864,6 +3765,12 @@
           "price": 55195,
           "mileage": 27769,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 55195,
+          "mileage": 27769,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -3877,8 +3784,8 @@
         "trim": "xDrive50",
         "price": 48350,
         "mileage": 25735,
-        "exteriorColor": "Phytonic Blue Metallic",
-        "interiorColor": "Mocha",
+        "exteriorColor": "Blue",
+        "interiorColor": "Tan",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -3887,7 +3794,7 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98005",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": false,
         "accidentCount": 1,
@@ -3899,12 +3806,6 @@
         "firstSeenDate": "2026-11-24"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 49800,
-          "mileage": 25735,
-          "dealer": "BMW of Bellevue"
-        },
         {
           "date": "2026-12-03",
           "price": 49600,
@@ -3940,6 +3841,12 @@
           "price": 48350,
           "mileage": 25735,
           "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 48350,
+          "mileage": 25735,
+          "dealer": "BMW of Bellevue"
         }
       ]
     },
@@ -3951,9 +3858,9 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 44286,
+        "price": 42934,
         "mileage": 42092,
-        "exteriorColor": "Black",
+        "exteriorColor": "Black Sapphire Metallic",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
@@ -3970,17 +3877,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF00RCR19741-1.jpg",
         "photoCount": 32,
-        "url": "https://epicfordfd.cms.dealer.com/used/BMW/2024-BMW-iX-everett-wa-30ad8c2bac18265c5d7dcd3dfcfad011.htm",
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2024-BMW-iX-xDrive50-WB523CF00RCR19741",
         "listedAt": "2026-10-12 19:30:59",
         "firstSeenDate": "2026-10-16"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 46624,
-          "mileage": 42092,
-          "dealer": "BMW of Lynnwood"
-        },
         {
           "date": "2026-12-03",
           "price": 44086,
@@ -4010,6 +3911,12 @@
           "price": 44286,
           "mileage": 42092,
           "dealer": "BMW of Lynnwood"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 42934,
+          "mileage": 42092,
+          "dealer": "BMW of Lynnwood"
         }
       ]
     },
@@ -4021,9 +3928,9 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 46040,
+        "price": 44120,
         "mileage": 37582,
-        "exteriorColor": "Gray",
+        "exteriorColor": "Dark Graphite Metallic",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
@@ -4040,17 +3947,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF06RCP34349-1.jpg",
         "photoCount": 33,
-        "url": "https://epicfordfd.cms.dealer.com/used/BMW/2024-BMW-iX-everett-wa-59e05689ac184d9c701b55e0d6e656b0.htm",
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2024-BMW-iX-xDrive50-WB523CF06RCP34349",
         "listedAt": "2026-10-20 19:34:41",
         "firstSeenDate": "2026-10-25"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 45840,
-          "mileage": 37582,
-          "dealer": "BMW of Lynnwood"
-        },
         {
           "date": "2026-12-03",
           "price": 45840,
@@ -4078,6 +3979,12 @@
         {
           "date": "2026-12-08",
           "price": 46040,
+          "mileage": 37582,
+          "dealer": "BMW of Lynnwood"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 44120,
           "mileage": 37582,
           "dealer": "BMW of Lynnwood"
         }
@@ -4116,55 +4023,9 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 47071,
-          "mileage": 28993,
-          "dealer": "BMW of Lynnwood"
-        },
-        {
           "date": "2026-12-03",
           "price": 47071,
           "mileage": 28993,
-          "dealer": "BMW of Lynnwood"
-        }
-      ]
-    },
-    "WB523CF08RCP23529": {
-      "lastKnown": {
-        "id": "wb523cf08rcp23529",
-        "vin": "WB523CF08RCP23529",
-        "year": 2024,
-        "make": "BMW",
-        "model": "iX",
-        "trim": "xDrive50",
-        "price": 54172,
-        "mileage": 20833,
-        "exteriorColor": "Black",
-        "interiorColor": "Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Electric",
-        "dealer": "BMW of Lynnwood",
-        "officialBrandDealer": true,
-        "city": "Lynnwood",
-        "state": "WA",
-        "zip": "98037",
-        "cpo": false,
-        "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Personal Use",
-        "image": "https://retail.photos.vin/WB523CF08RCP23529-1.jpg",
-        "photoCount": 13,
-        "url": "https://epicfordfd.cms.dealer.com/used/BMW/2024-BMW-iX-everett-wa-0e5858b2ac1847f924a345f950a5c193.htm",
-        "listedAt": "2026-11-24 00:00:00",
-        "firstSeenDate": "2026-11-25"
-      },
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 54172,
-          "mileage": 20833,
           "dealer": "BMW of Lynnwood"
         }
       ]
@@ -4177,14 +4038,14 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 40195,
+        "price": 39995,
         "mileage": 53416,
         "exteriorColor": "Gray",
         "interiorColor": "White",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Landmark Motors",
+        "dealer": "Landmark Motors Inc",
         "officialBrandDealer": false,
         "city": "Bellevue",
         "state": "WA",
@@ -4201,12 +4062,6 @@
         "firstSeenDate": "2026-11-26"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 39995,
-          "mileage": 53416,
-          "dealer": "Landmark Motors Inc"
-        },
         {
           "date": "2026-12-03",
           "price": 39995,
@@ -4242,6 +4097,12 @@
           "price": 40195,
           "mileage": 53416,
           "dealer": "Landmark Motors"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 39995,
+          "mileage": 53416,
+          "dealer": "Landmark Motors Inc"
         }
       ]
     },
@@ -4324,12 +4185,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 50990,
-          "mileage": 35610,
-          "dealer": "BMW Northwest"
-        },
-        {
           "date": "2026-12-03",
           "price": 50990,
           "mileage": 35610,
@@ -4364,6 +4219,12 @@
           "price": 51190,
           "mileage": 35616,
           "dealer": "BMW Northwest"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 51190,
+          "mileage": 35616,
+          "dealer": "BMW Northwest"
         }
       ]
     },
@@ -4375,14 +4236,14 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 44195,
+        "price": 43995,
         "mileage": 41463,
         "exteriorColor": "Gray",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Landmark Motors",
+        "dealer": "Landmark Motors Inc",
         "officialBrandDealer": false,
         "city": "Bellevue",
         "state": "WA",
@@ -4400,12 +4261,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 43995,
-          "mileage": 41463,
-          "dealer": "Landmark Motors Inc"
-        },
-        {
           "date": "2026-12-03",
           "price": 43995,
           "mileage": 41463,
@@ -4440,6 +4295,12 @@
           "price": 44195,
           "mileage": 41463,
           "dealer": "Landmark Motors"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 43995,
+          "mileage": 41463,
+          "dealer": "Landmark Motors Inc"
         }
       ]
     },
@@ -4475,12 +4336,6 @@
         "firstSeenDate": "2026-11-29"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 51990,
-          "mileage": 28953,
-          "dealer": "BMW Northwest"
-        },
         {
           "date": "2026-12-03",
           "price": 51990,
@@ -4528,12 +4383,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 53190,
-          "mileage": 20310,
-          "dealer": "BMW Northwest"
-        },
-        {
           "date": "2026-12-03",
           "price": 53190,
           "mileage": 20310,
@@ -4551,12 +4400,12 @@
         "trim": "xDrive50",
         "price": 48998,
         "mileage": 15589,
-        "exteriorColor": "Phytonic Blue Metallic",
-        "interiorColor": "Oyster Perforated SensaTec leatherette",
+        "exteriorColor": "Blue",
+        "interiorColor": "Tan",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "CarMax Spokane",
+        "dealer": "CarMax - Spokane",
         "officialBrandDealer": false,
         "city": "Spokane Valley",
         "state": "WA",
@@ -4565,7 +4414,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Corporate Fleet",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF04RCP20708-1.jpg",
         "photoCount": 2,
         "url": "https://www.carmax.com/car/29288255",
@@ -4573,12 +4422,6 @@
         "firstSeenDate": "2026-11-30"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 48998,
-          "mileage": 15589,
-          "dealer": "CarMax Spokane"
-        },
         {
           "date": "2026-12-03",
           "price": 48998,
@@ -4614,6 +4457,12 @@
           "price": 48998,
           "mileage": 15589,
           "dealer": "CarMax Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 48998,
+          "mileage": 15589,
+          "dealer": "CarMax - Spokane"
         }
       ]
     },
@@ -4649,12 +4498,6 @@
         "firstSeenDate": "2026-12-01"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 52190,
-          "mileage": 15391,
-          "dealer": "BMW of Bellevue"
-        },
         {
           "date": "2026-12-03",
           "price": 52190,
@@ -4696,12 +4539,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 64187,
-          "mileage": 8276,
-          "dealer": "Lexus of Seattle"
-        },
-        {
           "date": "2026-12-03",
           "price": 64187,
           "mileage": 8276,
@@ -4733,6 +4570,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 63690,
+          "mileage": 8276,
+          "dealer": "Land Rover Lynnwood"
+        },
+        {
+          "date": "2026-12-09",
           "price": 63690,
           "mileage": 8276,
           "dealer": "Land Rover Lynnwood"
@@ -4749,7 +4592,7 @@
         "trim": "xDrive50",
         "price": 45990,
         "mileage": 32965,
-        "exteriorColor": "Black Sapphire Metallic",
+        "exteriorColor": "Black",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
@@ -4759,24 +4602,18 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98005",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": false,
         "accidentCount": 1,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF0XRCP93288-1.jpg",
-        "photoCount": 2,
+        "photoCount": 3,
         "url": "https://www.autonation.com/cars/wb523cf0xrcp93288/bmw-ix-2024",
         "listedAt": "2026-11-30 08:00:00",
         "firstSeenDate": "2026-12-02"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 48190,
-          "mileage": 32949,
-          "dealer": "BMW of Bellevue"
-        },
         {
           "date": "2026-12-03",
           "price": 45990,
@@ -4809,6 +4646,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 45990,
+          "mileage": 32965,
+          "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-09",
           "price": 45990,
           "mileage": 32965,
           "dealer": "BMW of Bellevue"
@@ -4882,6 +4725,12 @@
           "price": 35195,
           "mileage": 73446,
           "dealer": "ZAG Motors Lynnwood"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 35195,
+          "mileage": 73446,
+          "dealer": "ZAG Motors Lynnwood"
         }
       ]
     },
@@ -4905,7 +4754,7 @@
         "city": "Seattle",
         "state": "WA",
         "zip": "98134",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
@@ -4943,6 +4792,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 49999,
+          "mileage": 30352,
+          "dealer": "BMW Seattle"
+        },
+        {
+          "date": "2026-12-09",
           "price": 49999,
           "mileage": 30352,
           "dealer": "BMW Seattle"
@@ -5004,6 +4859,12 @@
           "price": 49999,
           "mileage": 34215,
           "dealer": "BMW Seattle"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 49999,
+          "mileage": 34215,
+          "dealer": "BMW Seattle"
         }
       ]
     },
@@ -5027,13 +4888,13 @@
         "city": "Seattle",
         "state": "WA",
         "zip": "98134",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB533CF09RCP36990-1.jpg",
-        "photoCount": 2,
+        "photoCount": 34,
         "url": "https://www.bmwseattle.com/inventory/certified-used-2024-bmw-ix-m60-awd-suv-wb533cf09rcp36990/",
         "listedAt": "2026-11-30 17:11:18",
         "firstSeenDate": "2026-12-05"
@@ -5059,6 +4920,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 68999,
+          "mileage": 8445,
+          "dealer": "BMW Seattle"
+        },
+        {
+          "date": "2026-12-09",
           "price": 68999,
           "mileage": 8445,
           "dealer": "BMW Seattle"
@@ -5114,6 +4981,12 @@
           "price": 36995,
           "mileage": 51267,
           "dealer": "Lithia Chrysler Dodge Jeep Ram FIAT of Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 36995,
+          "mileage": 51267,
+          "dealer": "Lithia Chrysler Dodge Jeep Ram FIAT of Spokane"
         }
       ]
     },
@@ -5163,6 +5036,12 @@
         },
         {
           "date": "2026-12-08",
+          "price": 39999,
+          "mileage": 50340,
+          "dealer": "BMW Seattle"
+        },
+        {
+          "date": "2026-12-09",
           "price": 39999,
           "mileage": 50340,
           "dealer": "BMW Seattle"
@@ -5218,6 +5097,12 @@
           "price": 49999,
           "mileage": 15621,
           "dealer": "BMW Seattle"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 49999,
+          "mileage": 15621,
+          "dealer": "BMW Seattle"
         }
       ]
     },
@@ -5229,14 +5114,14 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 46195,
+        "price": 45995,
         "mileage": 25744,
         "exteriorColor": "Gray",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Landmark Motors",
+        "dealer": "Landmark Motors Inc",
         "officialBrandDealer": false,
         "city": "Bellevue",
         "state": "WA",
@@ -5270,6 +5155,12 @@
           "price": 46195,
           "mileage": 25744,
           "dealer": "Landmark Motors"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 45995,
+          "mileage": 25744,
+          "dealer": "Landmark Motors Inc"
         }
       ]
     },
@@ -5283,7 +5174,7 @@
         "trim": "xDrive50",
         "price": 49990,
         "mileage": 20849,
-        "exteriorColor": "Black Sapphire Metallic",
+        "exteriorColor": "Black",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
@@ -5293,11 +5184,11 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98005",
-        "cpo": true,
-        "oneOwner": null,
-        "accidentFree": null,
-        "accidentCount": null,
-        "usageType": "Not listed",
+        "cpo": false,
+        "oneOwner": true,
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF04RCP50064-1.jpg",
         "photoCount": 2,
         "url": "https://www.autonation.com/cars/wb523cf04rcp50064/bmw-ix-2024",
@@ -5316,6 +5207,12 @@
           "price": 49990,
           "mileage": 20849,
           "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 49990,
+          "mileage": 20849,
+          "dealer": "BMW of Bellevue"
         }
       ]
     },
@@ -5329,7 +5226,7 @@
         "trim": "xDrive50",
         "price": 48990,
         "mileage": 24187,
-        "exteriorColor": "Aventurin Red Metallic",
+        "exteriorColor": "Red",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
@@ -5339,11 +5236,11 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98005",
-        "cpo": true,
-        "oneOwner": null,
-        "accidentFree": null,
-        "accidentCount": null,
-        "usageType": "Not listed",
+        "cpo": false,
+        "oneOwner": true,
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF07RCP15504-1.jpg",
         "photoCount": 2,
         "url": "https://www.autonation.com/cars/wb523cf07rcp15504/bmw-ix-2024",
@@ -5362,6 +5259,12 @@
           "price": 48990,
           "mileage": 24187,
           "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 48990,
+          "mileage": 24187,
+          "dealer": "BMW of Bellevue"
         }
       ]
     },
@@ -5373,7 +5276,7 @@
         "make": "BMW",
         "model": "iX",
         "trim": "xDrive50",
-        "price": 51990,
+        "price": 52190,
         "mileage": 19534,
         "exteriorColor": "Black",
         "interiorColor": "White",
@@ -5385,11 +5288,11 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98005",
-        "cpo": true,
-        "oneOwner": null,
-        "accidentFree": null,
-        "accidentCount": null,
-        "usageType": "Not listed",
+        "cpo": false,
+        "oneOwner": true,
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WB523CF09RCP57544-1.jpg",
         "photoCount": 2,
         "url": "https://www.autonation.com/cars/wb523cf09rcp57544/bmw-ix-2024",
@@ -5408,6 +5311,12 @@
           "price": 51990,
           "mileage": 19534,
           "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 52190,
+          "mileage": 19534,
+          "dealer": "BMW of Bellevue"
         }
       ]
     },
@@ -5422,7 +5331,7 @@
         "price": 53190,
         "mileage": 24016,
         "exteriorColor": "White",
-        "interiorColor": "Black",
+        "interiorColor": "Unspecified",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -5454,6 +5363,12 @@
           "price": 53190,
           "mileage": 24016,
           "dealer": "BMW Northwest"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 53190,
+          "mileage": 24016,
+          "dealer": "BMW Northwest"
         }
       ]
     },
@@ -5467,8 +5382,8 @@
         "trim": "xDrive50",
         "price": 51190,
         "mileage": 36882,
-        "exteriorColor": "Gray",
-        "interiorColor": "Black",
+        "exteriorColor": "Blue",
+        "interiorColor": "Unspecified",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -5500,6 +5415,12 @@
           "price": 51190,
           "mileage": 36882,
           "dealer": "BMW Northwest"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 51190,
+          "mileage": 36882,
+          "dealer": "BMW Northwest"
         }
       ]
     },
@@ -5514,7 +5435,7 @@
         "price": 51190,
         "mileage": 36109,
         "exteriorColor": "Gray",
-        "interiorColor": "Tan",
+        "interiorColor": "Unspecified",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -5545,6 +5466,92 @@
           "date": "2026-12-08",
           "price": 51190,
           "mileage": 36109,
+          "dealer": "BMW Northwest"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 51190,
+          "mileage": 36109,
+          "dealer": "BMW Northwest"
+        }
+      ]
+    },
+    "WB543CF05TCU73909": {
+      "lastKnown": {
+        "id": "wb543cf05tcu73909",
+        "vin": "WB543CF05TCU73909",
+        "year": 2026,
+        "make": "BMW",
+        "model": "iX",
+        "trim": "xDrive45",
+        "price": 59200,
+        "mileage": 5819,
+        "exteriorColor": "Beige",
+        "interiorColor": "Black/Atlas Grey",
+        "seats": 5,
+        "drivetrain": null,
+        "powertrain": "Electric",
+        "dealer": "BMW of Spokane",
+        "officialBrandDealer": true,
+        "city": "Spokane",
+        "state": "WA",
+        "zip": "99207",
+        "cpo": false,
+        "oneOwner": null,
+        "accidentFree": null,
+        "accidentCount": null,
+        "usageType": "Not listed",
+        "image": "https://retail.photos.vin/WB543CF05TCU73909-1.jpg",
+        "photoCount": 6,
+        "url": "https://www.bmwofspokane.com/used-Spokane-2026-BMW-iX-xDrive45-WB543CF05TCU73909",
+        "listedAt": "2026-12-09 02:30:52",
+        "firstSeenDate": "2026-09-07"
+      },
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "price": 59200,
+          "mileage": 5819,
+          "dealer": "BMW of Spokane"
+        }
+      ]
+    },
+    "WB523CF0XRCP83084": {
+      "lastKnown": {
+        "id": "wb523cf0xrcp83084",
+        "vin": "WB523CF0XRCP83084",
+        "year": 2024,
+        "make": "BMW",
+        "model": "iX",
+        "trim": "xDrive50",
+        "price": 53190,
+        "mileage": 21716,
+        "exteriorColor": "Blue",
+        "interiorColor": "Tan",
+        "seats": 5,
+        "drivetrain": "AWD",
+        "powertrain": "Electric",
+        "dealer": "BMW Northwest",
+        "officialBrandDealer": true,
+        "city": "Fife",
+        "state": "WA",
+        "zip": "98424",
+        "cpo": false,
+        "oneOwner": true,
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Personal Use",
+        "image": "https://retail.photos.vin/WB523CF0XRCP83084-1.jpg",
+        "photoCount": 2,
+        "url": "https://bmwnorthwest.com/inventory/Used-2024-BMW-iX-xDrive50-WB523CF0XRCP83084",
+        "listedAt": "2026-12-09 03:44:48",
+        "firstSeenDate": "2026-12-09"
+      },
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "price": 53190,
+          "mileage": 21716,
           "dealer": "BMW Northwest"
         }
       ]

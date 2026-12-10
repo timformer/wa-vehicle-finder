@@ -1,39 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-07T22:51:47.554696+00:00",
+  "updatedAt": "2026-12-10T00:05:10.692631+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-01",
-      "vins": [
-        "ZASFAKBN1J7C16709",
-        "ZASFAKBN3J7B88430",
-        "ZASFAKEV7J7C13812",
-        "ZASFAKNN6J7B82312",
-        "ZASFAKNN9J7B59218",
-        "ZASFAKPN2J7B73894",
-        "ZASFAKPN2J7B79355",
-        "ZASFAKPN2J7B91876",
-        "ZASFAKPN3J7B81647",
-        "ZASFAKPN5J7B84890",
-        "ZASFAKPN8J7B89551",
-        "ZASPAJAN2K7C35786",
-        "ZASPAJAN4K7C45445",
-        "ZASPAKAN0P7D64638",
-        "ZASPAKAN1M7D15489",
-        "ZASPAKAN5K7C67850",
-        "ZASPAKBN1M7C98594",
-        "ZASPAKBN2N7D32012",
-        "ZASPAKBN3N7D29264",
-        "ZASPAKBN3P7D57939",
-        "ZASPAKBN4K7C30223",
-        "ZASPAKBN5M7D18345",
-        "ZASPAKBN6N7D41117",
-        "ZASPAKBN7P7D67955",
-        "ZASPAKBN9R7D71511",
-        "ZASPAKEV4N7D46523",
-        "ZASPAKEV5R7D79293"
-      ]
-    },
     {
       "date": "2026-12-03",
       "vins": [
@@ -123,6 +91,36 @@
         "ZASPAKBN7P7D67955",
         "ZASPAKEV4N7D46523"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "vins": [
+        "ZASFAKBN1J7C16709",
+        "ZASFAKBN3J7B88430",
+        "ZASFAKNN6J7B82312",
+        "ZASFAKNN9J7B59218",
+        "ZASFAKPN2J7B73894",
+        "ZASFAKPN2J7B79355",
+        "ZASFAKPN2J7B91876",
+        "ZASFAKPN5J7B84890",
+        "ZASFAKPN8J7B89551",
+        "ZASPAJAN2K7C35786",
+        "ZASPAJAN4K7C45445",
+        "ZASPAKAN0P7D64638",
+        "ZASPAKAN1M7D15489",
+        "ZASPAKAN5K7C67850",
+        "ZASPAKBN1M7C98594",
+        "ZASPAKBN2N7D32012",
+        "ZASPAKBN3M7D14309",
+        "ZASPAKBN3N7D29264",
+        "ZASPAKBN3P7D57939",
+        "ZASPAKBN4K7C30223",
+        "ZASPAKBN6N7D41117",
+        "ZASPAKBN6P7D64304",
+        "ZASPAKBN7P7D67955",
+        "ZASPAKBN9P7D67908",
+        "ZASPAKEV4N7D46523"
+      ]
     }
   ],
   "vehicles": {
@@ -158,12 +156,6 @@
         "firstSeenDate": "2026-10-12"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 28499,
-          "mileage": 34402,
-          "dealer": "Prestige Motors, Inc"
-        },
         {
           "date": "2026-12-03",
           "price": 28699,
@@ -205,12 +197,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 29995,
-          "mileage": 25283,
-          "dealer": "Maserati of Seattle"
-        },
-        {
           "date": "2026-12-03",
           "price": 28195,
           "mileage": 25283,
@@ -224,6 +210,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 29995,
+          "mileage": 25291,
+          "dealer": "Maserati of Seattle"
+        },
+        {
+          "date": "2026-12-09",
           "price": 29995,
           "mileage": 25291,
           "dealer": "Maserati of Seattle"
@@ -251,10 +243,10 @@
         "state": "WA",
         "zip": "98203",
         "cpo": false,
-        "oneOwner": true,
-        "accidentFree": false,
-        "accidentCount": 1,
-        "usageType": "Personal Use",
+        "oneOwner": false,
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Corporate Fleet",
         "image": "https://retail.photos.vin/ZASPAKBN3N7D29264-1.jpg",
         "photoCount": 41,
         "url": "https://www.spencersautosale.com/Inventory/Details/e09b1062-25ff-4009-85d7-4b4ec0a17049",
@@ -262,12 +254,6 @@
         "firstSeenDate": "2026-10-12"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 23191,
-          "mileage": 43998,
-          "dealer": "Spencer's Auto Sales"
-        },
         {
           "date": "2026-12-03",
           "price": 23191,
@@ -282,6 +268,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 23191,
+          "mileage": 43998,
+          "dealer": "Spencer's Auto Sales"
+        },
+        {
+          "date": "2026-12-09",
           "price": 23191,
           "mileage": 43998,
           "dealer": "Spencer's Auto Sales"
@@ -312,20 +304,14 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Fleet",
         "image": "https://retail.photos.vin/ZASPAKEV4N7D46523-1.jpg",
-        "photoCount": 3,
+        "photoCount": 2,
         "url": "https://www.uniquemotorsnw.com/pre-owned-cars/detail/x/1474656",
         "listedAt": "2026-03-18 07:00:00",
         "firstSeenDate": "2026-10-12"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 54000,
-          "mileage": 30524,
-          "dealer": "Unique Motors Seattle"
-        },
         {
           "date": "2026-12-03",
           "price": 54000,
@@ -340,6 +326,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 53450,
+          "mileage": 30642,
+          "dealer": "Unique Motors Seattle"
+        },
+        {
+          "date": "2026-12-09",
           "price": 53450,
           "mileage": 30642,
           "dealer": "Unique Motors Seattle"
@@ -370,7 +362,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Lease",
         "image": "https://retail.photos.vin/ZASPAKAN0P7D64638-1.jpg",
         "photoCount": 31,
         "url": "https://bmwnorthwest.com/inventory/Used-2023-Alfa_Romeo-Stelvio-Sprint-ZASPAKAN0P7D64638",
@@ -378,12 +370,6 @@
         "firstSeenDate": "2026-10-12"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 23497,
-          "mileage": 28649,
-          "dealer": "BMW Northwest"
-        },
         {
           "date": "2026-12-03",
           "price": 24997,
@@ -398,6 +384,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 24997,
+          "mileage": 28649,
+          "dealer": "BMW Northwest"
+        },
+        {
+          "date": "2026-12-09",
           "price": 24997,
           "mileage": 28649,
           "dealer": "BMW Northwest"
@@ -437,12 +429,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 24195,
-          "mileage": 52441,
-          "dealer": "Parkway Auto"
-        },
-        {
           "date": "2026-12-05",
           "price": 24195,
           "mileage": 52441,
@@ -450,6 +436,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 24195,
+          "mileage": 52441,
+          "dealer": "Parkway Auto"
+        },
+        {
+          "date": "2026-12-09",
           "price": 24195,
           "mileage": 52441,
           "dealer": "Parkway Auto"
@@ -489,12 +481,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 17987,
-          "mileage": 86033,
-          "dealer": "Maxx Autos Plus Tacoma"
-        },
-        {
           "date": "2026-12-03",
           "price": 17987,
           "mileage": 86033,
@@ -508,6 +494,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 14988,
+          "mileage": 86092,
+          "dealer": "GT Auto Sales"
+        },
+        {
+          "date": "2026-12-09",
           "price": 14988,
           "mileage": 86092,
           "dealer": "GT Auto Sales"
@@ -547,12 +539,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 13900,
-          "mileage": 58646,
-          "dealer": "Bud Clary Hyundai"
-        },
-        {
           "date": "2026-12-03",
           "price": 13900,
           "mileage": 58646,
@@ -582,9 +568,9 @@
         "zip": "98409",
         "cpo": false,
         "oneOwner": false,
-        "accidentFree": false,
-        "accidentCount": 1,
-        "usageType": "Multiple Use",
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Corporate Fleet",
         "image": "https://retail.photos.vin/ZASFAKPN2J7B79355-1.jpg",
         "photoCount": 53,
         "url": "https://www.autolist.com/alfa+romeo-stelvio#vin=ZASFAKPN2J7B79355",
@@ -592,12 +578,6 @@
         "firstSeenDate": "2026-10-12"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 13699,
-          "mileage": 70342,
-          "dealer": "Expo Auto LLC"
-        },
         {
           "date": "2026-12-03",
           "price": 13499,
@@ -612,6 +592,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 13499,
+          "mileage": 70342,
+          "dealer": "Expo Auto"
+        },
+        {
+          "date": "2026-12-09",
           "price": 13499,
           "mileage": 70342,
           "dealer": "Expo Auto"
@@ -640,9 +626,9 @@
         "zip": "98037",
         "cpo": false,
         "oneOwner": false,
-        "accidentFree": false,
-        "accidentCount": 1,
-        "usageType": "Personal Use",
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Corporate Fleet",
         "image": "https://retail.photos.vin/ZASPAJAN2K7C35786-1.jpg",
         "photoCount": 22,
         "url": "https://www.lakesideautoconnection.net/details/used-2019-alfa-romeo-stelvio/126480058",
@@ -650,12 +636,6 @@
         "firstSeenDate": "2026-10-12"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 14195,
-          "mileage": 78610,
-          "dealer": "Lakeside Auto"
-        },
         {
           "date": "2026-12-03",
           "price": 14195,
@@ -670,6 +650,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 14195,
+          "mileage": 78610,
+          "dealer": "Lakeside Auto"
+        },
+        {
+          "date": "2026-12-09",
           "price": 14195,
           "mileage": 78610,
           "dealer": "Lakeside Auto"
@@ -698,9 +684,9 @@
         "zip": "98901",
         "cpo": false,
         "oneOwner": false,
-        "accidentFree": false,
-        "accidentCount": 1,
-        "usageType": "Multiple Use",
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Corporate Fleet",
         "image": "https://retail.photos.vin/ZASFAKNN9J7B59218-1.jpg",
         "photoCount": 24,
         "url": "https://www.carshoppersyakima.com/details/used-2018-alfa-romeo-stelvio/126962318",
@@ -708,12 +694,6 @@
         "firstSeenDate": "2026-10-12"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 14680,
-          "mileage": 67276,
-          "dealer": "Auto Shoppers LLC"
-        },
         {
           "date": "2026-12-03",
           "price": 14680,
@@ -731,6 +711,12 @@
           "price": 15450,
           "mileage": 67276,
           "dealer": "Autoshopper of Yakima"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 15450,
+          "mileage": 67276,
+          "dealer": "Autoshopper of Yakima"
         }
       ]
     },
@@ -741,11 +727,11 @@
         "year": 2019,
         "make": "Alfa Romeo",
         "model": "Stelvio",
-        "trim": "Ti Lusso",
-        "price": 16800,
+        "trim": "Ti Sport",
+        "price": 17000,
         "mileage": 54026,
-        "exteriorColor": "Black",
-        "interiorColor": "Black",
+        "exteriorColor": "Vulcano Black Metallic",
+        "interiorColor": "Black premium leather",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
@@ -758,7 +744,7 @@
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Fleet",
         "image": "https://retail.photos.vin/ZASPAKBN4K7C30223-1.jpg",
         "photoCount": 24,
         "url": "https://newtonkia.cms.dealer.com/used/Alfa-Romeo/2019-Alfa-Romeo-Stelvio-6267626dac180b21af76d646e32ec0ae.htm",
@@ -766,12 +752,6 @@
         "firstSeenDate": "2026-10-12"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 16700,
-          "mileage": 54026,
-          "dealer": "Go Kia Tacoma"
-        },
         {
           "date": "2026-12-03",
           "price": 16700,
@@ -787,6 +767,12 @@
         {
           "date": "2026-12-07",
           "price": 16800,
+          "mileage": 54026,
+          "dealer": "Go Kia Tacoma"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 17000,
           "mileage": 54026,
           "dealer": "Go Kia Tacoma"
         }
@@ -825,12 +811,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 11350,
-          "mileage": 93723,
-          "dealer": "Lux Auto Sales LLC"
-        },
-        {
           "date": "2026-12-03",
           "price": 11350,
           "mileage": 93723,
@@ -847,6 +827,12 @@
           "price": 11350,
           "mileage": 93723,
           "dealer": "Lux Auto Sales"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 11350,
+          "mileage": 93723,
+          "dealer": "Lux Auto Sales"
         }
       ]
     },
@@ -858,7 +844,7 @@
         "make": "Alfa Romeo",
         "model": "Stelvio",
         "trim": "Sport",
-        "price": 15850,
+        "price": 15495,
         "mileage": 55827,
         "exteriorColor": "Black",
         "interiorColor": "Brown",
@@ -883,12 +869,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 15850,
-          "mileage": 55827,
-          "dealer": "Lux Auto Sales LLC"
-        },
-        {
           "date": "2026-12-03",
           "price": 15850,
           "mileage": 55827,
@@ -903,6 +883,12 @@
         {
           "date": "2026-12-07",
           "price": 15850,
+          "mileage": 55827,
+          "dealer": "Lux Auto Sales"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 15495,
           "mileage": 55827,
           "dealer": "Lux Auto Sales"
         }
@@ -930,8 +916,8 @@
         "zip": "98032",
         "cpo": false,
         "oneOwner": true,
-        "accidentFree": false,
-        "accidentCount": 1,
+        "accidentFree": true,
+        "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/ZASPAKBN6N7D41117-1.jpg",
         "photoCount": 19,
@@ -940,12 +926,6 @@
         "firstSeenDate": "2026-10-12"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 25187,
-          "mileage": 25195,
-          "dealer": "Bowen Scarff Ford Lincoln"
-        },
         {
           "date": "2026-12-03",
           "price": 25187,
@@ -963,46 +943,12 @@
           "price": 25187,
           "mileage": 25195,
           "dealer": "Bowen Scarff Ford"
-        }
-      ]
-    },
-    "ZASPAKEV5R7D79293": {
-      "lastKnown": {
-        "id": "zaspakev5r7d79293",
-        "vin": "ZASPAKEV5R7D79293",
-        "year": 2024,
-        "make": "Alfa Romeo",
-        "model": "Stelvio",
-        "trim": "Quadrifoglio Super Sport",
-        "price": 65650,
-        "mileage": 19907,
-        "exteriorColor": "Gray",
-        "interiorColor": "Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Gasoline",
-        "dealer": "Park Place LTD",
-        "officialBrandDealer": false,
-        "city": "Bellevue",
-        "state": "WA",
-        "zip": "98005",
-        "cpo": false,
-        "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Personal Use",
-        "image": "https://retail.photos.vin/ZASPAKEV5R7D79293-1.jpg",
-        "photoCount": 134,
-        "url": "https://www.parkplaceltd.com/used-Bellevue-2024-Alfa+Romeo-Stelvio-Quadrifoglio-ZASPAKEV5R7D79293",
-        "listedAt": "2026-07-05 14:00:24",
-        "firstSeenDate": "2026-10-14"
-      },
-      "observations": [
+        },
         {
-          "date": "2026-12-01",
-          "price": 65650,
-          "mileage": 19907,
-          "dealer": "Park Place LTD"
+          "date": "2026-12-09",
+          "price": 25187,
+          "mileage": 25195,
+          "dealer": "Bowen Scarff Ford"
         }
       ]
     },
@@ -1039,12 +985,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 23995,
-          "mileage": 24273,
-          "dealer": "Autoplex Motors"
-        },
-        {
           "date": "2026-12-03",
           "price": 23995,
           "mileage": 24273,
@@ -1058,6 +998,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 23995,
+          "mileage": 24273,
+          "dealer": "Autoplex Motors"
+        },
+        {
+          "date": "2026-12-09",
           "price": 23995,
           "mileage": 24273,
           "dealer": "Autoplex Motors"
@@ -1097,12 +1043,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 16999,
-          "mileage": 62501,
-          "dealer": "One Stop Yakima"
-        },
-        {
           "date": "2026-12-03",
           "price": 16999,
           "mileage": 62501,
@@ -1116,6 +1056,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 16999,
+          "mileage": 62490,
+          "dealer": "One Stop Motors"
+        },
+        {
+          "date": "2026-12-09",
           "price": 16999,
           "mileage": 62490,
           "dealer": "One Stop Motors"
@@ -1146,11 +1092,11 @@
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Multiple Use",
+        "usageType": "Corporate Fleet",
         "image": "https://retail.photos.vin/ZASPAKBN3M7D14309-1.jpg",
         "photoCount": 20,
         "url": "https://www.warrentonkia.net/viewdetails/used/zaspakbn3m7d14309/2021-alfa-romeo-stelvio-suv",
-        "listedAt": "2026-10-21 17:04:08",
+        "listedAt": "2026-10-21 17:00:27",
         "firstSeenDate": "2026-11-07"
       },
       "observations": [
@@ -1162,6 +1108,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 222050,
+          "mileage": 64883,
+          "dealer": "One Stop Motors"
+        },
+        {
+          "date": "2026-12-09",
           "price": 222050,
           "mileage": 64883,
           "dealer": "One Stop Motors"
@@ -1192,7 +1144,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Lease",
         "image": "https://retail.photos.vin/ZASFAKPN2J7B73894-1.jpg",
         "photoCount": 32,
         "url": "https://www.autonation.com/cars/zasfakpn2j7b73894/alfa-romeo-stelvio-2018",
@@ -1200,12 +1152,6 @@
         "firstSeenDate": "2026-11-09"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 17600,
-          "mileage": 34883,
-          "dealer": "BMW of Bellevue"
-        },
         {
           "date": "2026-12-03",
           "price": 17550,
@@ -1220,6 +1166,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 17550,
+          "mileage": 34883,
+          "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-09",
           "price": 17550,
           "mileage": 34883,
           "dealer": "BMW of Bellevue"
@@ -1250,7 +1202,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Lease",
         "image": "https://retail.photos.vin/ZASFAKBN1J7C16709-1.jpg",
         "photoCount": 4,
         "url": "https://www.legacy-autosales.com/details/used-2018-alfa-romeo-stelvio/130754478",
@@ -1258,12 +1210,6 @@
         "firstSeenDate": "2026-11-09"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 12999,
-          "mileage": 104664,
-          "dealer": "Legacy Auto Sales 1 LLC"
-        },
         {
           "date": "2026-12-03",
           "price": 12999,
@@ -1278,6 +1224,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 12999,
+          "mileage": 104664,
+          "dealer": "Legacy Auto Sales"
+        },
+        {
+          "date": "2026-12-09",
           "price": 12999,
           "mileage": 104664,
           "dealer": "Legacy Auto Sales"
@@ -1305,10 +1257,10 @@
         "state": "WA",
         "zip": "98037",
         "cpo": false,
-        "oneOwner": true,
+        "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Lease",
         "image": "https://retail.photos.vin/ZASPAKBN1M7C98594-1.jpg",
         "photoCount": 2,
         "url": null,
@@ -1316,12 +1268,6 @@
         "firstSeenDate": "2026-11-11"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 27087,
-          "mileage": 37443,
-          "dealer": "Infiniti of Lynnwood"
-        },
         {
           "date": "2026-12-03",
           "price": 26887,
@@ -1336,6 +1282,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 26887,
+          "mileage": 37443,
+          "dealer": "Infiniti of Lynnwood"
+        },
+        {
+          "date": "2026-12-09",
           "price": 26887,
           "mileage": 37443,
           "dealer": "Infiniti of Lynnwood"
@@ -1366,7 +1318,7 @@
         "oneOwner": false,
         "accidentFree": false,
         "accidentCount": 1,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Fleet",
         "image": "https://retail.photos.vin/ZASFAKPN8J7B89551-1.jpg",
         "photoCount": 2,
         "url": "https://www.autolist.com/alfa+romeo-stelvio#vin=ZASFAKPN8J7B89551",
@@ -1374,12 +1326,6 @@
         "firstSeenDate": "2026-11-13"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 17470,
-          "mileage": 51559,
-          "dealer": "Mega Auto Sales"
-        },
         {
           "date": "2026-12-03",
           "price": 17470,
@@ -1394,6 +1340,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 15385,
+          "mileage": 51559,
+          "dealer": "Mega Auto Sales"
+        },
+        {
+          "date": "2026-12-09",
           "price": 15385,
           "mileage": 51559,
           "dealer": "Mega Auto Sales"
@@ -1433,12 +1385,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 14999,
-          "mileage": 39542,
-          "dealer": "H&N Auto Sales"
-        },
-        {
           "date": "2026-12-03",
           "price": 14999,
           "mileage": 39542,
@@ -1452,6 +1398,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 14999,
+          "mileage": 39542,
+          "dealer": "H&N Auto Sales"
+        },
+        {
+          "date": "2026-12-09",
           "price": 14999,
           "mileage": 39542,
           "dealer": "H&N Auto Sales"
@@ -1490,12 +1442,6 @@
         "firstSeenDate": "2026-11-21"
       },
       "observations": [
-        {
-          "date": "2026-12-01",
-          "price": 22119,
-          "mileage": 87105,
-          "dealer": "Land Rover Lynnwood"
-        },
         {
           "date": "2026-12-03",
           "price": 22119,
@@ -1543,12 +1489,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 22857,
-          "mileage": 51900,
-          "dealer": "Nissan of Kirkland"
-        },
-        {
           "date": "2026-12-03",
           "price": 22857,
           "mileage": 51900,
@@ -1589,12 +1529,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 21795,
-          "mileage": 47487,
-          "dealer": "Gee Automotive"
-        },
-        {
           "date": "2026-12-03",
           "price": 21795,
           "mileage": 47487,
@@ -1611,6 +1545,12 @@
           "price": 21795,
           "mileage": 47487,
           "dealer": "Porsche Spokane"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 21795,
+          "mileage": 47487,
+          "dealer": "Porsche Spokane"
         }
       ]
     },
@@ -1621,8 +1561,8 @@
         "year": 2023,
         "make": "Alfa Romeo",
         "model": "Stelvio",
-        "trim": "Veloce",
-        "price": 26798,
+        "trim": "Ti",
+        "price": 27377,
         "mileage": 29481,
         "exteriorColor": "Alfa Rosso",
         "interiorColor": "Black leather",
@@ -1640,8 +1580,8 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/ZASPAKBN9P7D67908-1.jpg",
-        "photoCount": 2,
-        "url": "https://fiatusaofgreer.com/new/Alfa-Romeo/2023-Alfa-Romeo-Stelvio-b3664d650a0e094a1247bc5c69923c0b.htm",
+        "photoCount": 27,
+        "url": "https://westhillsautoplex.com/used/Alfa-Romeo/2023-Alfa-Romeo-Stelvio-2137e52dac18182097495ba8e95da889.htm",
         "listedAt": "2026-11-14 02:16:44",
         "firstSeenDate": "2026-11-29"
       },
@@ -1655,6 +1595,12 @@
         {
           "date": "2026-12-05",
           "price": 26798,
+          "mileage": 29481,
+          "dealer": "West Hills Chrysler Dodge Jeep Ram"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 27377,
           "mileage": 29481,
           "dealer": "West Hills Chrysler Dodge Jeep Ram"
         }
@@ -1693,12 +1639,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-01",
-          "price": 30100,
-          "mileage": 17953,
-          "dealer": "Ferrari of Seattle"
-        },
-        {
           "date": "2026-12-03",
           "price": 30100,
           "mileage": 17953,
@@ -1712,6 +1652,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 29900,
+          "mileage": 17953,
+          "dealer": "Ferrari of Seattle"
+        },
+        {
+          "date": "2026-12-09",
           "price": 29900,
           "mileage": 17953,
           "dealer": "Ferrari of Seattle"
@@ -1744,14 +1690,20 @@
         "accidentCount": 0,
         "usageType": "Lease",
         "image": "https://retail.photos.vin/ZASPAKBN6P7D64304-1.jpg",
-        "photoCount": 6,
-        "url": "https://www.tituswillchevroletgmccadillac.com/used-Olympia-2023-Alfa+Romeo-Stelvio-Veloce-ZASPAKBN6P7D64304",
+        "photoCount": 5,
+        "url": "https://www.tituswillgmc.com/used-Olympia-2023-Alfa+Romeo-Stelvio-Veloce-ZASPAKBN6P7D64304",
         "listedAt": "2026-12-02 20:39:47",
         "firstSeenDate": "2026-12-07"
       },
       "observations": [
         {
           "date": "2026-12-07",
+          "price": 29888,
+          "mileage": 23397,
+          "dealer": "Titus-Will Used Cars - Lakewood"
+        },
+        {
+          "date": "2026-12-09",
           "price": 29888,
           "mileage": 23397,
           "dealer": "Titus-Will Used Cars - Lakewood"

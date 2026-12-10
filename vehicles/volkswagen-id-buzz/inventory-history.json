@@ -1,25 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-08T21:21:26.682813+00:00",
+  "updatedAt": "2026-12-10T00:04:55.869259+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-02",
-      "vins": [
-        "WVG2WVEB2SH003366",
-        "WVG5WVEB2SH026823",
-        "WVG6YVEB3SH019572",
-        "WVG6YVEB3SH045993",
-        "WVG6YVEB4SH047882",
-        "WVG6YVEB7SH020952",
-        "WVG6YVEB9SH046131",
-        "WVG6YVEBXSH007600",
-        "WVGAWVEB7SH005996",
-        "WVGNYVEB3SH056813",
-        "WVGNYVEBXSH052905",
-        "WVGNYVEBXSH056453",
-        "WVGRWVEB2SH044787"
-      ]
-    },
     {
       "date": "2026-12-03",
       "vins": [
@@ -103,6 +85,15 @@
         "WVG6YVEB9SH046131",
         "WVGNYVEBXSH052905"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "vins": [
+        "WVG6YVEB7SH020952",
+        "WVG6YVEB8SH007126",
+        "WVG6YVEB9SH046131",
+        "WVGRWVEB2SH044787"
+      ]
     }
   ],
   "vehicles": {
@@ -138,12 +129,6 @@
         "firstSeenDate": "2026-10-17"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 200,
-          "mileage": 7299,
-          "dealer": "Wilder Chrysler Jeep Dodge Ram"
-        },
         {
           "date": "2026-12-03",
           "price": 200,
@@ -208,12 +193,6 @@
         "firstSeenDate": "2026-10-19"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 59088,
-          "mileage": 5219,
-          "dealer": "Volkswagen of Kirkland"
-        },
         {
           "date": "2026-12-03",
           "price": 59088,
@@ -319,12 +298,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 70988,
-          "mileage": 1032,
-          "dealer": "Volkswagen of Kirkland"
-        },
-        {
           "date": "2026-12-03",
           "price": 70988,
           "mileage": 1032,
@@ -383,12 +356,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 64967,
-          "mileage": 8615,
-          "dealer": "Volkswagen of Puyallup"
-        },
-        {
           "date": "2026-12-03",
           "price": 64967,
           "mileage": 8615,
@@ -440,12 +407,6 @@
         "firstSeenDate": "2026-11-15"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 71088,
-          "mileage": 14985,
-          "dealer": "Volkswagen of Kirkland"
-        },
         {
           "date": "2026-12-03",
           "price": 71088,
@@ -504,12 +465,6 @@
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 65790,
-          "mileage": 8819,
-          "dealer": "Campbell Nissan of Edmonds"
-        },
         {
           "date": "2026-12-03",
           "price": 65790,
@@ -575,12 +530,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 200,
-          "mileage": 17738,
-          "dealer": "Wilder Chrysler Jeep Dodge Ram"
-        },
-        {
           "date": "2026-12-03",
           "price": 200,
           "mileage": 17738,
@@ -612,46 +561,6 @@
         }
       ]
     },
-    "WVGAWVEB7SH005996": {
-      "lastKnown": {
-        "id": "wvgawveb7sh005996",
-        "vin": "WVGAWVEB7SH005996",
-        "year": 2025,
-        "make": "Volkswagen",
-        "model": "ID. Buzz",
-        "trim": "Pro S",
-        "price": 56296,
-        "mileage": 4028,
-        "exteriorColor": "Silver Metallic",
-        "interiorColor": "Copper",
-        "seats": 7,
-        "drivetrain": "RWD",
-        "powertrain": "Electric",
-        "dealer": "Dick Hannah Volkswagen",
-        "officialBrandDealer": true,
-        "city": "Vancouver",
-        "state": "WA",
-        "zip": "98662",
-        "cpo": true,
-        "oneOwner": false,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Lease Use",
-        "image": "https://retail.photos.vin/WVGAWVEB7SH005996-1.jpg",
-        "photoCount": 51,
-        "url": "https://www.dickhannahvolkswagen.com/inventory/certified-used-2025-volkswagen-id-buzz-pro-s-rwd-4d-passenger-van-wvgawveb7sh005996/",
-        "listedAt": "2026-11-13 08:00:00",
-        "firstSeenDate": "2026-11-18"
-      },
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 56296,
-          "mileage": 4028,
-          "dealer": "Dick Hannah Volkswagen"
-        }
-      ]
-    },
     "WVGRWVEB2SH044787": {
       "lastKnown": {
         "id": "wvgrwveb2sh044787",
@@ -660,36 +569,30 @@
         "make": "Volkswagen",
         "model": "ID. Buzz",
         "trim": "Pro S Plus",
-        "price": 63445,
-        "mileage": 19287,
+        "price": 63645,
+        "mileage": 16292,
         "exteriorColor": "Orange",
         "interiorColor": "Dune",
         "seats": 7,
         "drivetrain": "RWD",
         "powertrain": "Electric",
-        "dealer": "Volkswagen of Puyallup",
-        "officialBrandDealer": true,
+        "dealer": "Buick GMC of Puyallup",
+        "officialBrandDealer": false,
         "city": "Puyallup",
         "state": "WA",
         "zip": "98371",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WVGRWVEB2SH044787-1.jpg",
-        "photoCount": 9,
-        "url": "https://subaruofpuyallup.com/used/Volkswagen/2025-Volkswagen-ID.-Buzz-for-sale-Tacoma-WA-d9ecd748ac18053f4b4d852e9a19edc7.htm",
+        "photoCount": 7,
+        "url": "https://www.kiaofeverett.com/used-Everett-2025-Volkswagen-ID+Buzz-Pro+S+Plus-WVGRWVEB2SH044787",
         "listedAt": "2026-11-13 21:33:20",
         "firstSeenDate": "2026-11-18"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 64998,
-          "mileage": 19287,
-          "dealer": "Volkswagen of Puyallup"
-        },
         {
           "date": "2026-12-03",
           "price": 64998,
@@ -713,6 +616,12 @@
           "price": 63445,
           "mileage": 19287,
           "dealer": "Volkswagen of Puyallup"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 63645,
+          "mileage": 16292,
+          "dealer": "Buick GMC of Puyallup"
         }
       ]
     },
@@ -776,36 +685,30 @@
         "make": "Volkswagen",
         "model": "ID. Buzz",
         "trim": "1st Edition",
-        "price": 69952,
+        "price": 70152,
         "mileage": 1951,
         "exteriorColor": "Candy White",
         "interiorColor": "Dune",
         "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Volkswagen of Puyallup",
-        "officialBrandDealer": true,
+        "dealer": "Buick GMC of Puyallup",
+        "officialBrandDealer": false,
         "city": "Puyallup",
         "state": "WA",
         "zip": "98371",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WVG6YVEB7SH020952-1.jpg",
-        "photoCount": 46,
-        "url": "https://subaruofpuyallup.com/used/Volkswagen/2025-Volkswagen-ID.-Buzz-for-sale-Tacoma-WA-ef3be53fac1805c6995ee19bf7c8a932.htm",
+        "photoCount": 41,
+        "url": "https://www.kiaofeverett.com/used-Everett-2025-Volkswagen-ID+Buzz-1st+Edition-WVG6YVEB7SH020952",
         "listedAt": "2026-11-17 21:33:20",
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 70899,
-          "mileage": 1951,
-          "dealer": "Volkswagen of Puyallup"
-        },
         {
           "date": "2026-12-03",
           "price": 70899,
@@ -829,6 +732,12 @@
           "price": 69952,
           "mileage": 1951,
           "dealer": "Volkswagen of Puyallup"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 70152,
+          "mileage": 1951,
+          "dealer": "Buick GMC of Puyallup"
         }
       ]
     },
@@ -864,12 +773,6 @@
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 66988,
-          "mileage": 17186,
-          "dealer": "Volkswagen of Kirkland"
-        },
         {
           "date": "2026-12-03",
           "price": 64988,
@@ -929,12 +832,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-02",
-          "price": 66675,
-          "mileage": 10825,
-          "dealer": "Dick Hannah Volkswagen"
-        },
-        {
           "date": "2026-12-05",
           "price": 66675,
           "mileage": 10835,
@@ -969,11 +866,11 @@
         "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "University Audi Lynnwood",
-        "officialBrandDealer": false,
-        "city": "Lynnwood",
+        "dealer": "University Volkswagen",
+        "officialBrandDealer": true,
+        "city": "Seattle",
         "state": "WA",
-        "zip": "98037",
+        "zip": "98105",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -981,17 +878,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WVG6YVEB9SH046131-1.jpg",
         "photoCount": 5,
-        "url": "https://www.universityaudilynnwood.com/used-Lynnwood-2025-Volkswagen-ID+Buzz-1st+Edition-WVG6YVEB9SH046131",
+        "url": "https://www.universityvw.com/used-Seattle-2025-Volkswagen-ID+Buzz-1st+Edition-WVG6YVEB9SH046131",
         "listedAt": "2026-11-18 00:00:00",
         "firstSeenDate": "2026-11-25"
       },
       "observations": [
-        {
-          "date": "2026-12-02",
-          "price": 67199,
-          "mileage": 16255,
-          "dealer": "University Volkswagen"
-        },
         {
           "date": "2026-12-03",
           "price": 67199,
@@ -1021,6 +912,12 @@
           "price": 67199,
           "mileage": 16255,
           "dealer": "University Audi Lynnwood"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 67199,
+          "mileage": 16255,
+          "dealer": "University Volkswagen"
         }
       ]
     },
@@ -1039,8 +936,8 @@
         "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Volkswagen of Puyallup",
-        "officialBrandDealer": true,
+        "dealer": "Buick GMC of Puyallup",
+        "officialBrandDealer": false,
         "city": "Puyallup",
         "state": "WA",
         "zip": "98371",
@@ -1051,7 +948,7 @@
         "usageType": "Multiple Use",
         "image": "https://retail.photos.vin/WVG6YVEB8SH007126-1.jpg",
         "photoCount": 7,
-        "url": "https://subaruofpuyallup.com/used/Volkswagen/2025-Volkswagen-ID.-Buzz-for-sale-Tacoma-WA-3b641027ac18037e9f76b2d2911ead28.htm",
+        "url": "https://www.buickgmcofpuyallup.com/used-Puyallup-2025-Volkswagen-ID+Buzz-1st+Edition-WVG6YVEB8SH007126",
         "listedAt": "2026-12-02 21:33:20",
         "firstSeenDate": "2026-12-04"
       },
@@ -1073,6 +970,12 @@
           "price": 68995,
           "mileage": 5957,
           "dealer": "Volkswagen of Puyallup"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 68995,
+          "mileage": 5957,
+          "dealer": "Buick GMC of Puyallup"
         }
       ]
     },
