@@ -1,15 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-11T08:32:26.467261+00:00",
+  "updatedAt": "2026-12-12T08:45:52.939016+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-05",
-      "vins": [
-        "ZN682AVM0P7433932",
-        "ZN682AVM5P7413045",
-        "ZN6PMDAA7R7450247"
-      ]
-    },
     {
       "date": "2026-12-06",
       "vins": [
@@ -61,6 +53,15 @@
         "ZN682AVM5P7413045",
         "ZN6PMDAA7R7450247"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "vins": [
+        "ZN682AVM0P7433932",
+        "ZN682AVM5P7407908",
+        "ZN682AVM5P7413045",
+        "ZN6PMDAA7R7450247"
+      ]
     }
   ],
   "vehicles": {
@@ -75,11 +76,11 @@
         "price": 28980,
         "mileage": 43502,
         "exteriorColor": "White",
-        "interiorColor": "Black premium leather",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "South Tacoma Auto",
+        "dealer": "South Tacoma Auto Sales, Inc.",
         "officialBrandDealer": false,
         "city": "Tacoma",
         "state": "WA",
@@ -96,12 +97,6 @@
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-05",
-          "price": 28980,
-          "mileage": 43502,
-          "dealer": "South Tacoma Auto Sales, Inc."
-        },
         {
           "date": "2026-12-06",
           "price": 28980,
@@ -137,6 +132,12 @@
           "price": 28980,
           "mileage": 43502,
           "dealer": "South Tacoma Auto"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 28980,
+          "mileage": 43502,
+          "dealer": "South Tacoma Auto Sales, Inc."
         }
       ]
     },
@@ -167,17 +168,11 @@
         "usageType": "Rental Use",
         "image": "https://retail.photos.vin/ZN682AVM0P7433932-1.jpg",
         "photoCount": 23,
-        "url": "https://newtonkia.cms.dealer.com/used/Maserati/2023-Maserati-Grecale-da365929ac180cb6fbf5ec49e1b4faa9.htm",
+        "url": "https://shelbykia.com/used/Maserati/2023-Maserati-Grecale-da365929ac180cb6fbf5ec49e1b4faa9.htm",
         "listedAt": "2026-04-29 14:00:51",
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-05",
-          "price": 32800,
-          "mileage": 40305,
-          "dealer": "Go Kia Tacoma"
-        },
         {
           "date": "2026-12-06",
           "price": 32800,
@@ -213,6 +208,12 @@
           "price": 32000,
           "mileage": 40305,
           "dealer": "Go Kia Tacoma"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 32000,
+          "mileage": 40305,
+          "dealer": "Go Kia Tacoma"
         }
       ]
     },
@@ -242,18 +243,12 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/ZN682AVM5P7413045-1.jpg",
-        "photoCount": 76,
+        "photoCount": 71,
         "url": "https://epicfordfd.cms.dealer.com/used/Maserati/2023-Maserati-Grecale-everett-wa-6429e85aac18580bd9dc5bbe2ac2e965.htm",
         "listedAt": "2026-10-22 21:53:50",
         "firstSeenDate": "2026-10-23"
       },
       "observations": [
-        {
-          "date": "2026-12-05",
-          "price": 30209,
-          "mileage": 41675,
-          "dealer": "Roger Jobs Volkswagen"
-        },
         {
           "date": "2026-12-06",
           "price": 30209,
@@ -286,6 +281,12 @@
         },
         {
           "date": "2026-12-11",
+          "price": 29070,
+          "mileage": 41675,
+          "dealer": "Audi Bellingham"
+        },
+        {
+          "date": "2026-12-12",
           "price": 29070,
           "mileage": 41675,
           "dealer": "Audi Bellingham"
@@ -344,6 +345,12 @@
         },
         {
           "date": "2026-12-11",
+          "price": 25990,
+          "mileage": 72367,
+          "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-12",
           "price": 25990,
           "mileage": 72367,
           "dealer": "BMW of Bellevue"
