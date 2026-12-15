@@ -1,38 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-13T09:08:44.589469+00:00",
+  "updatedAt": "2026-12-15T10:51:44.145558+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-07",
-      "vins": [
-        "4JGGM1CB0PA009318",
-        "4JGGM1CB0PA009965",
-        "4JGGM1CB0PA028449",
-        "4JGGM1CB1PA005617",
-        "4JGGM1CB1PA009313",
-        "4JGGM1CB1PA028444",
-        "4JGGM1CB2PA020711",
-        "4JGGM1CB2PA027805",
-        "4JGGM1CB2SA063471",
-        "4JGGM1CB3PA013461",
-        "4JGGM1CB3PA031572",
-        "4JGGM1CB4PA029264",
-        "4JGGM1CB6PA027824",
-        "4JGGM1CB6PA033316",
-        "4JGGM1CB7PA027251",
-        "4JGGM1CB8PA013021",
-        "4JGGM1CB8PA016923",
-        "4JGGM1CB9PA029261",
-        "4JGGM1CB9PA034539",
-        "4JGGM1CBXPA010105",
-        "4JGGM1CBXRA043320",
-        "4JGGM2CB1PA019457",
-        "4JGGM2CB5PA021065",
-        "4JGGM2CB7PA037199",
-        "4JGGM5DB2RA031409",
-        "4JGGM5DB9RA002473"
-      ]
-    },
     {
       "date": "2026-12-09",
       "vins": [
@@ -139,6 +108,44 @@
         "4JGGM5DB2RA031409",
         "4JGGM5DB9RA002473"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "vins": [
+        "4JGGM1CB0PA009318",
+        "4JGGM1CB0PA009965",
+        "4JGGM1CB0PA024885",
+        "4JGGM1CB0PA028449",
+        "4JGGM1CB1PA005620",
+        "4JGGM1CB1PA009313",
+        "4JGGM1CB1PA028444",
+        "4JGGM1CB2PA016318",
+        "4JGGM1CB2PA020711",
+        "4JGGM1CB2PA027805",
+        "4JGGM1CB2SA063471",
+        "4JGGM1CB3PA013461",
+        "4JGGM1CB3PA026310",
+        "4JGGM1CB3PA031572",
+        "4JGGM1CB3RA056863",
+        "4JGGM1CB4PA029264",
+        "4JGGM1CB6PA033316",
+        "4JGGM1CB7PA003743",
+        "4JGGM1CB7PA027251",
+        "4JGGM1CB8PA013021",
+        "4JGGM1CB8PA016923",
+        "4JGGM1CB9PA022889",
+        "4JGGM1CB9PA029261",
+        "4JGGM1CB9PA034539",
+        "4JGGM1CBXPA010105",
+        "4JGGM1CBXRA043320",
+        "4JGGM2BBXTA075330",
+        "4JGGM2CB0PA036458",
+        "4JGGM2CB1PA019457",
+        "4JGGM2CB5PA019719",
+        "4JGGM2CB7PA037199",
+        "4JGGM5DB2RA031409",
+        "4JGGM5DB9RA002473"
+      ]
     }
   ],
   "vehicles": {
@@ -150,7 +157,7 @@
         "make": "Mercedes-Benz",
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
-        "price": 45104,
+        "price": 44904,
         "mileage": 5037,
         "exteriorColor": "Gray",
         "interiorColor": "Black",
@@ -175,12 +182,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 45104,
-          "mileage": 5037,
-          "dealer": "Mercedes-Benz of Spokane"
-        },
-        {
           "date": "2026-12-09",
           "price": 45104,
           "mileage": 5037,
@@ -197,6 +198,12 @@
           "price": 45104,
           "mileage": 5037,
           "dealer": "Mercedes-Benz of Spokane"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 44904,
+          "mileage": 5037,
+          "dealer": "Mercedes-Benz of Spokane"
         }
       ]
     },
@@ -208,7 +215,7 @@
         "make": "Mercedes-Benz",
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
-        "price": 55191,
+        "price": 54991,
         "mileage": 2369,
         "exteriorColor": "Black",
         "interiorColor": "Black",
@@ -233,12 +240,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 55191,
-          "mileage": 2369,
-          "dealer": "Mercedes-Benz of Spokane"
-        },
-        {
           "date": "2026-12-09",
           "price": 55191,
           "mileage": 2369,
@@ -255,6 +256,12 @@
           "price": 55191,
           "mileage": 2369,
           "dealer": "Mercedes-Benz of Spokane"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 54991,
+          "mileage": 2369,
+          "dealer": "Mercedes-Benz of Spokane"
         }
       ]
     },
@@ -266,14 +273,14 @@
         "make": "Mercedes-Benz",
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
-        "price": 34950,
+        "price": 35150,
         "mileage": 28677,
         "exteriorColor": "White",
         "interiorColor": "Gray",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Silver Star Auto Sales",
+        "dealer": "Silver Star Auto",
         "officialBrandDealer": false,
         "city": "Lynnwood",
         "state": "WA",
@@ -291,12 +298,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 34950,
-          "mileage": 28677,
-          "dealer": "Silver Star Auto Sales"
-        },
-        {
           "date": "2026-12-09",
           "price": 34950,
           "mileage": 28677,
@@ -313,6 +314,12 @@
           "price": 34950,
           "mileage": 28677,
           "dealer": "Silver Star Auto Sales"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 35150,
+          "mileage": 28677,
+          "dealer": "Silver Star Auto"
         }
       ]
     },
@@ -324,14 +331,14 @@
         "make": "Mercedes-Benz",
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
-        "price": 34970,
+        "price": 35170,
         "mileage": 25813,
         "exteriorColor": "White",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "J&A Auto Sales",
+        "dealer": "J & A Auto Sales",
         "officialBrandDealer": false,
         "city": "Bellevue",
         "state": "WA",
@@ -349,56 +356,16 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-09",
           "price": 34970,
           "mileage": 25813,
           "dealer": "J&A Auto Sales"
         },
         {
-          "date": "2026-12-09",
-          "price": 34970,
+          "date": "2026-12-15",
+          "price": 35170,
           "mileage": 25813,
-          "dealer": "J&A Auto Sales"
-        }
-      ]
-    },
-    "4JGGM1CB1PA005617": {
-      "lastKnown": {
-        "id": "4jggm1cb1pa005617",
-        "vin": "4JGGM1CB1PA005617",
-        "year": 2023,
-        "make": "Mercedes-Benz",
-        "model": "EQE",
-        "trim": "EQE 350 4MATIC",
-        "price": 37322,
-        "mileage": 8341,
-        "exteriorColor": "Black",
-        "interiorColor": "Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Electric",
-        "dealer": "Mercedes-Benz of Bellevue",
-        "officialBrandDealer": true,
-        "city": "Bellevue",
-        "state": "WA",
-        "zip": "98005",
-        "cpo": true,
-        "oneOwner": true,
-        "accidentFree": false,
-        "accidentCount": 1,
-        "usageType": "Personal Use",
-        "image": "https://retail.photos.vin/4JGGM1CB1PA005617-1.jpg",
-        "photoCount": 60,
-        "url": "https://www.autonation.com/cars/4jggm1cb1pa005617/mercedes-benz-eqe-2023",
-        "listedAt": "2026-10-11 07:00:00",
-        "firstSeenDate": "2026-10-14"
-      },
-      "observations": [
-        {
-          "date": "2026-12-07",
-          "price": 37322,
-          "mileage": 8341,
-          "dealer": "Mercedes-Benz of Bellevue"
+          "dealer": "J & A Auto Sales"
         }
       ]
     },
@@ -412,12 +379,12 @@
         "trim": "EQE 350 4MATIC",
         "price": 36980,
         "mileage": 26390,
-        "exteriorColor": "White",
-        "interiorColor": "Gray",
+        "exteriorColor": "Polar White",
+        "interiorColor": "Neva Gray/Sable Brown",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Elliott Bay Ineos Grenadier",
+        "dealer": "Elliot Bay Ineos Grenadier",
         "officialBrandDealer": false,
         "city": "Seattle",
         "state": "WA",
@@ -435,12 +402,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 36980,
-          "mileage": 26390,
-          "dealer": "Elliott Bay Ineos Grenadier"
-        },
-        {
           "date": "2026-12-09",
           "price": 36980,
           "mileage": 26390,
@@ -457,6 +418,12 @@
           "price": 36980,
           "mileage": 26390,
           "dealer": "Elliott Bay Ineos Grenadier"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 36980,
+          "mileage": 26390,
+          "dealer": "Elliot Bay Ineos Grenadier"
         }
       ]
     },
@@ -470,12 +437,12 @@
         "trim": "EQE 350 4MATIC",
         "price": 34980,
         "mileage": 39672,
-        "exteriorColor": "Gray",
+        "exteriorColor": "MANUFAKTUR Alpine Gray",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Elliott Bay Ineos Grenadier",
+        "dealer": "Elliot Bay Ineos Grenadier",
         "officialBrandDealer": false,
         "city": "Seattle",
         "state": "WA",
@@ -484,7 +451,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM1CB3PA013461-1.jpg",
         "photoCount": 23,
         "url": "https://elliottbay.ineosgrenadier.com/inventory/used-2023-mercedes-benz-eqe-350-suv-4matic%c2%ae-4d-sport-utility-4jggm1cb3pa013461/",
@@ -492,12 +459,6 @@
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-12-07",
-          "price": 34980,
-          "mileage": 39672,
-          "dealer": "Elliott Bay Ineos Grenadier"
-        },
         {
           "date": "2026-12-09",
           "price": 34980,
@@ -515,6 +476,12 @@
           "price": 34980,
           "mileage": 39672,
           "dealer": "Elliott Bay Ineos Grenadier"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 34980,
+          "mileage": 39672,
+          "dealer": "Elliot Bay Ineos Grenadier"
         }
       ]
     },
@@ -542,7 +509,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM1CB8PA013021-1.jpg",
         "photoCount": 32,
         "url": "https://www.autonation.com/cars/4jggm1cb8pa013021/mercedes-benz-eqe-2023",
@@ -550,12 +517,6 @@
         "firstSeenDate": "2026-10-30"
       },
       "observations": [
-        {
-          "date": "2026-12-07",
-          "price": 38382,
-          "mileage": 17206,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
         {
           "date": "2026-12-09",
           "price": 38059,
@@ -570,6 +531,12 @@
         },
         {
           "date": "2026-12-13",
+          "price": 38059,
+          "mileage": 17206,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
           "price": 38059,
           "mileage": 17206,
           "dealer": "Mercedes-Benz of Bellevue"
@@ -609,12 +576,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 35792,
-          "mileage": 33492,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
-        {
           "date": "2026-12-09",
           "price": 34996,
           "mileage": 33492,
@@ -631,6 +592,12 @@
           "price": 34996,
           "mileage": 33492,
           "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 34996,
+          "mileage": 33492,
+          "dealer": "Mercedes-Benz of Bellevue"
         }
       ]
     },
@@ -643,7 +610,7 @@
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
         "price": 32444,
-        "mileage": 44375,
+        "mileage": 44401,
         "exteriorColor": "Obsidian Black Metallic",
         "interiorColor": "Black",
         "seats": 5,
@@ -667,12 +634,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 33108,
-          "mileage": 44375,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
-        {
           "date": "2026-12-09",
           "price": 32444,
           "mileage": 44375,
@@ -689,6 +650,12 @@
           "price": 32444,
           "mileage": 44375,
           "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 32444,
+          "mileage": 44401,
+          "dealer": "Mercedes-Benz of Bellevue"
         }
       ]
     },
@@ -702,8 +669,8 @@
         "trim": "EQE 350 4MATIC",
         "price": 35900,
         "mileage": 30328,
-        "exteriorColor": "Obsidian Black Metallic",
-        "interiorColor": "Black/Space Gray",
+        "exteriorColor": "Black",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -725,12 +692,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 35900,
-          "mileage": 30328,
-          "dealer": "Brotherton Cadillac"
-        },
-        {
           "date": "2026-12-09",
           "price": 35900,
           "mileage": 30328,
@@ -744,6 +705,12 @@
         },
         {
           "date": "2026-12-13",
+          "price": 35900,
+          "mileage": 30328,
+          "dealer": "Brotherton Cadillac"
+        },
+        {
+          "date": "2026-12-15",
           "price": 35900,
           "mileage": 30328,
           "dealer": "Brotherton Cadillac"
@@ -774,7 +741,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM2CB7PA037199-1.jpg",
         "photoCount": 33,
         "url": "https://www.autonation.com/cars/4jggm2cb7pa037199/mercedes-benz-eqe-2023",
@@ -782,12 +749,6 @@
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-12-07",
-          "price": 39452,
-          "mileage": 29080,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
         {
           "date": "2026-12-09",
           "price": 39349,
@@ -802,6 +763,12 @@
         },
         {
           "date": "2026-12-13",
+          "price": 39349,
+          "mileage": 29082,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
           "price": 39349,
           "mileage": 29082,
           "dealer": "Mercedes-Benz of Bellevue"
@@ -832,7 +799,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM1CB2PA020711-1.jpg",
         "photoCount": 32,
         "url": "https://www.autonation.com/cars/4jggm1cb2pa020711/mercedes-benz-eqe-2023",
@@ -840,12 +807,6 @@
         "firstSeenDate": "2026-11-23"
       },
       "observations": [
-        {
-          "date": "2026-12-07",
-          "price": 38167,
-          "mileage": 26497,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
         {
           "date": "2026-12-09",
           "price": 37912,
@@ -860,6 +821,12 @@
         },
         {
           "date": "2026-12-13",
+          "price": 37912,
+          "mileage": 26497,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
           "price": 37912,
           "mileage": 26497,
           "dealer": "Mercedes-Benz of Bellevue"
@@ -899,12 +866,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 39190,
-          "mileage": 28130,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
-        {
           "date": "2026-12-09",
           "price": 36937,
           "mileage": 28130,
@@ -918,6 +879,12 @@
         },
         {
           "date": "2026-12-13",
+          "price": 36937,
+          "mileage": 28132,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
           "price": 36937,
           "mileage": 28132,
           "dealer": "Mercedes-Benz of Bellevue"
@@ -948,7 +915,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM5DB9RA002473-1.jpg",
         "photoCount": 26,
         "url": "https://www.autonation.com/cars/4jggm5db9ra002473/mercedes-benz-eqe-2024",
@@ -956,12 +923,6 @@
         "firstSeenDate": "2026-11-25"
       },
       "observations": [
-        {
-          "date": "2026-12-07",
-          "price": 56990,
-          "mileage": 30590,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
         {
           "date": "2026-12-09",
           "price": 54990,
@@ -976,6 +937,12 @@
         },
         {
           "date": "2026-12-13",
+          "price": 54990,
+          "mileage": 30590,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
           "price": 54990,
           "mileage": 30590,
           "dealer": "Mercedes-Benz of Bellevue"
@@ -991,7 +958,7 @@
         "model": "EQE",
         "trim": "AMG EQE",
         "price": 58799,
-        "mileage": 20015,
+        "mileage": 20017,
         "exteriorColor": "Black",
         "interiorColor": "Black/Space Grey",
         "seats": 5,
@@ -1006,7 +973,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM5DB2RA031409-1.jpg",
         "photoCount": 32,
         "url": "https://www.autonation.com/cars/4jggm5db2ra031409/mercedes-benz-eqe-2024",
@@ -1014,12 +981,6 @@
         "firstSeenDate": "2026-11-25"
       },
       "observations": [
-        {
-          "date": "2026-12-07",
-          "price": 59490,
-          "mileage": 20015,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
         {
           "date": "2026-12-09",
           "price": 58799,
@@ -1036,6 +997,12 @@
           "date": "2026-12-13",
           "price": 58799,
           "mileage": 20015,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 58799,
+          "mileage": 20017,
           "dealer": "Mercedes-Benz of Bellevue"
         }
       ]
@@ -1113,12 +1080,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 38115,
-          "mileage": 20162,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
-        {
           "date": "2026-12-09",
           "price": 38315,
           "mileage": 20162,
@@ -1135,6 +1096,12 @@
           "price": 38315,
           "mileage": 20162,
           "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 38315,
+          "mileage": 20162,
+          "dealer": "Mercedes-Benz of Bellevue"
         }
       ]
     },
@@ -1146,7 +1113,7 @@
         "make": "Mercedes-Benz",
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
-        "price": 34998,
+        "price": 34750,
         "mileage": 37738,
         "exteriorColor": "Twilight Blue Metallic",
         "interiorColor": "Black/Sable Brown",
@@ -1165,17 +1132,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM1CB9PA029261-1.jpg",
         "photoCount": 36,
-        "url": "https://fieldspreownedstaugustine.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQE-24a37104ac1828967b95548b0421a54c.htm",
+        "url": "https://mbvansorlandpark.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQE-24a37104ac1828967b95548b0421a54c.htm",
         "listedAt": "2026-11-29 00:00:00",
         "firstSeenDate": "2026-11-29"
       },
       "observations": [
-        {
-          "date": "2026-12-07",
-          "price": 35198,
-          "mileage": 37738,
-          "dealer": "Mercedes-Benz of Lynnwood"
-        },
         {
           "date": "2026-12-09",
           "price": 35198,
@@ -1193,6 +1154,12 @@
           "price": 34998,
           "mileage": 37738,
           "dealer": "Mercedes-Benz of Lynnwood"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 34750,
+          "mileage": 37738,
+          "dealer": "Mercedes-Benz of Lynnwood"
         }
       ]
     },
@@ -1204,7 +1171,7 @@
         "make": "Mercedes-Benz",
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
-        "price": 36997,
+        "price": 36750,
         "mileage": 33388,
         "exteriorColor": "Selenite Gray Metallic",
         "interiorColor": "Black/Sable Brown",
@@ -1222,18 +1189,12 @@
         "accidentCount": 1,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM1CB2PA027805-1.jpg",
-        "photoCount": 7,
-        "url": "https://fieldspreownedstaugustine.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQE-2e3fbe25ac1853de8eaa8e94f3f03a8c.htm",
+        "photoCount": 36,
+        "url": "https://mbvansorlandpark.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQE-2e3fbe25ac1853de8eaa8e94f3f03a8c.htm",
         "listedAt": "2026-11-30 20:35:23",
         "firstSeenDate": "2026-12-01"
       },
       "observations": [
-        {
-          "date": "2026-12-07",
-          "price": 37197,
-          "mileage": 33388,
-          "dealer": "Mercedes-Benz of Lynnwood"
-        },
         {
           "date": "2026-12-09",
           "price": 37197,
@@ -1251,45 +1212,11 @@
           "price": 36997,
           "mileage": 33388,
           "dealer": "Mercedes-Benz of Lynnwood"
-        }
-      ]
-    },
-    "4JGGM1CB6PA027824": {
-      "lastKnown": {
-        "id": "4jggm1cb6pa027824",
-        "vin": "4JGGM1CB6PA027824",
-        "year": 2023,
-        "make": "Mercedes-Benz",
-        "model": "EQE",
-        "trim": "EQE 350 4MATIC",
-        "price": 40695,
-        "mileage": 18911,
-        "exteriorColor": "Blue",
-        "interiorColor": "Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Electric",
-        "dealer": "Mercedes-Benz of Lynnwood",
-        "officialBrandDealer": true,
-        "city": "Lynnwood",
-        "state": "WA",
-        "zip": "98037",
-        "cpo": false,
-        "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Personal Use",
-        "image": "https://retail.photos.vin/4JGGM1CB6PA027824-1.jpg",
-        "photoCount": 6,
-        "url": "https://fieldspreownedstaugustine.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQE-2e3fbfecac183550ce2073fad34f6010.htm",
-        "listedAt": "2026-12-01 00:00:00",
-        "firstSeenDate": "2026-12-01"
-      },
-      "observations": [
+        },
         {
-          "date": "2026-12-07",
-          "price": 40695,
-          "mileage": 18911,
+          "date": "2026-12-15",
+          "price": 36750,
+          "mileage": 33388,
           "dealer": "Mercedes-Benz of Lynnwood"
         }
       ]
@@ -1302,7 +1229,7 @@
         "make": "Mercedes-Benz",
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
-        "price": 42495,
+        "price": 42250,
         "mileage": 21025,
         "exteriorColor": "Manufaktur Diamond White Metallic",
         "interiorColor": "Black/Sable Brown",
@@ -1320,18 +1247,12 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM1CB9PA034539-1.jpg",
-        "photoCount": 6,
-        "url": "https://fieldspreownedstaugustine.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQE-2e3fbcb7ac184e8ee10f99eb1176b936.htm",
+        "photoCount": 7,
+        "url": "https://mbvansorlandpark.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQE-2e3fbcb7ac184e8ee10f99eb1176b936.htm",
         "listedAt": "2026-11-30 20:35:21",
         "firstSeenDate": "2026-12-01"
       },
       "observations": [
-        {
-          "date": "2026-12-07",
-          "price": 42495,
-          "mileage": 21025,
-          "dealer": "Mercedes-Benz of Lynnwood"
-        },
         {
           "date": "2026-12-09",
           "price": 42695,
@@ -1347,6 +1268,12 @@
         {
           "date": "2026-12-13",
           "price": 42495,
+          "mileage": 21025,
+          "dealer": "Mercedes-Benz of Lynnwood"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 42250,
           "mileage": 21025,
           "dealer": "Mercedes-Benz of Lynnwood"
         }
@@ -1367,7 +1294,7 @@
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Mercedes Benz of Tacoma",
+        "dealer": "Mercedes-Benz of Tacoma",
         "officialBrandDealer": true,
         "city": "Fife",
         "state": "WA",
@@ -1378,18 +1305,12 @@
         "accidentCount": 0,
         "usageType": "Lease",
         "image": "https://retail.photos.vin/4JGGM2CB1PA019457-1.jpg",
-        "photoCount": 3,
+        "photoCount": 46,
         "url": "https://www.larsonvolkswagen.com/auto/used-2023-mercedes-benz-eqe-500-suv/127448178/",
         "listedAt": "2026-11-30 16:25:16",
         "firstSeenDate": "2026-12-01"
       },
       "observations": [
-        {
-          "date": "2026-12-07",
-          "price": 46199,
-          "mileage": 28497,
-          "dealer": "Larson Chrysler Jeep Dodge"
-        },
         {
           "date": "2026-12-09",
           "price": 46199,
@@ -1407,6 +1328,12 @@
           "price": 46188,
           "mileage": 28497,
           "dealer": "Mercedes Benz of Tacoma"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 46188,
+          "mileage": 28497,
+          "dealer": "Mercedes-Benz of Tacoma"
         }
       ]
     },
@@ -1425,7 +1352,7 @@
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Larson Chrysler Jeep Dodge",
+        "dealer": "Larson Chrysler Jeep Dodge Ram",
         "officialBrandDealer": false,
         "city": "Puyallup",
         "state": "WA",
@@ -1443,12 +1370,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 40199,
-          "mileage": 9912,
-          "dealer": "Larson Chrysler Jeep Dodge"
-        },
-        {
           "date": "2026-12-09",
           "price": 40199,
           "mileage": 9916,
@@ -1465,6 +1386,12 @@
           "price": 39876,
           "mileage": 9916,
           "dealer": "Larson Chrysler Jeep Dodge"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 39876,
+          "mileage": 9916,
+          "dealer": "Larson Chrysler Jeep Dodge Ram"
         }
       ]
     },
@@ -1477,7 +1404,7 @@
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
         "price": 40690,
-        "mileage": 19264,
+        "mileage": 19266,
         "exteriorColor": "MANUFAKTUR Alpine Grey",
         "interiorColor": "Black",
         "seats": 5,
@@ -1501,12 +1428,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 40490,
-          "mileage": 19264,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
-        {
           "date": "2026-12-09",
           "price": 40690,
           "mileage": 19264,
@@ -1522,6 +1443,12 @@
           "date": "2026-12-13",
           "price": 40690,
           "mileage": 19264,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 40690,
+          "mileage": 19266,
           "dealer": "Mercedes-Benz of Bellevue"
         }
       ]
@@ -1559,12 +1486,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 37990,
-          "mileage": 27644,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
-        {
           "date": "2026-12-09",
           "price": 38190,
           "mileage": 27644,
@@ -1578,6 +1499,12 @@
         },
         {
           "date": "2026-12-13",
+          "price": 38190,
+          "mileage": 27644,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
           "price": 38190,
           "mileage": 27644,
           "dealer": "Mercedes-Benz of Bellevue"
@@ -1657,12 +1584,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-07",
-          "price": 39199,
-          "mileage": 25238,
-          "dealer": "Seattle Finest Motors"
-        },
-        {
           "date": "2026-12-09",
           "price": 39199,
           "mileage": 25238,
@@ -1685,7 +1606,7 @@
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Larson Chrysler Jeep Dodge",
+        "dealer": "Larson Chrysler Jeep Dodge Ram",
         "officialBrandDealer": false,
         "city": "Puyallup",
         "state": "WA",
@@ -1696,7 +1617,7 @@
         "accidentCount": null,
         "usageType": "Not listed",
         "image": "https://retail.photos.vin/4JGGM2CB0PA036458-1.jpg",
-        "photoCount": 3,
+        "photoCount": 2,
         "url": "https://www.larsonvolkswagen.com/auto/used-2023-mercedes-benz-eqe-500-suv/127551582/",
         "listedAt": "2026-12-07 20:17:50",
         "firstSeenDate": "2026-12-09"
@@ -1719,6 +1640,12 @@
           "price": 42199,
           "mileage": 24730,
           "dealer": "Larson Chrysler Jeep Dodge"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 42199,
+          "mileage": 24730,
+          "dealer": "Larson Chrysler Jeep Dodge Ram"
         }
       ]
     },
@@ -1768,6 +1695,12 @@
         },
         {
           "date": "2026-12-13",
+          "price": 37687,
+          "mileage": 33001,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-15",
           "price": 37687,
           "mileage": 33001,
           "dealer": "Mercedes-Benz of Bellevue"
@@ -1823,6 +1756,12 @@
           "price": 39700,
           "mileage": 31686,
           "dealer": "Mercedes-Benz of Bellingham"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 39700,
+          "mileage": 31686,
+          "dealer": "Mercedes-Benz of Bellingham"
         }
       ]
     },
@@ -1852,8 +1791,8 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM1CB0PA024885-1.jpg",
-        "photoCount": 6,
-        "url": "https://fieldspreownedstaugustine.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQE-59006b6fac182f0315654a81661c7a94.htm",
+        "photoCount": 7,
+        "url": "https://mbvansorlandpark.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQE-59006b6fac182f0315654a81661c7a94.htm",
         "listedAt": "2026-12-09 00:00:00",
         "firstSeenDate": "2026-12-09"
       },
@@ -1875,6 +1814,12 @@
           "price": 38998,
           "mileage": 29438,
           "dealer": "Mercedes-Benz of Lynnwood"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 38998,
+          "mileage": 29438,
+          "dealer": "Mercedes-Benz of Lynnwood"
         }
       ]
     },
@@ -1887,13 +1832,13 @@
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
         "price": 35680,
-        "mileage": 34159,
+        "mileage": 34179,
         "exteriorColor": "Black",
-        "interiorColor": "Black",
+        "interiorColor": "Black/Space Gray",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Elliott Bay Ineos Grenadier",
+        "dealer": "Elliot Bay Ineos Grenadier",
         "officialBrandDealer": false,
         "city": "Seattle",
         "state": "WA",
@@ -1921,6 +1866,12 @@
           "price": 35680,
           "mileage": 34159,
           "dealer": "Elliott Bay Ineos Grenadier"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 35680,
+          "mileage": 34179,
+          "dealer": "Elliot Bay Ineos Grenadier"
         }
       ]
     },
@@ -1934,12 +1885,12 @@
         "trim": "EQE 350 4MATIC",
         "price": 37980,
         "mileage": 21801,
-        "exteriorColor": "Blue",
+        "exteriorColor": "Twilight Blue Metallic",
         "interiorColor": "Unspecified",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Elliott Bay Ineos Grenadier",
+        "dealer": "Elliot Bay Ineos Grenadier",
         "officialBrandDealer": false,
         "city": "Seattle",
         "state": "WA",
@@ -1967,6 +1918,12 @@
           "price": 37980,
           "mileage": 21801,
           "dealer": "Elliott Bay Ineos Grenadier"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 37980,
+          "mileage": 21801,
+          "dealer": "Elliot Bay Ineos Grenadier"
         }
       ]
     },
@@ -1978,14 +1935,14 @@
         "make": "Mercedes-Benz",
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
-        "price": 37351,
+        "price": 37151,
         "mileage": 10802,
         "exteriorColor": "Gray",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Prestige Motors Pasco",
+        "dealer": "Prestige Motors, Inc",
         "officialBrandDealer": false,
         "city": "Pasco",
         "state": "WA",
@@ -1998,7 +1955,7 @@
         "image": "https://retail.photos.vin/4JGGM1CB2PA016318-1.jpg",
         "photoCount": 1,
         "url": null,
-        "listedAt": "2026-12-09 20:35:23",
+        "listedAt": "2026-12-09 08:00:00",
         "firstSeenDate": "2026-12-11"
       },
       "observations": [
@@ -2013,6 +1970,12 @@
           "price": 37351,
           "mileage": 10802,
           "dealer": "Prestige Motors Pasco"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 37151,
+          "mileage": 10802,
+          "dealer": "Prestige Motors, Inc"
         }
       ]
     },
@@ -2064,14 +2027,14 @@
         "make": "Mercedes-Benz",
         "model": "EQE",
         "trim": "EQE 320+",
-        "price": 78035,
+        "price": 67200,
         "mileage": 1300,
         "exteriorColor": "Obsidian Black Metallic",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "RWD",
         "powertrain": "Electric",
-        "dealer": "Mercedes Benz of Tacoma",
+        "dealer": "Mercedes-Benz of Tacoma",
         "officialBrandDealer": true,
         "city": "Fife",
         "state": "WA",
@@ -2082,7 +2045,7 @@
         "accidentCount": null,
         "usageType": "Not listed",
         "image": "https://retail.photos.vin/4JGGM2BBXTA075330-1.jpg",
-        "photoCount": 3,
+        "photoCount": 2,
         "url": "https://www.larsonvolkswagen.com/auto/used-2026-mercedes-benz-eqe-320-suv/127618572/",
         "listedAt": "2026-06-24 20:15:23",
         "firstSeenDate": "2026-12-13"
@@ -2093,6 +2056,12 @@
           "price": 78035,
           "mileage": 1300,
           "dealer": "Mercedes Benz of Tacoma"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 67200,
+          "mileage": 1300,
+          "dealer": "Mercedes-Benz of Tacoma"
         }
       ]
     },
@@ -2109,7 +2078,7 @@
         "exteriorColor": "Polar White",
         "interiorColor": "Black/Space Gray",
         "seats": 5,
-        "drivetrain": null,
+        "drivetrain": "AWD",
         "powertrain": "Electric",
         "dealer": "Mercedes-Benz of Lynnwood",
         "officialBrandDealer": true,
@@ -2117,19 +2086,25 @@
         "state": "WA",
         "zip": "98037",
         "cpo": true,
-        "oneOwner": null,
-        "accidentFree": null,
-        "accidentCount": null,
-        "usageType": "Not listed",
+        "oneOwner": true,
+        "accidentFree": false,
+        "accidentCount": 1,
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM1CB1PA005620-1.jpg",
         "photoCount": 1,
-        "url": "https://fieldspreownedstaugustine.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQE-6ce7d54dac182fbcc87d772b31634c55.htm",
-        "listedAt": "2026-12-13 03:00:25",
+        "url": "https://mbvansorlandpark.com/certified/Mercedes-Benz/2023-Mercedes-Benz-EQE-6ce7d54dac182fbcc87d772b31634c55.htm",
+        "listedAt": "2026-12-13 00:00:00",
         "firstSeenDate": "2026-12-13"
       },
       "observations": [
         {
           "date": "2026-12-13",
+          "price": 36998,
+          "mileage": 34280,
+          "dealer": "Mercedes-Benz of Lynnwood"
+        },
+        {
+          "date": "2026-12-15",
           "price": 36998,
           "mileage": 34280,
           "dealer": "Mercedes-Benz of Lynnwood"
@@ -2144,7 +2119,7 @@
         "make": "Mercedes-Benz",
         "model": "EQE",
         "trim": "EQE 350 4MATIC",
-        "price": 36195,
+        "price": 35995,
         "mileage": 26526,
         "exteriorColor": "Green",
         "interiorColor": "Black",
@@ -2153,16 +2128,16 @@
         "powertrain": "Electric",
         "dealer": "Legend Auto Sales",
         "officialBrandDealer": false,
-        "city": "Burien",
+        "city": "Puyallup",
         "state": "WA",
-        "zip": "98168",
+        "zip": "98371",
         "cpo": false,
-        "oneOwner": null,
-        "accidentFree": null,
-        "accidentCount": null,
-        "usageType": "Not listed",
+        "oneOwner": true,
+        "accidentFree": true,
+        "accidentCount": 0,
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/4JGGM1CB3PA026310-1.jpg",
-        "photoCount": 1,
+        "photoCount": 2,
         "url": null,
         "listedAt": "2026-12-10 20:17:57",
         "firstSeenDate": "2026-12-13"
@@ -2171,6 +2146,12 @@
         {
           "date": "2026-12-13",
           "price": 36195,
+          "mileage": 26526,
+          "dealer": "Legend Auto Sales"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 35995,
           "mileage": 26526,
           "dealer": "Legend Auto Sales"
         }
