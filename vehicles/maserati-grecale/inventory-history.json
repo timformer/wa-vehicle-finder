@@ -1,16 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-16T08:04:11.463262+00:00",
+  "updatedAt": "2026-12-17T15:48:35.625538+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-10",
-      "vins": [
-        "ZN682AVM0P7433932",
-        "ZN682AVM5P7407908",
-        "ZN682AVM5P7413045",
-        "ZN6PMDAA7R7450247"
-      ]
-    },
     {
       "date": "2026-12-11",
       "vins": [
@@ -64,6 +55,15 @@
         "ZN682AVM5P7413045",
         "ZN6PMDAA7R7450247"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "vins": [
+        "ZN682AVM0P7433932",
+        "ZN682AVM5P7407908",
+        "ZN682AVM5P7413045",
+        "ZN6PMDAA7R7450247"
+      ]
     }
   ],
   "vehicles": {
@@ -75,7 +75,7 @@
         "make": "Maserati",
         "model": "Grecale",
         "trim": "GT",
-        "price": 29130,
+        "price": 28980,
         "mileage": 43502,
         "exteriorColor": "White",
         "interiorColor": "Black",
@@ -93,18 +93,12 @@
         "accidentCount": 0,
         "usageType": "Rental Use",
         "image": "https://retail.photos.vin/ZN6PMDAA7R7450247-1.jpg",
-        "photoCount": 48,
+        "photoCount": 95,
         "url": "https://www.southtacomaauto.com/inventory/used-2024-maserati-grecale-gt-zn6pmdaa7r7450247-in-tacoma-wa",
         "listedAt": "2026-02-19 08:00:00",
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-10",
-          "price": 28980,
-          "mileage": 43502,
-          "dealer": "South Tacoma Auto Sales, Inc."
-        },
         {
           "date": "2026-12-11",
           "price": 28980,
@@ -140,6 +134,12 @@
           "price": 29130,
           "mileage": 43502,
           "dealer": "South Tacoma Auto Sales, Inc."
+        },
+        {
+          "date": "2026-12-17",
+          "price": 28980,
+          "mileage": 43502,
+          "dealer": "South Tacoma Auto Sales, Inc."
         }
       ]
     },
@@ -150,8 +150,8 @@
         "year": 2023,
         "make": "Maserati",
         "model": "Grecale",
-        "trim": "Modena",
-        "price": 31800,
+        "trim": "MODENA",
+        "price": 32000,
         "mileage": 40305,
         "exteriorColor": "Nero Tempesta",
         "interiorColor": "Red",
@@ -176,12 +176,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-10",
-          "price": 32000,
-          "mileage": 40305,
-          "dealer": "Go Kia Tacoma"
-        },
-        {
           "date": "2026-12-11",
           "price": 32000,
           "mileage": 40305,
@@ -214,6 +208,12 @@
         {
           "date": "2026-12-16",
           "price": 31800,
+          "mileage": 40305,
+          "dealer": "Go Kia Tacoma"
+        },
+        {
+          "date": "2026-12-17",
+          "price": 32000,
           "mileage": 40305,
           "dealer": "Go Kia Tacoma"
         }
@@ -227,14 +227,14 @@
         "make": "Maserati",
         "model": "Grecale",
         "trim": "Modena",
-        "price": 28458,
+        "price": 28658,
         "mileage": 41675,
         "exteriorColor": "Grigio Cangiante Tri-Coat",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Audi Bellingham",
+        "dealer": "Volkswagen of Bellingham",
         "officialBrandDealer": false,
         "city": "Bellingham",
         "state": "WA",
@@ -245,18 +245,12 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/ZN682AVM5P7413045-1.jpg",
-        "photoCount": 76,
+        "photoCount": 71,
         "url": "https://epicfordfd.cms.dealer.com/used/Maserati/2023-Maserati-Grecale-everett-wa-6429e85aac18580bd9dc5bbe2ac2e965.htm",
         "listedAt": "2026-10-22 21:53:50",
         "firstSeenDate": "2026-10-23"
       },
       "observations": [
-        {
-          "date": "2026-12-10",
-          "price": 29070,
-          "mileage": 41675,
-          "dealer": "Audi Bellingham"
-        },
         {
           "date": "2026-12-11",
           "price": 29070,
@@ -292,6 +286,12 @@
           "price": 28458,
           "mileage": 41675,
           "dealer": "Audi Bellingham"
+        },
+        {
+          "date": "2026-12-17",
+          "price": 28658,
+          "mileage": 41675,
+          "dealer": "Volkswagen of Bellingham"
         }
       ]
     },
@@ -322,17 +322,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/ZN682AVM5P7407908-1.jpg",
         "photoCount": 2,
-        "url": "https://bmwofmiddleburgheights.com/used/Maserati/2023-Maserati-Grecale-5686ce06ac1818ab06a348db5502a3b9.htm",
+        "url": "https://www.autonation.com/cars/zn682avm5p7407908/maserati-grecale-2023",
         "listedAt": "2026-12-07 08:00:00",
         "firstSeenDate": "2026-12-08"
       },
       "observations": [
-        {
-          "date": "2026-12-10",
-          "price": 25990,
-          "mileage": 72367,
-          "dealer": "BMW of Bellevue"
-        },
         {
           "date": "2026-12-11",
           "price": 25990,
@@ -365,6 +359,12 @@
         },
         {
           "date": "2026-12-16",
+          "price": 25990,
+          "mileage": 72367,
+          "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-17",
           "price": 25990,
           "mileage": 72367,
           "dealer": "BMW of Bellevue"
