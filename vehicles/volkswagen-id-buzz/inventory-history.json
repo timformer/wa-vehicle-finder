@@ -1,20 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-19T14:58:46.680913+00:00",
+  "updatedAt": "2026-12-20T15:14:50.727266+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-13",
-      "vins": [
-        "WVG6YVEB3SH045993",
-        "WVG6YVEB4SH047882",
-        "WVG6YVEB7SH020952",
-        "WVG6YVEB8SH007126",
-        "WVG6YVEB9SH046131",
-        "WVGNYVEBXSH052905",
-        "WVGNYVEBXSH056453",
-        "WVGRWVEB2SH044787"
-      ]
-    },
     {
       "date": "2026-12-14",
       "vins": [
@@ -114,6 +101,26 @@
         "WVGNYVEBXSH056453",
         "WVGRWVEB2SH044787"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "vins": [
+        "WVG2WVEB2SH003366",
+        "WVG5WVEBXSH024009",
+        "WVG6YVEB1SH022292",
+        "WVG6YVEB3SH045993",
+        "WVG6YVEB4SH047882",
+        "WVG6YVEB6SH024474",
+        "WVG6YVEB7SH020952",
+        "WVG6YVEB8SH007126",
+        "WVG6YVEB9SH046131",
+        "WVGKWVEB4SH056828",
+        "WVGNYVEB1SH007478",
+        "WVGNYVEB7SH056930",
+        "WVGNYVEBXSH052905",
+        "WVGNYVEBXSH056453",
+        "WVGRWVEB2SH044787"
+      ]
     }
   ],
   "vehicles": {
@@ -150,12 +157,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-13",
-          "price": 200,
-          "mileage": 7299,
-          "dealer": "Wilder Chrysler Jeep Dodge Ram"
-        },
-        {
           "date": "2026-12-14",
           "price": 200,
           "mileage": 7299,
@@ -187,6 +188,12 @@
         },
         {
           "date": "2026-12-19",
+          "price": 66963,
+          "mileage": 7299,
+          "dealer": "Wilder Honda"
+        },
+        {
+          "date": "2026-12-20",
           "price": 66963,
           "mileage": 7299,
           "dealer": "Wilder Honda"
@@ -248,6 +255,12 @@
           "price": 70191,
           "mileage": 12721,
           "dealer": "Spencer's Auto Sales"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 70191,
+          "mileage": 12721,
+          "dealer": "Spencer's Auto Sales"
         }
       ]
     },
@@ -284,12 +297,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-13",
-          "price": 68971,
-          "mileage": 1032,
-          "dealer": "Volkswagen of Kirkland"
-        },
-        {
           "date": "2026-12-14",
           "price": 68171,
           "mileage": 1032,
@@ -321,6 +328,12 @@
         },
         {
           "date": "2026-12-19",
+          "price": 67971,
+          "mileage": 1032,
+          "dealer": "Volkswagen of Kirkland"
+        },
+        {
+          "date": "2026-12-20",
           "price": 67971,
           "mileage": 1032,
           "dealer": "Volkswagen of Kirkland"
@@ -360,12 +373,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-13",
-          "price": 69971,
-          "mileage": 14985,
-          "dealer": "Volkswagen of Kirkland"
-        },
-        {
           "date": "2026-12-14",
           "price": 69971,
           "mileage": 14985,
@@ -400,6 +407,12 @@
           "price": 67371,
           "mileage": 14985,
           "dealer": "Volkswagen of Kirkland"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 67371,
+          "mileage": 14985,
+          "dealer": "Volkswagen of Kirkland"
         }
       ]
     },
@@ -418,7 +431,7 @@
         "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Wilder Auto Center",
+        "dealer": "Wilder Chrysler Jeep Dodge Ram",
         "officialBrandDealer": false,
         "city": "Port Angeles",
         "state": "WA",
@@ -430,17 +443,11 @@
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WVGNYVEBXSH052905-1.jpg",
         "photoCount": 29,
-        "url": "https://www.wildernissan.com/auto/used-2025-volkswagen-id-buzz-pro-s-plus/126544839/",
+        "url": "https://www.wildercdjr.com/auto/used-2025-volkswagen-id-buzz-pro-s-plus/126544860/",
         "listedAt": "2026-10-09 21:33:20",
         "firstSeenDate": "2026-11-16"
       },
       "observations": [
-        {
-          "date": "2026-12-13",
-          "price": 200,
-          "mileage": 17738,
-          "dealer": "Wilder Chrysler Jeep Dodge Ram"
-        },
         {
           "date": "2026-12-14",
           "price": 200,
@@ -476,6 +483,12 @@
           "price": 200,
           "mileage": 17738,
           "dealer": "Wilder Auto Center"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 200,
+          "mileage": 17738,
+          "dealer": "Wilder Chrysler Jeep Dodge Ram"
         }
       ]
     },
@@ -512,12 +525,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-13",
-          "price": 63445,
-          "mileage": 16292,
-          "dealer": "Volkswagen of Puyallup"
-        },
-        {
           "date": "2026-12-14",
           "price": 63445,
           "mileage": 16292,
@@ -543,6 +550,12 @@
         },
         {
           "date": "2026-12-19",
+          "price": 62994,
+          "mileage": 16300,
+          "dealer": "Volkswagen of Puyallup"
+        },
+        {
+          "date": "2026-12-20",
           "price": 62994,
           "mileage": 16300,
           "dealer": "Volkswagen of Puyallup"
@@ -575,18 +588,12 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WVG6YVEB7SH020952-1.jpg",
-        "photoCount": 46,
+        "photoCount": 41,
         "url": "https://subaruofpuyallup.com/used/Volkswagen/2025-Volkswagen-ID.-Buzz-for-sale-Tacoma-WA-ef3be53fac1805c6995ee19bf7c8a932.htm",
         "listedAt": "2026-11-17 21:33:20",
         "firstSeenDate": "2026-11-19"
       },
       "observations": [
-        {
-          "date": "2026-12-13",
-          "price": 69783,
-          "mileage": 1951,
-          "dealer": "Volkswagen of Puyallup"
-        },
         {
           "date": "2026-12-14",
           "price": 69783,
@@ -613,6 +620,12 @@
         },
         {
           "date": "2026-12-19",
+          "price": 69500,
+          "mileage": 1951,
+          "dealer": "Volkswagen of Puyallup"
+        },
+        {
+          "date": "2026-12-20",
           "price": 69500,
           "mileage": 1951,
           "dealer": "Volkswagen of Puyallup"
@@ -668,6 +681,12 @@
           "price": 62998,
           "mileage": 10835,
           "dealer": "Dick Hannah Volkswagen"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 62998,
+          "mileage": 10835,
+          "dealer": "Dick Hannah Volkswagen"
         }
       ]
     },
@@ -697,18 +716,12 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WVG6YVEB9SH046131-1.jpg",
-        "photoCount": 5,
+        "photoCount": 6,
         "url": "https://www.universityvw.com/used-Seattle-2025-Volkswagen-ID+Buzz-1st+Edition-WVG6YVEB9SH046131",
         "listedAt": "2026-11-18 00:00:00",
         "firstSeenDate": "2026-11-25"
       },
       "observations": [
-        {
-          "date": "2026-12-13",
-          "price": 67199,
-          "mileage": 16255,
-          "dealer": "University Volkswagen"
-        },
         {
           "date": "2026-12-14",
           "price": 67199,
@@ -744,6 +757,12 @@
           "price": 67199,
           "mileage": 16255,
           "dealer": "University Audi Lynnwood"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 67199,
+          "mileage": 16255,
+          "dealer": "University Audi Lynnwood"
         }
       ]
     },
@@ -773,18 +792,12 @@
         "accidentCount": 0,
         "usageType": "Multiple Use",
         "image": "https://retail.photos.vin/WVG6YVEB8SH007126-1.jpg",
-        "photoCount": 9,
+        "photoCount": 7,
         "url": "https://subaruofpuyallup.com/used/Volkswagen/2025-Volkswagen-ID.-Buzz-for-sale-Tacoma-WA-3b641027ac18037e9f76b2d2911ead28.htm",
         "listedAt": "2026-12-02 21:33:20",
         "firstSeenDate": "2026-12-04"
       },
       "observations": [
-        {
-          "date": "2026-12-13",
-          "price": 68995,
-          "mileage": 5957,
-          "dealer": "Volkswagen of Puyallup"
-        },
         {
           "date": "2026-12-14",
           "price": 68995,
@@ -814,6 +827,12 @@
           "price": 68498,
           "mileage": 5957,
           "dealer": "Volkswagen of Puyallup"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 68498,
+          "mileage": 5957,
+          "dealer": "Volkswagen of Puyallup"
         }
       ]
     },
@@ -827,8 +846,8 @@
         "trim": "1st Edition",
         "price": 67298,
         "mileage": 4677,
-        "exteriorColor": "Indium Gray",
-        "interiorColor": "Dune",
+        "exteriorColor": "Gray",
+        "interiorColor": "Dune leatherette",
         "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -843,7 +862,7 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WVG6YVEB6SH024474-1.jpg",
-        "photoCount": 26,
+        "photoCount": 27,
         "url": "https://www.dickhannahvolkswagen.com/inventory/certified-used-2025-volkswagen-id-buzz-1st-edition-awd-4d-passenger-van-wvg6yveb6sh024474/",
         "listedAt": "2026-12-04 08:00:00",
         "firstSeenDate": "2026-12-08"
@@ -863,6 +882,12 @@
         },
         {
           "date": "2026-12-19",
+          "price": 67298,
+          "mileage": 4677,
+          "dealer": "Dick Hannah Volkswagen"
+        },
+        {
+          "date": "2026-12-20",
           "price": 67298,
           "mileage": 4677,
           "dealer": "Dick Hannah Volkswagen"
@@ -915,6 +940,12 @@
         },
         {
           "date": "2026-12-19",
+          "price": 61498,
+          "mileage": 12543,
+          "dealer": "Dick Hannah Volkswagen"
+        },
+        {
+          "date": "2026-12-20",
           "price": 61498,
           "mileage": 12543,
           "dealer": "Dick Hannah Volkswagen"
@@ -993,7 +1024,7 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WVGNYVEB7SH056930-1.jpg",
-        "photoCount": 27,
+        "photoCount": 28,
         "url": "https://www.dickhannahvolkswagen.com/inventory/certified-used-2025-volkswagen-id-buzz-pro-s-plus-awd-4d-passenger-van-wvgnyveb7sh056930/",
         "listedAt": "2026-12-11 21:35:47",
         "firstSeenDate": "2026-12-17"
@@ -1016,6 +1047,12 @@
           "price": 63798,
           "mileage": 16864,
           "dealer": "Dick Hannah Volkswagen"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 63798,
+          "mileage": 16864,
+          "dealer": "Dick Hannah Volkswagen"
         }
       ]
     },
@@ -1034,7 +1071,7 @@
         "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Campbell Nissan of Edmonds",
+        "dealer": "Campbell Nelson Nissan",
         "officialBrandDealer": false,
         "city": "Edmonds",
         "state": "WA",
@@ -1068,6 +1105,12 @@
           "price": 65990,
           "mileage": 11309,
           "dealer": "Campbell Nissan of Edmonds"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 65990,
+          "mileage": 11309,
+          "dealer": "Campbell Nelson Nissan"
         }
       ]
     },
@@ -1117,6 +1160,12 @@
         },
         {
           "date": "2026-12-19",
+          "price": 58691,
+          "mileage": 23374,
+          "dealer": "Daytona Motor Co"
+        },
+        {
+          "date": "2026-12-20",
           "price": 58691,
           "mileage": 23374,
           "dealer": "Daytona Motor Co"

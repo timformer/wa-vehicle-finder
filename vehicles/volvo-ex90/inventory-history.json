@@ -1,14 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-19T14:58:45.809696+00:00",
+  "updatedAt": "2026-12-20T15:14:50.334962+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-13",
-      "vins": [
-        "7JDE23VK5SG000718",
-        "7JDEV3VK9SG010031"
-      ]
-    },
     {
       "date": "2026-12-14",
       "vins": [
@@ -51,6 +44,13 @@
         "7JDE23VK5SG000718",
         "7JDEV3VK9SG010031"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "vins": [
+        "7JDE23VK5SG000718",
+        "7JDEV3VK9SG010031"
+      ]
     }
   ],
   "vehicles": {
@@ -87,12 +87,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-13",
-          "price": 57383,
-          "mileage": 25698,
-          "dealer": "Volvo Cars Bellevue"
-        },
-        {
           "date": "2026-12-14",
           "price": 56088,
           "mileage": 25698,
@@ -127,6 +121,12 @@
           "price": 57383,
           "mileage": 25698,
           "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 57383,
+          "mileage": 25698,
+          "dealer": "Volvo Cars Bellevue"
         }
       ]
     },
@@ -145,7 +145,7 @@
         "seats": 7,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Volvo Cars Tacoma",
+        "dealer": "Volvo Cars of Tacoma at Fife",
         "officialBrandDealer": true,
         "city": "Fife",
         "state": "WA",
@@ -162,12 +162,6 @@
         "firstSeenDate": "2026-11-01"
       },
       "observations": [
-        {
-          "date": "2026-12-13",
-          "price": 82140,
-          "mileage": 78,
-          "dealer": "Volvo Cars of Tacoma at Fife"
-        },
         {
           "date": "2026-12-14",
           "price": 82140,
@@ -203,6 +197,12 @@
           "price": 82140,
           "mileage": 78,
           "dealer": "Volvo Cars Tacoma"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 82140,
+          "mileage": 78,
+          "dealer": "Volvo Cars of Tacoma at Fife"
         }
       ]
     },
