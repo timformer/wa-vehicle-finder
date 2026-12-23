@@ -1,16 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-22T16:44:45.474156+00:00",
+  "updatedAt": "2026-12-23T16:37:20.526246+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-16",
-      "vins": [
-        "ZN682AVM0P7433932",
-        "ZN682AVM5P7407908",
-        "ZN682AVM5P7413045",
-        "ZN6PMDAA7R7450247"
-      ]
-    },
     {
       "date": "2026-12-17",
       "vins": [
@@ -64,6 +55,15 @@
         "ZN682AVM5P7413045",
         "ZN6PMDAA7R7450247"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "vins": [
+        "ZN682AVM0P7433932",
+        "ZN682AVM5P7407908",
+        "ZN682AVM5P7413045",
+        "ZN6PMDAA7R7450247"
+      ]
     }
   ],
   "vehicles": {
@@ -100,12 +100,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-16",
-          "price": 29130,
-          "mileage": 43502,
-          "dealer": "South Tacoma Auto Sales, Inc."
-        },
-        {
           "date": "2026-12-17",
           "price": 28980,
           "mileage": 43502,
@@ -140,6 +134,12 @@
           "price": 28980,
           "mileage": 43502,
           "dealer": "South Tacoma Auto"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 28980,
+          "mileage": 43502,
+          "dealer": "South Tacoma Auto"
         }
       ]
     },
@@ -150,7 +150,7 @@
         "year": 2023,
         "make": "Maserati",
         "model": "Grecale",
-        "trim": "Modena",
+        "trim": "MODENA",
         "price": 31700,
         "mileage": 40305,
         "exteriorColor": "Nero Tempesta",
@@ -170,17 +170,11 @@
         "usageType": "Rental Use",
         "image": "https://retail.photos.vin/ZN682AVM0P7433932-1.jpg",
         "photoCount": 23,
-        "url": "https://shelbykia.com/used/Maserati/2023-Maserati-Grecale-da365929ac180cb6fbf5ec49e1b4faa9.htm",
+        "url": "https://newtonkia.cms.dealer.com/used/Maserati/2023-Maserati-Grecale-da365929ac180cb6fbf5ec49e1b4faa9.htm",
         "listedAt": "2026-04-29 14:00:51",
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-16",
-          "price": 31800,
-          "mileage": 40305,
-          "dealer": "Go Kia Tacoma"
-        },
         {
           "date": "2026-12-17",
           "price": 32000,
@@ -213,6 +207,12 @@
         },
         {
           "date": "2026-12-22",
+          "price": 31700,
+          "mileage": 40305,
+          "dealer": "Go Kia Tacoma"
+        },
+        {
+          "date": "2026-12-23",
           "price": 31700,
           "mileage": 40305,
           "dealer": "Go Kia Tacoma"
@@ -252,12 +252,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-16",
-          "price": 28458,
-          "mileage": 41675,
-          "dealer": "Audi Bellingham"
-        },
-        {
           "date": "2026-12-17",
           "price": 28658,
           "mileage": 41675,
@@ -289,6 +283,12 @@
         },
         {
           "date": "2026-12-22",
+          "price": 27163,
+          "mileage": 41675,
+          "dealer": "Audi Bellingham"
+        },
+        {
+          "date": "2026-12-23",
           "price": 27163,
           "mileage": 41675,
           "dealer": "Audi Bellingham"
@@ -328,12 +328,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-16",
-          "price": 25990,
-          "mileage": 72367,
-          "dealer": "BMW of Bellevue"
-        },
-        {
           "date": "2026-12-17",
           "price": 25990,
           "mileage": 72367,
@@ -365,6 +359,12 @@
         },
         {
           "date": "2026-12-22",
+          "price": 25990,
+          "mileage": 72367,
+          "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-23",
           "price": 25990,
           "mileage": 72367,
           "dealer": "BMW of Bellevue"
