@@ -1,66 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-23T16:37:18.614568+00:00",
+  "updatedAt": "2026-12-25T16:34:47.186446+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-17",
-      "vins": [
-        "WP1AA2AY0SDA05985",
-        "WP1AA2AY1NDA00301",
-        "WP1AA2AY1NDA01867",
-        "WP1AA2AY1TDA00540",
-        "WP1AA2AY1TDA00621",
-        "WP1AA2AY1TDA04281",
-        "WP1AA2AY3SDA07083",
-        "WP1AA2AY3TDA02161",
-        "WP1AA2AY3TDA02497",
-        "WP1AA2AY3TDA03181",
-        "WP1AA2AY3TDA03214",
-        "WP1AA2AY5PDA00658",
-        "WP1AA2AY5PDA08792",
-        "WP1AA2AY5PDA10946",
-        "WP1AA2AY5TDA01805",
-        "WP1AA2AY5TDA02162",
-        "WP1AA2AY6SDA05876",
-        "WP1AA2AY6TDA02168",
-        "WP1AA2AY6TDA02204",
-        "WP1AA2AY6TDA02428",
-        "WP1AA2AY6TDA03529",
-        "WP1AA2AY7PDA04064",
-        "WP1AA2AY7SDA06034",
-        "WP1AA2AY7TDA01028",
-        "WP1AA2AY7TDA02163",
-        "WP1AA2AY8RDA02892",
-        "WP1AA2AY8TDA02169",
-        "WP1AA2AY8TDA02768",
-        "WP1AA2AY9TDA02777",
-        "WP1AA2AY9TDA03265",
-        "WP1AA2AYXPDA02325",
-        "WP1AA2AYXPDA10571",
-        "WP1AA2AYXTDA01234",
-        "WP1AA2AYXTDA04277",
-        "WP1AB2AY6NDA31721",
-        "WP1AE2AY2NDA26703",
-        "WP1AE2AY5NDA26100",
-        "WP1AE2AYXNDA26755",
-        "WP1AF2AY4PDA20160",
-        "WP1AL2AY5RDA32264",
-        "WP1AL2AY9RDA32512",
-        "WP1AL2AY9RDA32722",
-        "WP1AM2AY0RDA48143",
-        "WP1BA2AY3SDA31811",
-        "WP1BA2AY4PDA26141",
-        "WP1BA2AY6TDA36910",
-        "WP1BA2AY9PDA24384",
-        "WP1BA2AY9TDA36044",
-        "WP1BG2AY7NDA55449",
-        "WP1BG2AY8TDA60740",
-        "WP1BK2AY0RDA72579",
-        "WP1BK2AY1RDA73191",
-        "WP1BK2AY9PDA39142",
-        "WP1BL2AY5RDA60974"
-      ]
-    },
     {
       "date": "2026-12-19",
       "vins": [
@@ -225,6 +166,57 @@
         "WP1BK2AY1RDA73191",
         "WP1BL2AY5RDA60974"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "vins": [
+        "WP1AA2AY0SDA05985",
+        "WP1AA2AY1NDA00301",
+        "WP1AA2AY1NDA01867",
+        "WP1AA2AY1TDA00540",
+        "WP1AA2AY1TDA00621",
+        "WP1AA2AY1TDA04281",
+        "WP1AA2AY3TDA02497",
+        "WP1AA2AY3TDA03181",
+        "WP1AA2AY3TDA03214",
+        "WP1AA2AY5PDA00658",
+        "WP1AA2AY5PDA08792",
+        "WP1AA2AY5PDA10946",
+        "WP1AA2AY5TDA01805",
+        "WP1AA2AY6SDA05876",
+        "WP1AA2AY6TDA02168",
+        "WP1AA2AY6TDA02204",
+        "WP1AA2AY6TDA02428",
+        "WP1AA2AY6TDA03529",
+        "WP1AA2AY7SDA06034",
+        "WP1AA2AY7TDA01028",
+        "WP1AA2AY7TDA02163",
+        "WP1AA2AY8TDA02169",
+        "WP1AA2AY8TDA02768",
+        "WP1AA2AY9TDA02777",
+        "WP1AA2AY9TDA03265",
+        "WP1AA2AYXPDA02325",
+        "WP1AA2AYXPDA10571",
+        "WP1AA2AYXTDA01234",
+        "WP1AA2AYXTDA04277",
+        "WP1AA2X1XTD000933",
+        "WP1AB2AY6NDA31721",
+        "WP1AE2AY2NDA26703",
+        "WP1AE2AY5NDA26100",
+        "WP1AE2AYXNDA26755",
+        "WP1AL2AY5RDA32264",
+        "WP1AL2AY9RDA32512",
+        "WP1AL2AY9RDA32722",
+        "WP1AM2AY0RDA48143",
+        "WP1BA2AY3SDA31811",
+        "WP1BA2AY6TDA36910",
+        "WP1BA2AY9PDA24384",
+        "WP1BG2AY7NDA55449",
+        "WP1BG2AY8TDA60740",
+        "WP1BK2AY0RDA72579",
+        "WP1BK2AY1RDA73191",
+        "WP1BL2AY5RDA60974"
+      ]
     }
   ],
   "vehicles": {
@@ -261,12 +253,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 58890,
-          "mileage": 47669,
-          "dealer": "Unique Motors Seattle"
-        },
-        {
           "date": "2026-12-19",
           "price": 58690,
           "mileage": 47669,
@@ -280,6 +266,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 58690,
+          "mileage": 47669,
+          "dealer": "Unique Motors"
+        },
+        {
+          "date": "2026-12-25",
           "price": 58690,
           "mileage": 47669,
           "dealer": "Unique Motors"
@@ -313,17 +305,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WP1AE2AYXNDA26755-1.jpg",
         "photoCount": 29,
-        "url": "https://epicfordfd.cms.dealer.com/electric-used/Porsche/2022-Porsche-Cayenne-everett-wa-c1f9195eac181734323613c6e53e0cd6.htm",
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2022-Porsche-+-Cayenne+E+Hybrid+Platinum+Edition-WP1AE2AYXNDA26755",
         "listedAt": "2026-06-12 07:00:00",
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 66388,
-          "mileage": 22749,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 66188,
@@ -338,6 +324,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 65788,
+          "mileage": 22749,
+          "dealer": "Porsche Seattle North"
+        },
+        {
+          "date": "2026-12-25",
           "price": 65788,
           "mileage": 22749,
           "dealer": "Porsche Seattle North"
@@ -377,12 +369,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 44700,
-          "mileage": 53766,
-          "dealer": "Auto Quest Inc."
-        },
-        {
           "date": "2026-12-19",
           "price": 44500,
           "mileage": 53766,
@@ -396,6 +382,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 43900,
+          "mileage": 53766,
+          "dealer": "Auto Quest Inc. (WA)"
+        },
+        {
+          "date": "2026-12-25",
           "price": 43900,
           "mileage": 53766,
           "dealer": "Auto Quest Inc. (WA)"
@@ -435,12 +427,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 148950,
-          "mileage": 7059,
-          "dealer": "Park Place LTD"
-        },
-        {
           "date": "2026-12-19",
           "price": 149150,
           "mileage": 7059,
@@ -474,18 +460,12 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WP1AL2AY5RDA32264-1.jpg",
-        "photoCount": 29,
-        "url": "https://epicfordfd.cms.dealer.com/used/Porsche/2024-Porsche-Cayenne-everett-wa-21ea5522ac1858c2b0f029c90e2e0e0d.htm",
+        "photoCount": 34,
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2024-Porsche-+-Cayenne+S-WP1AL2AY5RDA32264",
         "listedAt": "2026-08-09 03:26:56",
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 88088,
-          "mileage": 27228,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 87888,
@@ -500,6 +480,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 85088,
+          "mileage": 27228,
+          "dealer": "Porsche Seattle North"
+        },
+        {
+          "date": "2026-12-25",
           "price": 85088,
           "mileage": 27228,
           "dealer": "Porsche Seattle North"
@@ -530,7 +516,7 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY5TDA01805-1.jpg",
         "photoCount": 42,
         "url": "https://www.autonation.com/cars/wp1aa2ay5tda01805/porsche-cayenne-2026",
@@ -538,12 +524,6 @@
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 94859,
-          "mileage": 5415,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 94859,
@@ -558,6 +538,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 94859,
+          "mileage": 5415,
+          "dealer": "Porsche Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 94859,
           "mileage": 5415,
           "dealer": "Porsche Bellevue"
@@ -597,12 +583,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 95495,
-          "mileage": 5023,
-          "dealer": "Porsche Bellevue"
-        },
-        {
           "date": "2026-12-19",
           "price": 94495,
           "mileage": 5023,
@@ -637,10 +617,10 @@
         "state": "WA",
         "zip": "98005",
         "cpo": true,
-        "oneOwner": false,
+        "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY7TDA02163-1.jpg",
         "photoCount": 41,
         "url": "https://www.autonation.com/cars/wp1aa2ay7tda02163/porsche-cayenne-2026",
@@ -648,12 +628,6 @@
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 93091,
-          "mileage": 8609,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 93091,
@@ -668,6 +642,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 93091,
+          "mileage": 8609,
+          "dealer": "Porsche Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 93091,
           "mileage": 8609,
           "dealer": "Porsche Bellevue"
@@ -695,10 +675,10 @@
         "state": "WA",
         "zip": "98005",
         "cpo": true,
-        "oneOwner": false,
+        "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY8TDA02169-1.jpg",
         "photoCount": 40,
         "url": "https://www.autonation.com/cars/wp1aa2ay8tda02169/porsche-cayenne-2026",
@@ -706,12 +686,6 @@
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 93995,
-          "mileage": 5152,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 93995,
@@ -726,6 +700,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 93995,
+          "mileage": 5152,
+          "dealer": "Porsche Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 93995,
           "mileage": 5152,
           "dealer": "Porsche Bellevue"
@@ -765,12 +745,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 95686,
-          "mileage": 5299,
-          "dealer": "Puyallup Used Cars"
-        },
-        {
           "date": "2026-12-19",
           "price": 95686,
           "mileage": 5299,
@@ -798,36 +772,30 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Trim not listed",
-        "price": 93400,
+        "price": 92700,
         "mileage": 4387,
         "exteriorColor": "Carrara White Metallic",
         "interiorColor": "Black/Bordeaux Red",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Puyallup Used Cars",
+        "dealer": "Larson Chrysler Jeep Dodge",
         "officialBrandDealer": false,
         "city": "Puyallup",
         "state": "WA",
         "zip": "98371",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": null,
         "accidentFree": null,
         "accidentCount": null,
         "usageType": "Not listed",
         "image": "https://retail.photos.vin/WP1AA2AY1TDA00540-1.jpg",
         "photoCount": 50,
-        "url": "https://www.puyallupusedcars.com/auto/used-2026-porsche-cayenne/124939623/",
+        "url": "https://porschetacoma.com/certified/Porsche/2026-Porsche-Cayenne-ae9c65e2ac182bc19058e5d1c56fda7f.htm",
         "listedAt": "2026-08-31 15:51:27",
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 93400,
-          "mileage": 4387,
-          "dealer": "Puyallup Used Cars"
-        },
         {
           "date": "2026-12-19",
           "price": 93400,
@@ -845,6 +813,12 @@
           "price": 93400,
           "mileage": 4387,
           "dealer": "Puyallup Used Cars"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 92700,
+          "mileage": 4387,
+          "dealer": "Larson Chrysler Jeep Dodge"
         }
       ]
     },
@@ -856,36 +830,30 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Trim not listed",
-        "price": 93000,
+        "price": 92800,
         "mileage": 5718,
         "exteriorColor": "Chromite Black Metallic",
         "interiorColor": "Black/Mojave Beige",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Puyallup Used Cars",
+        "dealer": "Larson Chrysler Jeep Dodge",
         "officialBrandDealer": false,
         "city": "Puyallup",
         "state": "WA",
         "zip": "98371",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": null,
         "accidentFree": null,
         "accidentCount": null,
         "usageType": "Not listed",
         "image": "https://retail.photos.vin/WP1AA2AY6TDA02204-1.jpg",
         "photoCount": 53,
-        "url": "https://www.puyallupusedcars.com/auto/used-2026-porsche-cayenne/124939626/",
+        "url": "https://porschetacoma.com/certified/Porsche/2026-Porsche-Cayenne-03f2419cac1859f6427a5b4047981d52.htm",
         "listedAt": "2026-08-31 15:51:09",
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 93990,
-          "mileage": 5718,
-          "dealer": "Puyallup Used Cars"
-        },
         {
           "date": "2026-12-19",
           "price": 93990,
@@ -903,6 +871,12 @@
           "price": 93000,
           "mileage": 5718,
           "dealer": "Puyallup Used Cars"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 92800,
+          "mileage": 5718,
+          "dealer": "Larson Chrysler Jeep Dodge"
         }
       ]
     },
@@ -939,12 +913,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 51700,
-          "mileage": 49612,
-          "dealer": "West State Motorsport"
-        },
-        {
           "date": "2026-12-19",
           "price": 51900,
           "mileage": 49612,
@@ -958,6 +926,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 51700,
+          "mileage": 49612,
+          "dealer": "West State Motorsport"
+        },
+        {
+          "date": "2026-12-25",
           "price": 51700,
           "mileage": 49612,
           "dealer": "West State Motorsport"
@@ -979,7 +953,7 @@
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Auburn Hyundai",
+        "dealer": "Bud Clary Auburn VW",
         "officialBrandDealer": false,
         "city": "Auburn",
         "state": "WA",
@@ -991,17 +965,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WP1AL2AY9RDA32512-1.jpg",
         "photoCount": 37,
-        "url": "https://www.budclaryauburnhyundai.com/inventory/used-2024-porsche-cayenne-s-awd-4d-sport-utility-wp1al2ay9rda32512/",
+        "url": "https://www.budclaryauburnvw.com/inventory/used-2024-porsche-cayenne-s-awd-4d-sport-utility-wp1al2ay9rda32512/",
         "listedAt": "2026-09-28 20:45:31",
         "firstSeenDate": "2026-09-30"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 80198,
-          "mileage": 17529,
-          "dealer": "Auburn Hyundai"
-        },
         {
           "date": "2026-12-19",
           "price": 80198,
@@ -1019,6 +987,12 @@
           "price": 79088,
           "mileage": 17529,
           "dealer": "Auburn Hyundai"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 79088,
+          "mileage": 17529,
+          "dealer": "Bud Clary Auburn VW"
         }
       ]
     },
@@ -1049,17 +1023,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WP1AA2AY7TDA01028-1.jpg",
         "photoCount": 29,
-        "url": "https://epicfordfd.cms.dealer.com/used/Porsche/2026-Porsche-Cayenne-everett-wa-f27573c5ac185554d25bbe28176d7fc2.htm",
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2026-Porsche-+-Cayenne-WP1AA2AY7TDA01028",
         "listedAt": "2026-09-30 19:50:12",
         "firstSeenDate": "2026-10-02"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 92199,
-          "mileage": 8671,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 91999,
@@ -1077,6 +1045,12 @@
           "price": 92199,
           "mileage": 8671,
           "dealer": "Porsche Seattle North"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 92199,
+          "mileage": 8671,
+          "dealer": "Porsche Seattle North"
         }
       ]
     },
@@ -1088,10 +1062,10 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Trim not listed",
-        "price": 86499,
+        "price": 86699,
         "mileage": 5643,
         "exteriorColor": "White",
-        "interiorColor": "Black leather",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
@@ -1100,24 +1074,18 @@
         "city": "Lynnwood",
         "state": "WA",
         "zip": "98037",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY0SDA05985-1.jpg",
-        "photoCount": 34,
-        "url": "https://epicfordfd.cms.dealer.com/used/Porsche/2025-Porsche-Cayenne-everett-wa-fdb4679fac182bbe95245da39a45caa5.htm",
+        "photoCount": 29,
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2025-Porsche-+-Cayenne-WP1AA2AY0SDA05985",
         "listedAt": "2026-10-02 07:00:00",
         "firstSeenDate": "2026-10-04"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 88199,
-          "mileage": 5643,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 86999,
@@ -1133,6 +1101,12 @@
         {
           "date": "2026-12-23",
           "price": 86499,
+          "mileage": 5643,
+          "dealer": "Porsche Seattle North"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 86699,
           "mileage": 5643,
           "dealer": "Porsche Seattle North"
         }
@@ -1171,12 +1145,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 88199,
-          "mileage": 4935,
-          "dealer": "Porsche Seattle North"
-        },
-        {
           "date": "2026-12-19",
           "price": 86999,
           "mileage": 4935,
@@ -1204,10 +1172,10 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Trim not listed",
-        "price": 91088,
+        "price": 91288,
         "mileage": 5015,
         "exteriorColor": "White",
-        "interiorColor": "Black leather",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
@@ -1216,24 +1184,18 @@
         "city": "Lynnwood",
         "state": "WA",
         "zip": "98037",
-        "cpo": true,
-        "oneOwner": false,
+        "cpo": false,
+        "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY6SDA05876-1.jpg",
         "photoCount": 32,
-        "url": "https://epicfordfd.cms.dealer.com/used/Porsche/2025-Porsche-Cayenne-everett-wa-fdb46010ac182bbe95245da37fb82fb5.htm",
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2025-Porsche-+-Cayenne-WP1AA2AY6SDA05876",
         "listedAt": "2026-10-02 07:00:00",
         "firstSeenDate": "2026-10-04"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 92088,
-          "mileage": 5015,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 91888,
@@ -1251,6 +1213,12 @@
           "price": 91088,
           "mileage": 5015,
           "dealer": "Porsche Seattle North"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 91288,
+          "mileage": 5015,
+          "dealer": "Porsche Seattle North"
         }
       ]
     },
@@ -1262,10 +1230,10 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Trim not listed",
-        "price": 87799,
+        "price": 87187,
         "mileage": 7125,
-        "exteriorColor": "Chromite Black Metallic",
-        "interiorColor": "Black leather",
+        "exteriorColor": "Black",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
@@ -1274,24 +1242,18 @@
         "city": "Lynnwood",
         "state": "WA",
         "zip": "98037",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY7SDA06034-1.jpg",
-        "photoCount": 37,
-        "url": "https://epicfordfd.cms.dealer.com/used/Porsche/2025-Porsche-Cayenne-everett-wa-fdb45d06ac184769a7e64763ceecb13e.htm",
+        "photoCount": 32,
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2025-Porsche-+-Cayenne-WP1AA2AY7SDA06034",
         "listedAt": "2026-10-02 07:00:00",
         "firstSeenDate": "2026-10-04"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 88199,
-          "mileage": 7125,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 87999,
@@ -1309,6 +1271,12 @@
           "price": 87799,
           "mileage": 7125,
           "dealer": "Porsche Seattle North"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 87187,
+          "mileage": 7125,
+          "dealer": "Porsche Seattle North"
         }
       ]
     },
@@ -1320,7 +1288,7 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Cayenne",
-        "price": 94199,
+        "price": 93699,
         "mileage": 3322,
         "exteriorColor": "Blue",
         "interiorColor": "Black",
@@ -1339,17 +1307,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY3TDA02497-1.jpg",
         "photoCount": 30,
-        "url": "https://epicfordfd.cms.dealer.com/used/Porsche/2026-Porsche-Cayenne-everett-wa-fdb45949ac18038debe13f479f557481.htm",
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2026-Porsche-+-Cayenne-WP1AA2AY3TDA02497",
         "listedAt": "2026-10-02 19:34:30",
         "firstSeenDate": "2026-10-04"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 94680,
-          "mileage": 3322,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 94099,
@@ -1367,6 +1329,12 @@
           "price": 94199,
           "mileage": 3322,
           "dealer": "Porsche Seattle North"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 93699,
+          "mileage": 3322,
+          "dealer": "Porsche Seattle North"
         }
       ]
     },
@@ -1378,7 +1346,7 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Cayenne",
-        "price": 94699,
+        "price": 93699,
         "mileage": 4485,
         "exteriorColor": "Blue",
         "interiorColor": "Black",
@@ -1397,17 +1365,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY6TDA02428-1.jpg",
         "photoCount": 31,
-        "url": "https://epicfordfd.cms.dealer.com/used/Porsche/2026-Porsche-Cayenne-everett-wa-fdb45b1bac185c43e2a374ec512a6f75.htm",
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2026-Porsche-+-Cayenne-WP1AA2AY6TDA02428",
         "listedAt": "2026-10-02 19:34:30",
         "firstSeenDate": "2026-10-04"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 94699,
-          "mileage": 4485,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 94499,
@@ -1423,6 +1385,12 @@
         {
           "date": "2026-12-23",
           "price": 94699,
+          "mileage": 4485,
+          "dealer": "Porsche Seattle North"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 93699,
           "mileage": 4485,
           "dealer": "Porsche Seattle North"
         }
@@ -1454,18 +1422,12 @@
         "accidentCount": 0,
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY8TDA02768-1.jpg",
-        "photoCount": 30,
-        "url": "https://epicfordfd.cms.dealer.com/used/Porsche/2026-Porsche-Cayenne-everett-wa-fdb46bd5ac180051bee714604742eae1.htm",
+        "photoCount": 35,
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2026-Porsche-+-Cayenne-WP1AA2AY8TDA02768",
         "listedAt": "2026-10-02 19:34:30",
         "firstSeenDate": "2026-10-04"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 91699,
-          "mileage": 4028,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 91199,
@@ -1483,6 +1445,12 @@
           "price": 91088,
           "mileage": 4028,
           "dealer": "Porsche Seattle North"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 91088,
+          "mileage": 4028,
+          "dealer": "Porsche Seattle North"
         }
       ]
     },
@@ -1494,7 +1462,7 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Cayenne Coupe",
-        "price": 94199,
+        "price": 93199,
         "mileage": 7237,
         "exteriorColor": "White",
         "interiorColor": "Black",
@@ -1513,17 +1481,11 @@
         "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1BA2AY6TDA36910-1.jpg",
         "photoCount": 30,
-        "url": "https://epicfordfd.cms.dealer.com/used/Porsche/2026-Porsche-Cayenne-everett-wa-fdb466b8ac180051bee7146056022963.htm",
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2026-Porsche-+-Cayenne+Coupe-WP1BA2AY6TDA36910",
         "listedAt": "2026-10-02 19:34:30",
         "firstSeenDate": "2026-10-04"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 94680,
-          "mileage": 7237,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 93999,
@@ -1539,6 +1501,12 @@
         {
           "date": "2026-12-23",
           "price": 94199,
+          "mileage": 7237,
+          "dealer": "Porsche Seattle North"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 93199,
           "mileage": 7237,
           "dealer": "Porsche Seattle North"
         }
@@ -1576,12 +1544,6 @@
         "firstSeenDate": "2026-10-06"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 95990,
-          "mileage": 5315,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 95990,
@@ -1623,10 +1585,10 @@
         "state": "WA",
         "zip": "98005",
         "cpo": true,
-        "oneOwner": false,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Personal Use",
+        "oneOwner": true,
+        "accidentFree": false,
+        "accidentCount": 1,
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY9TDA02777-1.jpg",
         "photoCount": 59,
         "url": "https://www.autonation.com/cars/wp1aa2ay9tda02777/porsche-cayenne-2026",
@@ -1634,12 +1596,6 @@
         "firstSeenDate": "2026-10-06"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 93880,
-          "mileage": 3717,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 93880,
@@ -1657,6 +1613,12 @@
           "price": 93880,
           "mileage": 3717,
           "dealer": "Porsche Bellevue"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 93880,
+          "mileage": 3717,
+          "dealer": "Porsche Bellevue"
         }
       ]
     },
@@ -1668,7 +1630,7 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Trim not listed",
-        "price": 92680,
+        "price": 91960,
         "mileage": 5282,
         "exteriorColor": "White",
         "interiorColor": "Black/Mojave Beige",
@@ -1693,12 +1655,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 92680,
-          "mileage": 5282,
-          "dealer": "Puyallup Used Cars"
-        },
-        {
           "date": "2026-12-19",
           "price": 92680,
           "mileage": 5282,
@@ -1713,6 +1669,12 @@
         {
           "date": "2026-12-23",
           "price": 92680,
+          "mileage": 5282,
+          "dealer": "Puyallup Used Cars"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 91960,
           "mileage": 5282,
           "dealer": "Puyallup Used Cars"
         }
@@ -1726,36 +1688,30 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Trim not listed",
-        "price": 93600,
+        "price": 93400,
         "mileage": 5273,
         "exteriorColor": "White",
         "interiorColor": "Black/Mojave Beige",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Puyallup Used Cars",
+        "dealer": "Larson Chrysler Jeep Dodge",
         "officialBrandDealer": false,
         "city": "Puyallup",
         "state": "WA",
         "zip": "98371",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": null,
         "accidentFree": null,
         "accidentCount": null,
         "usageType": "Not listed",
         "image": "https://retail.photos.vin/WP1AA2AY1TDA00621-1.jpg",
         "photoCount": 56,
-        "url": "https://www.puyallupusedcars.com/auto/used-2026-porsche-cayenne/126503586/",
+        "url": "https://porschetacoma.com/certified/Porsche/2026-Porsche-Cayenne-6e986453ac1854109e3beb1a7972f39b.htm",
         "listedAt": "2026-10-07 15:51:09",
         "firstSeenDate": "2026-10-10"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 93860,
-          "mileage": 5273,
-          "dealer": "Puyallup Used Cars"
-        },
         {
           "date": "2026-12-19",
           "price": 93860,
@@ -1773,6 +1729,12 @@
           "price": 93600,
           "mileage": 5273,
           "dealer": "Puyallup Used Cars"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 93400,
+          "mileage": 5273,
+          "dealer": "Larson Chrysler Jeep Dodge"
         }
       ]
     },
@@ -1798,9 +1760,9 @@
         "zip": "98005",
         "cpo": true,
         "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Lease",
+        "accidentFree": false,
+        "accidentCount": 1,
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WP1AA2AY5PDA10946-1.jpg",
         "photoCount": 43,
         "url": "https://www.autonation.com/cars/wp1aa2ay5pda10946/porsche-cayenne-2023",
@@ -1808,12 +1770,6 @@
         "firstSeenDate": "2026-10-20"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 54790,
-          "mileage": 33352,
-          "dealer": "Porsche of Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 54990,
@@ -1828,6 +1784,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 54990,
+          "mileage": 33352,
+          "dealer": "Porsche Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 54990,
           "mileage": 33352,
           "dealer": "Porsche Bellevue"
@@ -1843,13 +1805,13 @@
         "model": "Cayenne",
         "trim": "Turbo GT",
         "price": 139888,
-        "mileage": 25853,
+        "mileage": 26346,
         "exteriorColor": "Algarve Blue Metallic",
         "interiorColor": "Black",
         "seats": 4,
         "drivetrain": null,
         "powertrain": "Gasoline",
-        "dealer": "Rolls Royce Motor Cars Seattle",
+        "dealer": "McLaren Seattle",
         "officialBrandDealer": false,
         "city": "Bellevue",
         "state": "WA",
@@ -1861,17 +1823,11 @@
         "usageType": "Not listed",
         "image": "https://retail.photos.vin/WP1BK2AY0RDA72579-1.jpg",
         "photoCount": 49,
-        "url": "https://fieldspreownedstaugustine.com/used/Porsche/2024-Porsche-Cayenne-c38206e5ac1812bef6ec80188a2219df.htm",
+        "url": "https://mclarenbellevue.com/used/Porsche/2024-Porsche-Cayenne-c38206e5ac1812bef6ec80188a2219df.htm",
         "listedAt": "2026-09-21 15:51:29",
         "firstSeenDate": "2026-09-22"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 142888,
-          "mileage": 25853,
-          "dealer": "Rolls Royce Motor Cars Seattle"
-        },
         {
           "date": "2026-12-19",
           "price": 139888,
@@ -1889,6 +1845,12 @@
           "price": 139888,
           "mileage": 25853,
           "dealer": "Rolls Royce Motor Cars Seattle"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 139888,
+          "mileage": 26346,
+          "dealer": "McLaren Seattle"
         }
       ]
     },
@@ -1900,14 +1862,14 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Trim not listed",
-        "price": 54455,
+        "price": 54255,
         "mileage": 24223,
-        "exteriorColor": "White",
-        "interiorColor": "Black/Carmine Red",
+        "exteriorColor": "Carmine Red",
+        "interiorColor": "Black/Bordeaux Red leather",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "BMW of Spokane",
+        "dealer": "Driveway",
         "officialBrandDealer": false,
         "city": "Spokane",
         "state": "WA",
@@ -1919,17 +1881,11 @@
         "usageType": "Lease",
         "image": "https://retail.photos.vin/WP1AA2AY5PDA08792-1.jpg",
         "photoCount": 59,
-        "url": "https://bmwofmiddleburgheights.com/used/Porsche/2023-Porsche-Cayenne-67a17b8aac18553821a1bbf9a7f3cb64.htm",
+        "url": "https://www.bmwofspokane.com/used-Spokane-2023-Porsche-Cayenne-AWD-WP1AA2AY5PDA08792",
         "listedAt": "2026-10-17 15:51:32",
         "firstSeenDate": "2026-10-24"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 54455,
-          "mileage": 24223,
-          "dealer": "BMW of Spokane"
-        },
         {
           "date": "2026-12-19",
           "price": 54255,
@@ -1947,6 +1903,12 @@
           "price": 54455,
           "mileage": 24223,
           "dealer": "BMW of Spokane"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 54255,
+          "mileage": 24223,
+          "dealer": "Driveway"
         }
       ]
     },
@@ -1958,7 +1920,7 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Turbo E-Hybrid",
-        "price": 96450,
+        "price": 95795,
         "mileage": 13082,
         "exteriorColor": "White",
         "interiorColor": "Black",
@@ -1977,14 +1939,14 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WP1AM2AY0RDA48143-1.jpg",
         "photoCount": 24,
-        "url": "https://mbvansorlandpark.com/electric-used/Porsche/2024-Porsche-Cayenne-E-Hybrid-93c43479ac181015f549c1f4f2918c2b.htm",
+        "url": "https://mblynnwood.com/electric-used/Porsche/2024-Porsche-Cayenne-E-Hybrid-93c43479ac181015f549c1f4f2918c2b.htm",
         "listedAt": "2026-10-29 20:45:43",
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 96450,
+          "date": "2026-12-25",
+          "price": 95795,
           "mileage": 13082,
           "dealer": "Mercedes-Benz of Lynnwood"
         }
@@ -2016,18 +1978,12 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WP1AA2AYXPDA02325-1.jpg",
-        "photoCount": 31,
+        "photoCount": 30,
         "url": "https://www.carmax.com/car/29228707",
         "listedAt": "2026-09-29 16:29:02",
         "firstSeenDate": "2026-11-01"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 52998,
-          "mileage": 33668,
-          "dealer": "CarMax Renton"
-        },
         {
           "date": "2026-12-19",
           "price": 52998,
@@ -2042,6 +1998,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 51998,
+          "mileage": 33668,
+          "dealer": "CarMax Renton"
+        },
+        {
+          "date": "2026-12-25",
           "price": 51998,
           "mileage": 33668,
           "dealer": "CarMax Renton"
@@ -2080,12 +2042,6 @@
         "firstSeenDate": "2026-11-01"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 49355,
-          "mileage": 53218,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 47990,
@@ -2139,12 +2095,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 133700,
-          "mileage": 67995,
-          "dealer": "West State Motorsport"
-        },
-        {
           "date": "2026-12-19",
           "price": 133900,
           "mileage": 67995,
@@ -2161,6 +2111,12 @@
           "price": 133700,
           "mileage": 67995,
           "dealer": "West State Motorsport"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 133700,
+          "mileage": 67995,
+          "dealer": "West State Motorsport"
         }
       ]
     },
@@ -2172,36 +2128,30 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Trim not listed",
-        "price": 93880,
+        "price": 93680,
         "mileage": 5213,
         "exteriorColor": "White",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Puyallup Used Cars",
+        "dealer": "Larson Chrysler Jeep Dodge",
         "officialBrandDealer": false,
         "city": "Puyallup",
         "state": "WA",
         "zip": "98371",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": null,
         "accidentFree": null,
         "accidentCount": null,
         "usageType": "Not listed",
         "image": "https://retail.photos.vin/WP1AA2AY6TDA03529-1.jpg",
         "photoCount": 57,
-        "url": "https://www.puyallupusedcars.com/auto/used-2026-porsche-cayenne/117550757/",
+        "url": "https://porschetacoma.com/certified/Porsche/2026-Porsche-Cayenne-bd54e62aac1852b0d28ee18aac79b34a.htm",
         "listedAt": "2026-10-31 15:51:09",
         "firstSeenDate": "2026-11-03"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 93888,
-          "mileage": 5213,
-          "dealer": "Puyallup Used Cars"
-        },
         {
           "date": "2026-12-19",
           "price": 93888,
@@ -2219,6 +2169,12 @@
           "price": 93880,
           "mileage": 5213,
           "dealer": "Puyallup Used Cars"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 93680,
+          "mileage": 5213,
+          "dealer": "Larson Chrysler Jeep Dodge"
         }
       ]
     },
@@ -2255,12 +2211,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 81688,
-          "mileage": 25572,
-          "dealer": "Land Rover Bellevue"
-        },
-        {
           "date": "2026-12-19",
           "price": 81488,
           "mileage": 25572,
@@ -2274,6 +2224,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 81688,
+          "mileage": 25572,
+          "dealer": "Land Rover Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 81688,
           "mileage": 25572,
           "dealer": "Land Rover Bellevue"
@@ -2313,12 +2269,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 89986,
-          "mileage": 5036,
-          "dealer": "Puyallup Used Cars"
-        },
-        {
           "date": "2026-12-19",
           "price": 89986,
           "mileage": 5036,
@@ -2332,6 +2282,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 89800,
+          "mileage": 5036,
+          "dealer": "Puyallup Used Cars"
+        },
+        {
+          "date": "2026-12-25",
           "price": 89800,
           "mileage": 5036,
           "dealer": "Puyallup Used Cars"
@@ -2359,10 +2315,10 @@
         "state": "WA",
         "zip": "98005",
         "cpo": true,
-        "oneOwner": false,
+        "oneOwner": true,
         "accidentFree": false,
         "accidentCount": 1,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY6TDA02168-1.jpg",
         "photoCount": 31,
         "url": "https://www.autonation.com/cars/wp1aa2ay6tda02168/porsche-cayenne-2026",
@@ -2370,12 +2326,6 @@
         "firstSeenDate": "2026-11-05"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 94990,
-          "mileage": 4081,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 94990,
@@ -2390,6 +2340,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 93990,
+          "mileage": 4081,
+          "dealer": "Porsche Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 93990,
           "mileage": 4081,
           "dealer": "Porsche Bellevue"
@@ -2420,20 +2376,14 @@
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Lease",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WP1BL2AY5RDA60974-1.jpg",
-        "photoCount": 32,
+        "photoCount": 56,
         "url": "https://www.autonation.com/cars/wp1bl2ay5rda60974/porsche-cayenne-2024",
         "listedAt": "2026-11-05 08:00:00",
         "firstSeenDate": "2026-11-07"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 90198,
-          "mileage": 8385,
-          "dealer": "Mercedes-Benz of Bellevue"
-        },
         {
           "date": "2026-12-21",
           "price": 90198,
@@ -2442,6 +2392,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 90198,
+          "mileage": 8385,
+          "dealer": "Mercedes-Benz of Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 90198,
           "mileage": 8385,
           "dealer": "Mercedes-Benz of Bellevue"
@@ -2481,12 +2437,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 49048,
-          "mileage": 60448,
-          "dealer": "GT Auto Sales"
-        },
-        {
           "date": "2026-12-19",
           "price": 48898,
           "mileage": 60448,
@@ -2500,6 +2450,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 49048,
+          "mileage": 60448,
+          "dealer": "GT Auto Sales"
+        },
+        {
+          "date": "2026-12-25",
           "price": 49048,
           "mileage": 60448,
           "dealer": "GT Auto Sales"
@@ -2539,12 +2495,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 41990,
-          "mileage": 47356,
-          "dealer": "BMW of Bellevue"
-        },
-        {
           "date": "2026-12-19",
           "price": 41990,
           "mileage": 47356,
@@ -2561,46 +2511,12 @@
           "price": 41990,
           "mileage": 47356,
           "dealer": "BMW of Bellevue"
-        }
-      ]
-    },
-    "WP1AA2AY8RDA02892": {
-      "lastKnown": {
-        "id": "wp1aa2ay8rda02892",
-        "vin": "WP1AA2AY8RDA02892",
-        "year": 2024,
-        "make": "Porsche",
-        "model": "Cayenne",
-        "trim": "Trim not listed",
-        "price": 67800,
-        "mileage": 13316,
-        "exteriorColor": "White",
-        "interiorColor": "Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Gasoline",
-        "dealer": "Lexus of Vancouver",
-        "officialBrandDealer": false,
-        "city": "Vancouver",
-        "state": "WA",
-        "zip": "98684",
-        "cpo": false,
-        "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Personal Use",
-        "image": "https://retail.photos.vin/WP1AA2AY8RDA02892-1.jpg",
-        "photoCount": 35,
-        "url": "https://www.lexusofportland.com/inventory/used-2024-porsche-cayenne-base-awd-4d-sport-utility-wp1aa2ay8rda02892/",
-        "listedAt": "2026-11-12 08:00:00",
-        "firstSeenDate": "2026-11-15"
-      },
-      "observations": [
+        },
         {
-          "date": "2026-12-17",
-          "price": 67800,
-          "mileage": 13316,
-          "dealer": "Lexus of Vancouver"
+          "date": "2026-12-25",
+          "price": 41990,
+          "mileage": 47356,
+          "dealer": "BMW of Bellevue"
         }
       ]
     },
@@ -2630,18 +2546,12 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WP1BG2AY8TDA60740-1.jpg",
-        "photoCount": 39,
-        "url": "https://epicfordfd.cms.dealer.com/used/Porsche/2026-Porsche-Cayenne-everett-wa-db6f491bac1813160b058643bb587639.htm",
+        "photoCount": 34,
+        "url": "https://www.bmwlynnwood.com/used-Lynnwood-2026-Porsche-+-Cayenne+GTS+Coupe-WP1BG2AY8TDA60740",
         "listedAt": "2026-11-15 00:00:00",
         "firstSeenDate": "2026-11-15"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 158199,
-          "mileage": 3377,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 157999,
@@ -2659,6 +2569,12 @@
           "price": 155977,
           "mileage": 3377,
           "dealer": "Porsche Seattle North"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 155977,
+          "mileage": 3377,
+          "dealer": "Porsche Seattle North"
         }
       ]
     },
@@ -2670,10 +2586,10 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Trim not listed",
-        "price": 37300,
+        "price": 37475,
         "mileage": 61052,
         "exteriorColor": "White",
-        "interiorColor": "Leather",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
@@ -2695,12 +2611,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 37996,
-          "mileage": 61052,
-          "dealer": "Supreme Motors, LLC"
-        },
-        {
           "date": "2026-12-19",
           "price": 37300,
           "mileage": 61052,
@@ -2715,6 +2625,12 @@
         {
           "date": "2026-12-23",
           "price": 37300,
+          "mileage": 61052,
+          "dealer": "Supreme Motors, LLC"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 37475,
           "mileage": 61052,
           "dealer": "Supreme Motors, LLC"
         }
@@ -2752,12 +2668,6 @@
         "firstSeenDate": "2026-11-05"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 64795,
-          "mileage": 16637,
-          "dealer": "Porsche Spokane"
-        },
         {
           "date": "2026-12-19",
           "price": 64795,
@@ -2798,12 +2708,6 @@
         "firstSeenDate": "2026-11-29"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 94199,
-          "mileage": 42655,
-          "dealer": "Porsche Seattle North"
-        },
         {
           "date": "2026-12-19",
           "price": 92999,
@@ -2857,12 +2761,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 58998,
-          "mileage": 33369,
-          "dealer": "CarMax Spokane"
-        },
-        {
           "date": "2026-12-19",
           "price": 58998,
           "mileage": 33369,
@@ -2876,6 +2774,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 57998,
+          "mileage": 33369,
+          "dealer": "CarMax Spokane"
+        },
+        {
+          "date": "2026-12-25",
           "price": 57998,
           "mileage": 33369,
           "dealer": "CarMax Spokane"
@@ -2903,10 +2807,10 @@
         "state": "WA",
         "zip": "98005",
         "cpo": true,
-        "oneOwner": false,
+        "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY1TDA04281-1.jpg",
         "photoCount": 32,
         "url": "https://www.autonation.com/cars/wp1aa2ay1tda04281/porsche-cayenne-2026",
@@ -2914,12 +2818,6 @@
         "firstSeenDate": "2026-12-03"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 97995,
-          "mileage": 6795,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 97995,
@@ -2934,6 +2832,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 97995,
+          "mileage": 6795,
+          "dealer": "Porsche Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 97995,
           "mileage": 6795,
           "dealer": "Porsche Bellevue"
@@ -2964,7 +2868,7 @@
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Vehicle Use",
         "image": "https://retail.photos.vin/WP1AA2AY3TDA03181-1.jpg",
         "photoCount": 28,
         "url": "https://www.autonation.com/cars/wp1aa2ay3tda03181/porsche-cayenne-2026",
@@ -2972,12 +2876,6 @@
         "firstSeenDate": "2026-12-03"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 98995,
-          "mileage": 6229,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 98995,
@@ -2992,6 +2890,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 98995,
+          "mileage": 6229,
+          "dealer": "Porsche Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 98995,
           "mileage": 6229,
           "dealer": "Porsche Bellevue"
@@ -3019,10 +2923,10 @@
         "state": "WA",
         "zip": "98005",
         "cpo": true,
-        "oneOwner": false,
+        "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AY3TDA03214-1.jpg",
         "photoCount": 32,
         "url": "https://www.autonation.com/cars/wp1aa2ay3tda03214/porsche-cayenne-2026",
@@ -3030,12 +2934,6 @@
         "firstSeenDate": "2026-12-03"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 98998,
-          "mileage": 8348,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 98998,
@@ -3050,6 +2948,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 98998,
+          "mileage": 8348,
+          "dealer": "Porsche Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 98998,
           "mileage": 8348,
           "dealer": "Porsche Bellevue"
@@ -3080,7 +2984,7 @@
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Vehicle Use",
         "image": "https://retail.photos.vin/WP1AA2AY9TDA03265-1.jpg",
         "photoCount": 30,
         "url": "https://www.autonation.com/cars/wp1aa2ay9tda03265/porsche-cayenne-2026",
@@ -3088,12 +2992,6 @@
         "firstSeenDate": "2026-12-03"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 99995,
-          "mileage": 5995,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 99995,
@@ -3108,6 +3006,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 99995,
+          "mileage": 5995,
+          "dealer": "Porsche Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 99995,
           "mileage": 5995,
           "dealer": "Porsche Bellevue"
@@ -3135,10 +3039,10 @@
         "state": "WA",
         "zip": "98005",
         "cpo": true,
-        "oneOwner": false,
+        "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Personal Use",
+        "usageType": "Corporate Use",
         "image": "https://retail.photos.vin/WP1AA2AYXTDA04277-1.jpg",
         "photoCount": 30,
         "url": "https://www.autonation.com/cars/wp1aa2ayxtda04277/porsche-cayenne-2026",
@@ -3146,12 +3050,6 @@
         "firstSeenDate": "2026-12-03"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 97995,
-          "mileage": 6261,
-          "dealer": "Porsche Bellevue"
-        },
         {
           "date": "2026-12-19",
           "price": 97995,
@@ -3166,6 +3064,12 @@
         },
         {
           "date": "2026-12-23",
+          "price": 96995,
+          "mileage": 6261,
+          "dealer": "Porsche Bellevue"
+        },
+        {
+          "date": "2026-12-25",
           "price": 96995,
           "mileage": 6261,
           "dealer": "Porsche Bellevue"
@@ -3220,7 +3124,7 @@
         "make": "Porsche",
         "model": "Cayenne",
         "trim": "Platinum Edition",
-        "price": 46077,
+        "price": 45625,
         "mileage": 60058,
         "exteriorColor": "Black",
         "interiorColor": "Red",
@@ -3239,17 +3143,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/WP1AA2AY5PDA00658-1.jpg",
         "photoCount": 6,
-        "url": "https://subaruofpuyallup.com/used/Porsche/2023-Porsche-Cayenne-for-sale-Tacoma-WA-6ee17cd4ac185aacf59d0880acc1f5b4.htm",
+        "url": "https://vwofpuyallup.com/used/Porsche/2023-Porsche-Cayenne-6ee17cd4ac185aacf59d0880acc1f5b4.htm",
         "listedAt": "2026-12-12 20:45:39",
         "firstSeenDate": "2026-12-15"
       },
       "observations": [
-        {
-          "date": "2026-12-17",
-          "price": 46077,
-          "mileage": 60052,
-          "dealer": "Volkswagen of Puyallup"
-        },
         {
           "date": "2026-12-19",
           "price": 45877,
@@ -3265,6 +3163,12 @@
         {
           "date": "2026-12-23",
           "price": 46077,
+          "mileage": 60058,
+          "dealer": "Volkswagen of Puyallup"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 45625,
           "mileage": 60058,
           "dealer": "Volkswagen of Puyallup"
         }
@@ -3303,12 +3207,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-17",
-          "price": 92997,
-          "mileage": 20131,
-          "dealer": "Landmark Motors Inc"
-        },
-        {
           "date": "2026-12-19",
           "price": 93197,
           "mileage": 20131,
@@ -3319,6 +3217,52 @@
           "price": 92997,
           "mileage": 20131,
           "dealer": "Landmark Motors Inc"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 92997,
+          "mileage": 20131,
+          "dealer": "Landmark Motors Inc"
+        }
+      ]
+    },
+    "WP1AA2X1XTD000933": {
+      "lastKnown": {
+        "id": "wp1aa2x1xtd000933",
+        "vin": "WP1AA2X1XTD000933",
+        "year": 2026,
+        "make": "Porsche",
+        "model": "Cayenne",
+        "trim": "Electric",
+        "price": 119795,
+        "mileage": 1842,
+        "exteriorColor": "White",
+        "interiorColor": "Not listed",
+        "seats": 5,
+        "drivetrain": "AWD",
+        "powertrain": "Electric",
+        "dealer": "Ferrari of Seattle",
+        "officialBrandDealer": false,
+        "city": "Bellevue",
+        "state": "WA",
+        "zip": "98005",
+        "cpo": false,
+        "oneOwner": null,
+        "accidentFree": null,
+        "accidentCount": null,
+        "usageType": "Not listed",
+        "image": "https://retail.photos.vin/WP1AA2X1XTD000933-1.jpg",
+        "photoCount": 5,
+        "url": "https://www.ferrariofseattle.com/used-Seattle-2026-Porsche-Cayenne+Electric-+-WP1AA2X1XTD000933",
+        "listedAt": "2026-12-21 22:46:32",
+        "firstSeenDate": "2026-12-25"
+      },
+      "observations": [
+        {
+          "date": "2026-12-25",
+          "price": 119795,
+          "mileage": 1842,
+          "dealer": "Ferrari of Seattle"
         }
       ]
     }
