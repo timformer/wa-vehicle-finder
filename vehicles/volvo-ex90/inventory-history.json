@@ -1,14 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-26T15:42:02.626444+00:00",
+  "updatedAt": "2026-12-27T16:09:56.930815+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-20",
-      "vins": [
-        "7JDE23VK5SG000718",
-        "7JDEV3VK9SG010031"
-      ]
-    },
     {
       "date": "2026-12-21",
       "vins": [
@@ -52,6 +45,13 @@
         "7JDE23VK5SG000718",
         "7JDEV3VK9SG010031"
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "vins": [
+        "7JDE23VK5SG000718",
+        "7JDEV3VK9SG010031"
+      ]
     }
   ],
   "vehicles": {
@@ -88,12 +88,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-20",
-          "price": 57383,
-          "mileage": 25698,
-          "dealer": "Volvo Cars Bellevue"
-        },
-        {
           "date": "2026-12-21",
           "price": 57383,
           "mileage": 25698,
@@ -125,6 +119,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 56088,
+          "mileage": 25698,
+          "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-12-27",
           "price": 56088,
           "mileage": 25698,
           "dealer": "Volvo Cars Bellevue"
@@ -164,12 +164,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-20",
-          "price": 82140,
-          "mileage": 78,
-          "dealer": "Volvo Cars of Tacoma at Fife"
-        },
-        {
           "date": "2026-12-21",
           "price": 82140,
           "mileage": 78,
@@ -201,6 +195,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 82140,
+          "mileage": 78,
+          "dealer": "Volvo Cars Tacoma"
+        },
+        {
+          "date": "2026-12-27",
           "price": 82140,
           "mileage": 78,
           "dealer": "Volvo Cars Tacoma"

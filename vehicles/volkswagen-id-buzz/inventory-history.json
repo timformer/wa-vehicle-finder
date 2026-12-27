@@ -1,27 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-26T15:42:03.091830+00:00",
+  "updatedAt": "2026-12-27T16:09:57.393847+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-20",
-      "vins": [
-        "WVG2WVEB2SH003366",
-        "WVG5WVEBXSH024009",
-        "WVG6YVEB1SH022292",
-        "WVG6YVEB3SH045993",
-        "WVG6YVEB4SH047882",
-        "WVG6YVEB6SH024474",
-        "WVG6YVEB7SH020952",
-        "WVG6YVEB8SH007126",
-        "WVG6YVEB9SH046131",
-        "WVGKWVEB4SH056828",
-        "WVGNYVEB1SH007478",
-        "WVGNYVEB7SH056930",
-        "WVGNYVEBXSH052905",
-        "WVGNYVEBXSH056453",
-        "WVGRWVEB2SH044787"
-      ]
-    },
     {
       "date": "2026-12-21",
       "vins": [
@@ -120,6 +100,22 @@
         "WVGNYVEB7SH056930",
         "WVGNYVEBXSH052905"
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "vins": [
+        "WVG2WVEB2SH003366",
+        "WVG5WVEBXSH024009",
+        "WVG6YVEB1SH022292",
+        "WVG6YVEB6SH024474",
+        "WVG6YVEB9SH046131",
+        "WVGAWVEB1SH020946",
+        "WVGAWVEB7SH005996",
+        "WVGKWVEB4SH056828",
+        "WVGNYVEB1SH007478",
+        "WVGNYVEB7SH056930",
+        "WVGNYVEBXSH052905"
+      ]
     }
   ],
   "vehicles": {
@@ -155,12 +151,6 @@
         "firstSeenDate": "2026-10-17"
       },
       "observations": [
-        {
-          "date": "2026-12-20",
-          "price": 66963,
-          "mileage": 7299,
-          "dealer": "Wilder Honda"
-        },
         {
           "date": "2026-12-21",
           "price": 66963,
@@ -220,12 +210,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-20",
-          "price": 70191,
-          "mileage": 12721,
-          "dealer": "Spencer's Auto Sales"
-        },
-        {
           "date": "2026-12-21",
           "price": 70191,
           "mileage": 12721,
@@ -251,6 +235,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 70191,
+          "mileage": 12721,
+          "dealer": "Spencer's Auto Sales"
+        },
+        {
+          "date": "2026-12-27",
           "price": 70191,
           "mileage": 12721,
           "dealer": "Spencer's Auto Sales"
@@ -289,12 +279,6 @@
         "firstSeenDate": "2026-10-26"
       },
       "observations": [
-        {
-          "date": "2026-12-20",
-          "price": 67971,
-          "mileage": 1032,
-          "dealer": "Volkswagen of Kirkland"
-        },
         {
           "date": "2026-12-21",
           "price": 67971,
@@ -354,12 +338,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-20",
-          "price": 67371,
-          "mileage": 14985,
-          "dealer": "Volkswagen of Kirkland"
-        },
-        {
           "date": "2026-12-21",
           "price": 67371,
           "mileage": 14985,
@@ -418,12 +396,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-20",
-          "price": 200,
-          "mileage": 17738,
-          "dealer": "Wilder Chrysler Jeep Dodge Ram"
-        },
-        {
           "date": "2026-12-21",
           "price": 65963,
           "mileage": 17738,
@@ -449,6 +421,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 65963,
+          "mileage": 17738,
+          "dealer": "Wilder Toyota"
+        },
+        {
+          "date": "2026-12-27",
           "price": 65963,
           "mileage": 17738,
           "dealer": "Wilder Toyota"
@@ -487,12 +465,6 @@
         "firstSeenDate": "2026-11-18"
       },
       "observations": [
-        {
-          "date": "2026-12-20",
-          "price": 62994,
-          "mileage": 16300,
-          "dealer": "Volkswagen of Puyallup"
-        },
         {
           "date": "2026-12-21",
           "price": 62994,
@@ -552,12 +524,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-20",
-          "price": 69500,
-          "mileage": 1951,
-          "dealer": "Volkswagen of Puyallup"
-        },
-        {
           "date": "2026-12-21",
           "price": 69500,
           "mileage": 1951,
@@ -593,8 +559,8 @@
         "trim": "Pro S Plus",
         "price": 61998,
         "mileage": 10835,
-        "exteriorColor": "Orange",
-        "interiorColor": "Dune",
+        "exteriorColor": "Energetic Orange/Candy White",
+        "interiorColor": "Dune leatherette",
         "seats": 7,
         "drivetrain": "RWD",
         "powertrain": "Electric",
@@ -615,12 +581,6 @@
         "firstSeenDate": "2026-11-22"
       },
       "observations": [
-        {
-          "date": "2026-12-20",
-          "price": 62998,
-          "mileage": 10835,
-          "dealer": "Dick Hannah Volkswagen"
-        },
         {
           "date": "2026-12-21",
           "price": 62998,
@@ -647,6 +607,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 61998,
+          "mileage": 10835,
+          "dealer": "Dick Hannah Volkswagen"
+        },
+        {
+          "date": "2026-12-27",
           "price": 61998,
           "mileage": 10835,
           "dealer": "Dick Hannah Volkswagen"
@@ -686,12 +652,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-20",
-          "price": 67199,
-          "mileage": 16255,
-          "dealer": "University Audi Lynnwood"
-        },
-        {
           "date": "2026-12-21",
           "price": 67199,
           "mileage": 16255,
@@ -717,6 +677,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 67199,
+          "mileage": 16255,
+          "dealer": "University Audi Lynnwood"
+        },
+        {
+          "date": "2026-12-27",
           "price": 67199,
           "mileage": 16255,
           "dealer": "University Audi Lynnwood"
@@ -756,12 +722,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-20",
-          "price": 68498,
-          "mileage": 5957,
-          "dealer": "Volkswagen of Puyallup"
-        },
-        {
           "date": "2026-12-21",
           "price": 68498,
           "mileage": 5957,
@@ -798,7 +758,7 @@
         "price": 67298,
         "mileage": 4677,
         "exteriorColor": "Gray",
-        "interiorColor": "Dune",
+        "interiorColor": "Dune leatherette",
         "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -819,12 +779,6 @@
         "firstSeenDate": "2026-12-08"
       },
       "observations": [
-        {
-          "date": "2026-12-20",
-          "price": 67298,
-          "mileage": 4677,
-          "dealer": "Dick Hannah Volkswagen"
-        },
         {
           "date": "2026-12-21",
           "price": 67298,
@@ -851,6 +805,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 67298,
+          "mileage": 4677,
+          "dealer": "Dick Hannah Volkswagen"
+        },
+        {
+          "date": "2026-12-27",
           "price": 67298,
           "mileage": 4677,
           "dealer": "Dick Hannah Volkswagen"
@@ -890,12 +850,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-20",
-          "price": 61498,
-          "mileage": 12543,
-          "dealer": "Dick Hannah Volkswagen"
-        },
-        {
           "date": "2026-12-21",
           "price": 61498,
           "mileage": 12543,
@@ -903,6 +857,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 61498,
+          "mileage": 12544,
+          "dealer": "Dick Hannah Volkswagen"
+        },
+        {
+          "date": "2026-12-27",
           "price": 61498,
           "mileage": 12544,
           "dealer": "Dick Hannah Volkswagen"
@@ -919,8 +879,8 @@
         "trim": "Pro S Plus",
         "price": 63798,
         "mileage": 16867,
-        "exteriorColor": "Orange",
-        "interiorColor": "Dune",
+        "exteriorColor": "Energetic Orange/Candy White",
+        "interiorColor": "Dune leatherette",
         "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -941,12 +901,6 @@
         "firstSeenDate": "2026-12-17"
       },
       "observations": [
-        {
-          "date": "2026-12-20",
-          "price": 63798,
-          "mileage": 16864,
-          "dealer": "Dick Hannah Volkswagen"
-        },
         {
           "date": "2026-12-21",
           "price": 63798,
@@ -973,6 +927,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 63798,
+          "mileage": 16867,
+          "dealer": "Dick Hannah Volkswagen"
+        },
+        {
+          "date": "2026-12-27",
           "price": 63798,
           "mileage": 16867,
           "dealer": "Dick Hannah Volkswagen"
@@ -1012,12 +972,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-20",
-          "price": 65990,
-          "mileage": 11309,
-          "dealer": "Campbell Nelson Nissan"
-        },
-        {
           "date": "2026-12-21",
           "price": 65990,
           "mileage": 11315,
@@ -1043,6 +997,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 65990,
+          "mileage": 11315,
+          "dealer": "Campbell Nissan of Edmonds"
+        },
+        {
+          "date": "2026-12-27",
           "price": 65990,
           "mileage": 11315,
           "dealer": "Campbell Nissan of Edmonds"
@@ -1082,12 +1042,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-20",
-          "price": 58691,
-          "mileage": 23374,
-          "dealer": "Daytona Motor Co"
-        },
-        {
           "date": "2026-12-21",
           "price": 58491,
           "mileage": 23374,
@@ -1113,6 +1067,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 58691,
+          "mileage": 23374,
+          "dealer": "Daytona Motor Co"
+        },
+        {
+          "date": "2026-12-27",
           "price": 58691,
           "mileage": 23374,
           "dealer": "Daytona Motor Co"
@@ -1180,6 +1140,12 @@
           "price": 56680,
           "mileage": 2271,
           "dealer": "Auto 206"
+        },
+        {
+          "date": "2026-12-27",
+          "price": 56680,
+          "mileage": 2271,
+          "dealer": "Auto 206"
         }
       ]
     },
@@ -1193,8 +1159,8 @@
         "trim": "Pro S",
         "price": 56820,
         "mileage": 4098,
-        "exteriorColor": "Silver",
-        "interiorColor": "Copper",
+        "exteriorColor": "Metro Silver Metallic",
+        "interiorColor": "Copper leatherette",
         "seats": 7,
         "drivetrain": "RWD",
         "powertrain": "Electric",
@@ -1229,6 +1195,12 @@
         },
         {
           "date": "2026-12-26",
+          "price": 56820,
+          "mileage": 4098,
+          "dealer": "Dick Hannah Volkswagen"
+        },
+        {
+          "date": "2026-12-27",
           "price": 56820,
           "mileage": 4098,
           "dealer": "Dick Hannah Volkswagen"
