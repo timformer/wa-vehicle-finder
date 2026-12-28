@@ -1,19 +1,18 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-21T18:56:09.594753+00:00",
+  "updatedAt": "2026-12-28T20:00:10.421839+00:00",
   "snapshots": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "vins": [
         "7SAXCAE51NF342892",
         "7SAXCBE52PF376705",
         "7SAXCBE57PF365585",
         "7SAXCBE59PF368620",
         "7SAXCBE62PF372825",
-        "7SAXCBE63NF349275",
-        "7SAXCBE63NF356548",
+        "7SAXCBE64PF418302",
         "7SAXCBE69NF361625",
-        "7SAXCDE50RF444594",
+        "7SAXCDE53PF425132",
         "7SAXCDE56PF380638",
         "7SAXCDE57NF358760",
         "7SAXCDE58NF361795"
@@ -21,46 +20,6 @@
     }
   ],
   "vehicles": {
-    "7SAXCDE50RF444594": {
-      "lastKnown": {
-        "id": "7saxcde50rf444594",
-        "vin": "7SAXCDE50RF444594",
-        "year": 2024,
-        "make": "Tesla",
-        "model": "Model X",
-        "trim": "Trim not listed",
-        "price": 63555,
-        "mileage": 57361,
-        "exteriorColor": "Ultra Red",
-        "interiorColor": "White/Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Electric",
-        "dealer": "Dwayne Lane's Arlington Chevrolet",
-        "officialBrandDealer": false,
-        "city": "Arlington",
-        "state": "WA",
-        "zip": "98223",
-        "cpo": false,
-        "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Personal Use",
-        "image": "https://retail.photos.vin/7SAXCDE50RF444594-1.jpg",
-        "photoCount": 28,
-        "url": "https://www.dwaynelanechevrolet.com/inventory/used-2024-tesla-model-x-base-awd-4d-sport-utility-7saxcde50rf444594/",
-        "listedAt": "2026-09-22 16:00:28",
-        "firstSeenDate": "2026-09-26"
-      },
-      "observations": [
-        {
-          "date": "2026-12-21",
-          "price": 63555,
-          "mileage": 57361,
-          "dealer": "Dwayne Lane's Arlington Chevrolet"
-        }
-      ]
-    },
     "7SAXCBE57PF365585": {
       "lastKnown": {
         "id": "7saxcbe57pf365585",
@@ -94,50 +53,10 @@
       },
       "observations": [
         {
-          "date": "2026-12-21",
+          "date": "2026-12-28",
           "price": 59995,
           "mileage": 25512,
           "dealer": "RS Motors"
-        }
-      ]
-    },
-    "7SAXCBE63NF349275": {
-      "lastKnown": {
-        "id": "7saxcbe63nf349275",
-        "vin": "7SAXCBE63NF349275",
-        "year": 2022,
-        "make": "Tesla",
-        "model": "Model X",
-        "trim": "Plaid",
-        "price": 60644,
-        "mileage": 32574,
-        "exteriorColor": "Pearl White Multi-Coat",
-        "interiorColor": "Black",
-        "seats": 6,
-        "drivetrain": "AWD",
-        "powertrain": "Electric",
-        "dealer": "Rolls Royce Motor Cars Seattle",
-        "officialBrandDealer": false,
-        "city": "Bellevue",
-        "state": "WA",
-        "zip": "98005",
-        "cpo": false,
-        "oneOwner": null,
-        "accidentFree": null,
-        "accidentCount": null,
-        "usageType": "Not listed",
-        "image": "https://retail.photos.vin/7SAXCBE63NF349275-1.jpg",
-        "photoCount": 51,
-        "url": "https://fieldspreownedstaugustine.com/electric-used/Tesla/2022-Tesla-Model-X-8fc6206bac185c3a4b66caaa7f0967dd.htm",
-        "listedAt": "2026-10-30 17:21:10",
-        "firstSeenDate": "2026-11-01"
-      },
-      "observations": [
-        {
-          "date": "2026-12-21",
-          "price": 60644,
-          "mileage": 32574,
-          "dealer": "Rolls Royce Motor Cars Seattle"
         }
       ]
     },
@@ -153,10 +72,10 @@
         "mileage": 47159,
         "exteriorColor": "Blue",
         "interiorColor": "Unspecified",
-        "seats": 5,
+        "seats": 6,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Art Gamblin Motors",
+        "dealer": "Art Gamblin Motors, Inc.",
         "officialBrandDealer": false,
         "city": "Enumclaw",
         "state": "WA",
@@ -168,16 +87,16 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/7SAXCBE62PF372825-1.jpg",
         "photoCount": 36,
-        "url": "https://www.gamblinmotors.com/used-Enumclaw-2023-Tesla-Model+X-+-7SAXCBE62PF372825",
+        "url": "https://www.gamblinmotors.com/used-Enumclaw-2023-Tesla-Model+X-Plaid-7SAXCBE62PF372825",
         "listedAt": "2026-11-13 21:42:53",
         "firstSeenDate": "2026-11-23"
       },
       "observations": [
         {
-          "date": "2026-12-21",
+          "date": "2026-12-28",
           "price": 74991,
           "mileage": 47159,
-          "dealer": "Art Gamblin Motors"
+          "dealer": "Art Gamblin Motors, Inc."
         }
       ]
     },
@@ -189,7 +108,7 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 62950,
+        "price": 61500,
         "mileage": 21460,
         "exteriorColor": "Deep Blue Metallic",
         "interiorColor": "All Black leatherette",
@@ -214,8 +133,8 @@
       },
       "observations": [
         {
-          "date": "2026-12-21",
-          "price": 62950,
+          "date": "2026-12-28",
+          "price": 61500,
           "mileage": 21460,
           "dealer": "Prestige Motors"
         }
@@ -229,7 +148,7 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 51191,
+        "price": 50491,
         "mileage": 54951,
         "exteriorColor": "Gray",
         "interiorColor": "Tan",
@@ -238,9 +157,9 @@
         "powertrain": "Electric",
         "dealer": "Legend Auto Sales",
         "officialBrandDealer": false,
-        "city": "Burien",
+        "city": "Puyallup",
         "state": "WA",
-        "zip": "98168",
+        "zip": "98371",
         "cpo": false,
         "oneOwner": true,
         "accidentFree": true,
@@ -254,8 +173,8 @@
       },
       "observations": [
         {
-          "date": "2026-12-21",
-          "price": 51191,
+          "date": "2026-12-28",
+          "price": 50491,
           "mileage": 54951,
           "dealer": "Legend Auto Sales"
         }
@@ -269,9 +188,9 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 64980,
+        "price": 65150,
         "mileage": 29258,
-        "exteriorColor": "Deep Blue Metallic",
+        "exteriorColor": "Blue",
         "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
@@ -288,14 +207,14 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/7SAXCBE52PF376705-1.jpg",
         "photoCount": 34,
-        "url": "https://evergreenlincoln.com/used/Tesla/2023-Tesla-Model-X-3ff3d92fac1821046063ba7c34460608.htm",
+        "url": "https://evergreenchevrolet.com/used/Tesla/2023-Tesla-Model-X-3ff3d92fac1821046063ba7c34460608.htm",
         "listedAt": "2026-12-03 21:12:49",
         "firstSeenDate": "2026-12-07"
       },
       "observations": [
         {
-          "date": "2026-12-21",
-          "price": 64980,
+          "date": "2026-12-28",
+          "price": 65150,
           "mileage": 29258,
           "dealer": "Evergreen Chevrolet"
         }
@@ -309,7 +228,7 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 52998,
+        "price": 51998,
         "mileage": 58929,
         "exteriorColor": "Blue",
         "interiorColor": "Tan",
@@ -334,8 +253,8 @@
       },
       "observations": [
         {
-          "date": "2026-12-21",
-          "price": 52998,
+          "date": "2026-12-28",
+          "price": 51998,
           "mileage": 58929,
           "dealer": "CarMax Lynnwood"
         }
@@ -356,7 +275,7 @@
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Art Gamblin Motors",
+        "dealer": "Art Gamblin Motors, Inc.",
         "officialBrandDealer": false,
         "city": "Enumclaw",
         "state": "WA",
@@ -368,16 +287,16 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/7SAXCBE59PF368620-1.jpg",
         "photoCount": 25,
-        "url": "https://www.gamblinmotors.com/used-Enumclaw-2023-Tesla-Model+X-+-7SAXCBE59PF368620",
+        "url": "https://www.gamblinmotors.com/used-Enumclaw-2023-Tesla-Model+X-Standard+Range-7SAXCBE59PF368620",
         "listedAt": "2026-12-11 21:11:57",
         "firstSeenDate": "2026-12-14"
       },
       "observations": [
         {
-          "date": "2026-12-21",
+          "date": "2026-12-28",
           "price": 61991,
           "mileage": 50386,
-          "dealer": "Art Gamblin Motors"
+          "dealer": "Art Gamblin Motors, Inc."
         }
       ]
     },
@@ -414,7 +333,7 @@
       },
       "observations": [
         {
-          "date": "2026-12-21",
+          "date": "2026-12-28",
           "price": 63998,
           "mileage": 58884,
           "dealer": "CarMax Puyallup"
@@ -429,7 +348,7 @@
         "make": "Tesla",
         "model": "Model X",
         "trim": "Trim not listed",
-        "price": 65400,
+        "price": 63700,
         "mileage": 17102,
         "exteriorColor": "GREY",
         "interiorColor": "BLACK",
@@ -454,50 +373,90 @@
       },
       "observations": [
         {
-          "date": "2026-12-21",
-          "price": 65400,
+          "date": "2026-12-28",
+          "price": 63700,
           "mileage": 17102,
           "dealer": "Tesla Vancouver"
         }
       ]
     },
-    "7SAXCBE63NF356548": {
+    "7SAXCBE64PF418302": {
       "lastKnown": {
-        "id": "7saxcbe63nf356548",
-        "vin": "7SAXCBE63NF356548",
-        "year": 2022,
+        "id": "7saxcbe64pf418302",
+        "vin": "7SAXCBE64PF418302",
+        "year": 2023,
         "make": "Tesla",
         "model": "Model X",
         "trim": "Plaid",
-        "price": 64588,
-        "mileage": 56114,
-        "exteriorColor": "White",
-        "interiorColor": "White",
-        "seats": 5,
-        "drivetrain": "AWD",
+        "price": 92400,
+        "mileage": 57813,
+        "exteriorColor": "RED",
+        "interiorColor": "BLACK",
+        "seats": 6,
+        "drivetrain": null,
         "powertrain": "Electric",
-        "dealer": "ChevroletOfPuyallup Used VinSolutions Only",
-        "officialBrandDealer": false,
-        "city": "Puyallup",
+        "dealer": "Tesla Tesla Renton",
+        "officialBrandDealer": true,
+        "city": "Renton",
         "state": "WA",
-        "zip": "98371",
+        "zip": "",
         "cpo": false,
         "oneOwner": null,
         "accidentFree": null,
         "accidentCount": null,
         "usageType": "Not listed",
-        "image": "https://retail.photos.vin/7SAXCBE63NF356548-1.jpg",
-        "photoCount": 3,
-        "url": "https://subaruofpuyallup.com/used/Tesla/2022-Tesla-Model-X-for-sale-Tacoma-WA-5521bfc0ac185ef00c19f31b680cf95c.htm",
-        "listedAt": "2026-12-07 21:24:08",
-        "firstSeenDate": "2026-12-21"
+        "image": "https://retail.photos.vin/7SAXCBE64PF418302-1.jpg",
+        "photoCount": 14,
+        "url": "https://www.tesla.com/mx/order/7SAXCBE64PF418302?titleStatus=used",
+        "listedAt": "2026-12-24 00:00:00",
+        "firstSeenDate": "2026-12-28"
       },
       "observations": [
         {
-          "date": "2026-12-21",
-          "price": 64588,
-          "mileage": 56114,
-          "dealer": "ChevroletOfPuyallup Used VinSolutions Only"
+          "date": "2026-12-28",
+          "price": 92400,
+          "mileage": 57813,
+          "dealer": "Tesla Tesla Renton"
+        }
+      ]
+    },
+    "7SAXCDE53PF425132": {
+      "lastKnown": {
+        "id": "7saxcde53pf425132",
+        "vin": "7SAXCDE53PF425132",
+        "year": 2023,
+        "make": "Tesla",
+        "model": "Model X",
+        "trim": "Trim not listed",
+        "price": 67199,
+        "mileage": 33183,
+        "exteriorColor": "Deep Blue Metallic",
+        "interiorColor": "Black",
+        "seats": 5,
+        "drivetrain": "AWD",
+        "powertrain": "Electric",
+        "dealer": "Audi Tacoma",
+        "officialBrandDealer": false,
+        "city": "Fife",
+        "state": "WA",
+        "zip": "98424",
+        "cpo": false,
+        "oneOwner": null,
+        "accidentFree": null,
+        "accidentCount": null,
+        "usageType": "Not listed",
+        "image": "https://retail.photos.vin/7SAXCDE53PF425132-1.jpg",
+        "photoCount": 2,
+        "url": "https://larsoncadillac.com/electric-used/Tesla/2023-Tesla-Model-X-8cbe6612ac1802f7ef272f279d56066d.htm",
+        "listedAt": "2026-12-18 21:20:14",
+        "firstSeenDate": "2026-12-28"
+      },
+      "observations": [
+        {
+          "date": "2026-12-28",
+          "price": 67199,
+          "mileage": 33183,
+          "dealer": "Audi Tacoma"
         }
       ]
     }
