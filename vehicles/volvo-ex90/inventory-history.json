@@ -1,14 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-28T20:00:09.306576+00:00",
+  "updatedAt": "2026-12-29T17:15:17.036499+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-22",
-      "vins": [
-        "7JDE23VK5SG000718",
-        "7JDEV3VK9SG010031"
-      ]
-    },
     {
       "date": "2026-12-23",
       "vins": [
@@ -52,6 +45,13 @@
         "7JDE23VK5SG000718",
         "7JDEV3VK9SG010031"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "vins": [
+        "7JDE23VK5SG000718",
+        "7JDEV3VK9SG010031"
+      ]
     }
   ],
   "vehicles": {
@@ -63,10 +63,10 @@
         "make": "Volvo",
         "model": "EX90",
         "trim": "Twin Motor Performance Plus",
-        "price": 56088,
+        "price": 55888,
         "mileage": 25698,
-        "exteriorColor": "Purple",
-        "interiorColor": "Tan",
+        "exteriorColor": "Mulberry",
+        "interiorColor": "Cardamom",
         "seats": 7,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -75,7 +75,7 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98004",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
@@ -87,12 +87,6 @@
         "firstSeenDate": "2026-10-01"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 55888,
-          "mileage": 25698,
-          "dealer": "Volvo Cars Bellevue"
-        },
         {
           "date": "2026-12-23",
           "price": 56088,
@@ -126,6 +120,12 @@
         {
           "date": "2026-12-28",
           "price": 56088,
+          "mileage": 25698,
+          "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-12-29",
+          "price": 55888,
           "mileage": 25698,
           "dealer": "Volvo Cars Bellevue"
         }
@@ -164,12 +164,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 82140,
-          "mileage": 78,
-          "dealer": "Volvo Cars Tacoma"
-        },
-        {
           "date": "2026-12-23",
           "price": 82140,
           "mileage": 78,
@@ -201,6 +195,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 82140,
+          "mileage": 78,
+          "dealer": "Volvo Cars Tacoma"
+        },
+        {
+          "date": "2026-12-29",
           "price": 82140,
           "mileage": 78,
           "dealer": "Volvo Cars Tacoma"
