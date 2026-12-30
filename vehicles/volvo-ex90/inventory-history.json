@@ -1,14 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-29T17:15:17.036499+00:00",
+  "updatedAt": "2026-12-30T20:22:22.141862+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-23",
-      "vins": [
-        "7JDE23VK5SG000718",
-        "7JDEV3VK9SG010031"
-      ]
-    },
     {
       "date": "2026-12-24",
       "vins": [
@@ -52,6 +45,13 @@
         "7JDE23VK5SG000718",
         "7JDEV3VK9SG010031"
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "vins": [
+        "7JDE23VK5SG000718",
+        "7JDEV3VK9SG010031"
+      ]
     }
   ],
   "vehicles": {
@@ -63,10 +63,10 @@
         "make": "Volvo",
         "model": "EX90",
         "trim": "Twin Motor Performance Plus",
-        "price": 55888,
+        "price": 56088,
         "mileage": 25698,
-        "exteriorColor": "Mulberry",
-        "interiorColor": "Cardamom",
+        "exteriorColor": "Purple",
+        "interiorColor": "Tan",
         "seats": 7,
         "drivetrain": "AWD",
         "powertrain": "Electric",
@@ -75,7 +75,7 @@
         "city": "Bellevue",
         "state": "WA",
         "zip": "98004",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
@@ -87,12 +87,6 @@
         "firstSeenDate": "2026-10-01"
       },
       "observations": [
-        {
-          "date": "2026-12-23",
-          "price": 56088,
-          "mileage": 25698,
-          "dealer": "Volvo Cars Bellevue"
-        },
         {
           "date": "2026-12-24",
           "price": 55888,
@@ -126,6 +120,12 @@
         {
           "date": "2026-12-29",
           "price": 55888,
+          "mileage": 25698,
+          "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 56088,
           "mileage": 25698,
           "dealer": "Volvo Cars Bellevue"
         }
@@ -146,7 +146,7 @@
         "seats": 7,
         "drivetrain": "AWD",
         "powertrain": "Electric",
-        "dealer": "Volvo Cars Tacoma",
+        "dealer": "Volvo Cars of Tacoma at Fife",
         "officialBrandDealer": true,
         "city": "Fife",
         "state": "WA",
@@ -163,12 +163,6 @@
         "firstSeenDate": "2026-11-01"
       },
       "observations": [
-        {
-          "date": "2026-12-23",
-          "price": 82140,
-          "mileage": 78,
-          "dealer": "Volvo Cars of Tacoma at Fife"
-        },
         {
           "date": "2026-12-24",
           "price": 82140,
@@ -204,6 +198,12 @@
           "price": 82140,
           "mileage": 78,
           "dealer": "Volvo Cars Tacoma"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 82140,
+          "mileage": 78,
+          "dealer": "Volvo Cars of Tacoma at Fife"
         }
       ]
     },

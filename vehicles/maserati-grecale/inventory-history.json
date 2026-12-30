@@ -1,16 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-29T17:15:32.610101+00:00",
+  "updatedAt": "2026-12-30T20:22:24.312736+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-23",
-      "vins": [
-        "ZN682AVM0P7433932",
-        "ZN682AVM5P7407908",
-        "ZN682AVM5P7413045",
-        "ZN6PMDAA7R7450247"
-      ]
-    },
     {
       "date": "2026-12-24",
       "vins": [
@@ -64,6 +55,15 @@
         "ZN682AVM5P7413045",
         "ZN6PMDAA7R7450247"
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "vins": [
+        "ZN682AVM0P7433932",
+        "ZN682AVM5P7407908",
+        "ZN682AVM5P7413045",
+        "ZN6PMDAA7R7450247"
+      ]
     }
   ],
   "vehicles": {
@@ -75,10 +75,10 @@
         "make": "Maserati",
         "model": "Grecale",
         "trim": "GT",
-        "price": 28980,
+        "price": 29575,
         "mileage": 43502,
         "exteriorColor": "White",
-        "interiorColor": "Black premium leather",
+        "interiorColor": "Black",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
@@ -93,18 +93,12 @@
         "accidentCount": 0,
         "usageType": "Rental Use",
         "image": "https://retail.photos.vin/ZN6PMDAA7R7450247-1.jpg",
-        "photoCount": 95,
+        "photoCount": 96,
         "url": "https://www.southtacomaauto.com/inventory/used-2024-maserati-grecale-gt-zn6pmdaa7r7450247-in-tacoma-wa",
         "listedAt": "2026-02-19 08:00:00",
         "firstSeenDate": "2026-09-20"
       },
       "observations": [
-        {
-          "date": "2026-12-23",
-          "price": 28980,
-          "mileage": 43502,
-          "dealer": "South Tacoma Auto"
-        },
         {
           "date": "2026-12-24",
           "price": 28980,
@@ -138,6 +132,12 @@
         {
           "date": "2026-12-29",
           "price": 28980,
+          "mileage": 43502,
+          "dealer": "South Tacoma Auto"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 29575,
           "mileage": 43502,
           "dealer": "South Tacoma Auto"
         }
@@ -176,12 +176,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-23",
-          "price": 31700,
-          "mileage": 40305,
-          "dealer": "Go Kia Tacoma"
-        },
-        {
           "date": "2026-12-24",
           "price": 31700,
           "mileage": 40305,
@@ -216,6 +210,12 @@
           "price": 30800,
           "mileage": 40305,
           "dealer": "Go Kia Tacoma"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 30800,
+          "mileage": 40305,
+          "dealer": "Go Kia Tacoma"
         }
       ]
     },
@@ -227,7 +227,7 @@
         "make": "Maserati",
         "model": "Grecale",
         "trim": "Modena",
-        "price": 27596,
+        "price": 27338,
         "mileage": 41675,
         "exteriorColor": "Gray",
         "interiorColor": "Black",
@@ -245,18 +245,12 @@
         "accidentCount": 0,
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/ZN682AVM5P7413045-1.jpg",
-        "photoCount": 67,
+        "photoCount": 72,
         "url": "https://epicfordfd.cms.dealer.com/used/Maserati/2023-Maserati-Grecale-everett-wa-6429e85aac18580bd9dc5bbe2ac2e965.htm",
         "listedAt": "2026-10-22 21:53:50",
         "firstSeenDate": "2026-10-23"
       },
       "observations": [
-        {
-          "date": "2026-12-23",
-          "price": 27163,
-          "mileage": 41675,
-          "dealer": "Audi Bellingham"
-        },
         {
           "date": "2026-12-24",
           "price": 27363,
@@ -290,6 +284,12 @@
         {
           "date": "2026-12-29",
           "price": 27596,
+          "mileage": 41675,
+          "dealer": "Roger Jobs Volkswagen"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 27338,
           "mileage": 41675,
           "dealer": "Roger Jobs Volkswagen"
         }
@@ -328,12 +328,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-23",
-          "price": 25990,
-          "mileage": 72367,
-          "dealer": "BMW of Bellevue"
-        },
-        {
           "date": "2026-12-24",
           "price": 25990,
           "mileage": 72367,
@@ -365,6 +359,12 @@
         },
         {
           "date": "2026-12-29",
+          "price": 25790,
+          "mileage": 72374,
+          "dealer": "BMW of Bellevue"
+        },
+        {
+          "date": "2026-12-30",
           "price": 25790,
           "mileage": 72374,
           "dealer": "BMW of Bellevue"

@@ -1,58 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-28T20:00:18.607255+00:00",
+  "updatedAt": "2026-12-30T20:22:24.025478+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-22",
-      "vins": [
-        "KMUHBDSB0RU209342",
-        "KMUHBDSB1NU080358",
-        "KMUHBDSB3NU075744",
-        "KMUHBDSB8PU111432",
-        "KMUHBDSB8RU198154",
-        "KMUHCESB3TU305668",
-        "KMUHCESC5MU041055",
-        "KMUHCESC5MU041668",
-        "KMUHCESC5NU093481",
-        "KMUHCESC5PU105857",
-        "KMUHCESC6RU181218",
-        "KMUHCESC7MU070251",
-        "KMUHCESC7PU141999",
-        "KMUHCESC8RU203428",
-        "KMUHCESC9MU050325",
-        "KMUHCESC9MU063057",
-        "KMUHDESC7SU250551",
-        "KMUHDESCXTU305642",
-        "KMUHEESC0TU305999",
-        "KMUHEESC0TU322043",
-        "KMUHEESC1TU314775",
-        "KMUHEESC3TU305947",
-        "KMUHEESC3TU305995",
-        "KMUHEESC5SU250965",
-        "KMUHEESC7TU297402",
-        "KMUHEESC8SU272443",
-        "KMUHEESC8TU305958",
-        "KMUHEESCXSU266983",
-        "KMUHEESCXTU305914",
-        "KMUHFESB1SU236730",
-        "KMUHFESB1SU259330",
-        "KMUHFESB2SU259322",
-        "KMUHFESB3SU239936",
-        "KMUHFESB3TU319433",
-        "KMUHFESB4TU322602",
-        "KMUHFESB5SU236715",
-        "KMUHFESB5SU242384",
-        "KMUHFESB6TU325193",
-        "KMUHFESB7TU323243",
-        "KMUHFESB8SU259289",
-        "KMUHFESB8TU322411",
-        "KMUHFESB9SU273329",
-        "KMUHFESB9TU323311",
-        "KMUHFESB9TU328301",
-        "KMUHFESBXSU241604",
-        "KMUJBESC0TU319718"
-      ]
-    },
     {
       "date": "2026-12-24",
       "vins": [
@@ -198,49 +147,55 @@
         "KMUHFESBXSU241604",
         "KMUJBESC0TU319718"
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "vins": [
+        "KMUHBDSB0RU209342",
+        "KMUHBDSB1NU080358",
+        "KMUHBDSB3NU075744",
+        "KMUHBDSB8PU111432",
+        "KMUHBDSB8RU198154",
+        "KMUHCESB3TU305668",
+        "KMUHCESC5MU041055",
+        "KMUHCESC5MU041668",
+        "KMUHCESC5NU093481",
+        "KMUHCESC5PU105857",
+        "KMUHCESC6RU181218",
+        "KMUHCESC7MU070251",
+        "KMUHCESC7PU141999",
+        "KMUHCESC8RU203428",
+        "KMUHCESC9MU063057",
+        "KMUHDESC7SU250551",
+        "KMUHDESCXTU305642",
+        "KMUHEESC0TU305999",
+        "KMUHEESC0TU322043",
+        "KMUHEESC1TU314775",
+        "KMUHEESC3TU305947",
+        "KMUHEESC3TU305995",
+        "KMUHEESC5SU250965",
+        "KMUHEESC8SU272443",
+        "KMUHEESC8TU305958",
+        "KMUHEESCXSU266983",
+        "KMUHEESCXTU305914",
+        "KMUHFESB1SU236730",
+        "KMUHFESB1SU259330",
+        "KMUHFESB2SU259322",
+        "KMUHFESB3TU319433",
+        "KMUHFESB4TU322602",
+        "KMUHFESB5SU236715",
+        "KMUHFESB5SU242384",
+        "KMUHFESB6TU325193",
+        "KMUHFESB7TU323243",
+        "KMUHFESB8SU259289",
+        "KMUHFESB8TU322411",
+        "KMUHFESB9SU273329",
+        "KMUHFESBXSU241604",
+        "KMUJBESC0TU319718"
+      ]
     }
   ],
   "vehicles": {
-    "KMUHEESC7TU297402": {
-      "lastKnown": {
-        "id": "kmuheesc7tu297402",
-        "vin": "KMUHEESC7TU297402",
-        "year": 2026,
-        "make": "Genesis",
-        "model": "GV80",
-        "trim": "3.5T Prestige",
-        "price": 66998,
-        "mileage": 4654,
-        "exteriorColor": "Makalu Gray",
-        "interiorColor": "Bordeaux Brown/Slate Gray premium leather",
-        "seats": 7,
-        "drivetrain": "AWD",
-        "powertrain": "Gasoline",
-        "dealer": "CarMax Tri-Cities - Kennewick",
-        "officialBrandDealer": false,
-        "city": "Richland",
-        "state": "WA",
-        "zip": "99352",
-        "cpo": false,
-        "oneOwner": true,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Personal Use",
-        "image": "https://retail.photos.vin/KMUHEESC7TU297402-1.jpg",
-        "photoCount": 32,
-        "url": "https://www.carmax.com/car/70078266",
-        "listedAt": "2026-07-10 15:00:10",
-        "firstSeenDate": "2026-11-02"
-      },
-      "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 66998,
-          "mileage": 4654,
-          "dealer": "CarMax Tri-Cities - Kennewick"
-        }
-      ]
-    },
     "KMUHDESC7SU250551": {
       "lastKnown": {
         "id": "kmuhdesc7su250551",
@@ -274,12 +229,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 51000,
-          "mileage": 17865,
-          "dealer": "Mercedes Benz of Lynnwood"
-        },
-        {
           "date": "2026-12-24",
           "price": 51000,
           "mileage": 17865,
@@ -296,6 +245,12 @@
           "price": 49950,
           "mileage": 17865,
           "dealer": "Mercedes-Benz of Lynnwood"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 49950,
+          "mileage": 17865,
+          "dealer": "Mercedes-Benz of Lynnwood"
         }
       ]
     },
@@ -307,11 +262,11 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T",
-        "price": 25195,
+        "price": 24995,
         "mileage": 117237,
-        "exteriorColor": "Uyuni White",
+        "exteriorColor": "White",
         "interiorColor": "Black",
-        "seats": 5,
+        "seats": 7,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
         "dealer": "Hyundai of Everett",
@@ -332,12 +287,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 25195,
-          "mileage": 117237,
-          "dealer": "Genesis of Kirkland"
-        },
-        {
           "date": "2026-12-24",
           "price": 25195,
           "mileage": 117237,
@@ -354,6 +303,12 @@
           "price": 25195,
           "mileage": 117237,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 24995,
+          "mileage": 117237,
+          "dealer": "Hyundai of Everett"
         }
       ]
     },
@@ -365,11 +320,11 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T Prestige",
-        "price": 60195,
+        "price": 61975,
         "mileage": 7832,
-        "exteriorColor": "Capri Blue",
+        "exteriorColor": "Blue",
         "interiorColor": "Black",
-        "seats": 5,
+        "seats": 7,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
         "dealer": "Hyundai of Everett",
@@ -377,7 +332,7 @@
         "city": "Everett",
         "state": "WA",
         "zip": "98203",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
@@ -389,12 +344,6 @@
         "firstSeenDate": "2026-11-02"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 60195,
-          "mileage": 7832,
-          "dealer": "Genesis of Kirkland"
-        },
         {
           "date": "2026-12-24",
           "price": 60195,
@@ -410,6 +359,12 @@
         {
           "date": "2026-12-28",
           "price": 60195,
+          "mileage": 7832,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 61975,
           "mileage": 7832,
           "dealer": "Hyundai of Everett"
         }
@@ -424,18 +379,18 @@
         "model": "GV80",
         "trim": "2.5T",
         "price": 42695,
-        "mileage": 11559,
+        "mileage": 11527,
         "exteriorColor": "Makalu Gray",
-        "interiorColor": "Obsidian Black",
+        "interiorColor": "Obsidian Black leatherette",
         "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Hyundai of Everett",
-        "officialBrandDealer": false,
-        "city": "Everett",
+        "dealer": "Genesis of Kirkland",
+        "officialBrandDealer": true,
+        "city": "Kirkland",
         "state": "WA",
-        "zip": "98203",
-        "cpo": false,
+        "zip": "98034",
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
@@ -447,12 +402,6 @@
         "firstSeenDate": "2026-11-02"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 42695,
-          "mileage": 11527,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-12-24",
           "price": 42695,
@@ -470,6 +419,12 @@
           "price": 42695,
           "mileage": 11559,
           "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 42695,
+          "mileage": 11527,
+          "dealer": "Genesis of Kirkland"
         }
       ]
     },
@@ -506,12 +461,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 32471,
-          "mileage": 36652,
-          "dealer": "Kendall Subaru of Marysville"
-        },
-        {
           "date": "2026-12-24",
           "price": 32471,
           "mileage": 36652,
@@ -525,6 +474,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 32471,
+          "mileage": 36652,
+          "dealer": "Kendall Subaru of Marysville"
+        },
+        {
+          "date": "2026-12-30",
           "price": 32471,
           "mileage": 36652,
           "dealer": "Kendall Subaru of Marysville"
@@ -564,12 +519,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 30971,
-          "mileage": 41412,
-          "dealer": "Kendall Subaru of Marysville"
-        },
-        {
           "date": "2026-12-24",
           "price": 30971,
           "mileage": 41412,
@@ -583,6 +532,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 30971,
+          "mileage": 41412,
+          "dealer": "Kendall Subaru of Marysville"
+        },
+        {
+          "date": "2026-12-30",
           "price": 30971,
           "mileage": 41412,
           "dealer": "Kendall Subaru of Marysville"
@@ -622,12 +577,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 41995,
-          "mileage": 37020,
-          "dealer": "Carr GMC Buick Vancouver"
-        },
-        {
           "date": "2026-12-24",
           "price": 30239,
           "mileage": 37020,
@@ -644,6 +593,12 @@
           "price": 30489,
           "mileage": 37020,
           "dealer": "Carr Vancouver Buick GMC"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 30489,
+          "mileage": 37020,
+          "dealer": "Carr Vancouver Buick GMC"
         }
       ]
     },
@@ -655,14 +610,14 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "2.5T",
-        "price": 42072,
+        "price": 41872,
         "mileage": 11560,
-        "exteriorColor": "Vik Black",
-        "interiorColor": "Obsidian Black",
-        "seats": 5,
+        "exteriorColor": "Black",
+        "interiorColor": "Black",
+        "seats": 7,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "AutoNation Ford  Bellevue",
+        "dealer": "AutoNation Ford Bellevue",
         "officialBrandDealer": false,
         "city": "Bellevue",
         "state": "WA",
@@ -680,12 +635,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 42962,
-          "mileage": 11560,
-          "dealer": "AutoNation Ford  Bellevue"
-        },
-        {
           "date": "2026-12-24",
           "price": 42072,
           "mileage": 11560,
@@ -702,6 +651,12 @@
           "price": 42072,
           "mileage": 11560,
           "dealer": "AutoNation Ford  Bellevue"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 41872,
+          "mileage": 11560,
+          "dealer": "AutoNation Ford Bellevue"
         }
       ]
     },
@@ -738,12 +693,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 35752,
-          "mileage": 20456,
-          "dealer": "Advantage Nissan"
-        },
-        {
           "date": "2026-12-24",
           "price": 35752,
           "mileage": 20456,
@@ -757,6 +706,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 35752,
+          "mileage": 20456,
+          "dealer": "Advantage Nissan"
+        },
+        {
+          "date": "2026-12-30",
           "price": 35752,
           "mileage": 20456,
           "dealer": "Advantage Nissan"
@@ -790,17 +745,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/KMUHEESC5SU250965-1.jpg",
         "photoCount": 35,
-        "url": "https://www.southtacomamazda.com/auto/used-2025-genesis-gv80-35t-prestige-awd/124114844/",
+        "url": "https://www.dagusedcarspuyallup.com/auto/used-2025-genesis-gv80-35t-prestige-awd/124114916/",
         "listedAt": "2026-08-11 14:59:46",
         "firstSeenDate": "2026-11-02"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 56990,
-          "mileage": 11232,
-          "dealer": "Jet Chevrolet"
-        },
         {
           "date": "2026-12-24",
           "price": 56990,
@@ -815,6 +764,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 56790,
+          "mileage": 11232,
+          "dealer": "Jet Chevrolet Used"
+        },
+        {
+          "date": "2026-12-30",
           "price": 56790,
           "mileage": 11232,
           "dealer": "Jet Chevrolet Used"
@@ -854,12 +809,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 56680,
-          "mileage": 3672,
-          "dealer": "Auto 206"
-        },
-        {
           "date": "2026-12-24",
           "price": 56680,
           "mileage": 3672,
@@ -876,6 +825,12 @@
           "price": 54880,
           "mileage": 3672,
           "dealer": "Auto 206"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 54880,
+          "mileage": 3672,
+          "dealer": "Auto 206"
         }
       ]
     },
@@ -887,7 +842,7 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "2.5T Standard",
-        "price": 31500,
+        "price": 31300,
         "mileage": 33484,
         "exteriorColor": "Silver",
         "interiorColor": "Black",
@@ -912,12 +867,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 31500,
-          "mileage": 33484,
-          "dealer": "Go Kia Tacoma"
-        },
-        {
           "date": "2026-12-24",
           "price": 31700,
           "mileage": 33484,
@@ -932,6 +881,12 @@
         {
           "date": "2026-12-28",
           "price": 31500,
+          "mileage": 33484,
+          "dealer": "Go Kia Tacoma"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 31300,
           "mileage": 33484,
           "dealer": "Go Kia Tacoma"
         }
@@ -969,12 +924,6 @@
         "firstSeenDate": "2026-11-02"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 28800,
-          "mileage": 45886,
-          "dealer": "Go Kia Tacoma"
-        },
         {
           "date": "2026-12-24",
           "price": 29000,
@@ -1028,12 +977,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 30997,
-          "mileage": 52003,
-          "dealer": "BMW Northwest"
-        },
-        {
           "date": "2026-12-24",
           "price": 30797,
           "mileage": 52003,
@@ -1050,6 +993,12 @@
           "price": 30797,
           "mileage": 52003,
           "dealer": "BMW Northwest"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 30797,
+          "mileage": 52003,
+          "dealer": "BMW Northwest"
         }
       ]
     },
@@ -1061,7 +1010,7 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T",
-        "price": 28363,
+        "price": 28563,
         "mileage": 76419,
         "exteriorColor": "Gold",
         "interiorColor": "Tan",
@@ -1086,12 +1035,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 28363,
-          "mileage": 76419,
-          "dealer": "Porsche Spokane"
-        },
-        {
           "date": "2026-12-24",
           "price": 28563,
           "mileage": 76419,
@@ -1106,6 +1049,12 @@
         {
           "date": "2026-12-28",
           "price": 28363,
+          "mileage": 76419,
+          "dealer": "Porsche Spokane"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 28563,
           "mileage": 76419,
           "dealer": "Porsche Spokane"
         }
@@ -1144,12 +1093,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 46547,
-          "mileage": 29588,
-          "dealer": "Younker Nissan"
-        },
-        {
           "date": "2026-12-24",
           "price": 46547,
           "mileage": 29588,
@@ -1163,6 +1106,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 46199,
+          "mileage": 29588,
+          "dealer": "Younker Nissan"
+        },
+        {
+          "date": "2026-12-30",
           "price": 46199,
           "mileage": 29588,
           "dealer": "Younker Nissan"
@@ -1202,12 +1151,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 39900,
-          "mileage": 25881,
-          "dealer": "Larson Cadillac"
-        },
-        {
           "date": "2026-12-24",
           "price": 39900,
           "mileage": 25881,
@@ -1224,6 +1167,12 @@
           "price": 39900,
           "mileage": 25881,
           "dealer": "Larson Chrysler Jeep Dodge"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 39900,
+          "mileage": 25881,
+          "dealer": "Larson Chrysler Jeep Dodge"
         }
       ]
     },
@@ -1235,7 +1184,7 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "2.5T",
-        "price": 42191,
+        "price": 41691,
         "mileage": 11699,
         "exteriorColor": "Gray",
         "interiorColor": "Black",
@@ -1260,12 +1209,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 42191,
-          "mileage": 11699,
-          "dealer": "Puyallup Used Cars"
-        },
-        {
           "date": "2026-12-24",
           "price": 42191,
           "mileage": 11699,
@@ -1280,6 +1223,12 @@
         {
           "date": "2026-12-28",
           "price": 42191,
+          "mileage": 11699,
+          "dealer": "Larson Chrysler Jeep Dodge"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 41691,
           "mileage": 11699,
           "dealer": "Larson Chrysler Jeep Dodge"
         }
@@ -1318,12 +1267,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 39820,
-          "mileage": 18290,
-          "dealer": "Puyallup Used Cars"
-        },
-        {
           "date": "2026-12-24",
           "price": 39820,
           "mileage": 18290,
@@ -1351,7 +1294,7 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "2.5T",
-        "price": 31644,
+        "price": 31633,
         "mileage": 47592,
         "exteriorColor": "Black",
         "interiorColor": "Brown",
@@ -1376,12 +1319,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 31644,
-          "mileage": 47592,
-          "dealer": "Puyallup Used Cars"
-        },
-        {
           "date": "2026-12-24",
           "price": 31644,
           "mileage": 47592,
@@ -1396,6 +1333,12 @@
         {
           "date": "2026-12-28",
           "price": 31644,
+          "mileage": 47592,
+          "dealer": "Larson Chrysler Jeep Dodge"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 31633,
           "mileage": 47592,
           "dealer": "Larson Chrysler Jeep Dodge"
         }
@@ -1434,12 +1377,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 31499,
-          "mileage": 35407,
-          "dealer": "Puyallup Used Cars"
-        },
-        {
           "date": "2026-12-24",
           "price": 31499,
           "mileage": 35407,
@@ -1453,6 +1390,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 31499,
+          "mileage": 35407,
+          "dealer": "Larson Chrysler Jeep Dodge"
+        },
+        {
+          "date": "2026-12-30",
           "price": 31499,
           "mileage": 35407,
           "dealer": "Larson Chrysler Jeep Dodge"
@@ -1486,17 +1429,11 @@
         "usageType": "Rental Use",
         "image": "https://retail.photos.vin/KMUHFESB5SU242384-1.jpg",
         "photoCount": 44,
-        "url": "https://www.toyotaoftacoma.com/auto/used-2025-genesis-gv80-25t/125974383/",
+        "url": "https://www.larsonhyundai.com/auto/used-2025-genesis-gv80-25t/125974383/",
         "listedAt": "2026-09-24 18:59:05",
         "firstSeenDate": "2026-11-02"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 31191,
-          "mileage": 37378,
-          "dealer": "Puyallup Used Cars"
-        },
         {
           "date": "2026-12-24",
           "price": 31191,
@@ -1511,6 +1448,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 31191,
+          "mileage": 37378,
+          "dealer": "Larson Chrysler Jeep Dodge"
+        },
+        {
+          "date": "2026-12-30",
           "price": 31191,
           "mileage": 37378,
           "dealer": "Larson Chrysler Jeep Dodge"
@@ -1550,12 +1493,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 26998,
-          "mileage": 57187,
-          "dealer": "CarMax Spokane"
-        },
-        {
           "date": "2026-12-24",
           "price": 26998,
           "mileage": 57187,
@@ -1569,6 +1506,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 26998,
+          "mileage": 57187,
+          "dealer": "CarMax Spokane"
+        },
+        {
+          "date": "2026-12-30",
           "price": 26998,
           "mileage": 57187,
           "dealer": "CarMax Spokane"
@@ -1608,12 +1551,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 35998,
-          "mileage": 38539,
-          "dealer": "Acura of Seattle"
-        },
-        {
           "date": "2026-12-24",
           "price": 35998,
           "mileage": 38539,
@@ -1627,6 +1564,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 32691,
+          "mileage": 38539,
+          "dealer": "Acura of Seattle"
+        },
+        {
+          "date": "2026-12-30",
           "price": 32691,
           "mileage": 38539,
           "dealer": "Acura of Seattle"
@@ -1666,12 +1609,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 30990,
-          "mileage": 46218,
-          "dealer": "Carvana"
-        },
-        {
           "date": "2026-12-24",
           "price": 30990,
           "mileage": 46218,
@@ -1688,45 +1625,11 @@
           "price": 30990,
           "mileage": 46218,
           "dealer": "Carvana"
-        }
-      ]
-    },
-    "KMUHFESB9TU323311": {
-      "lastKnown": {
-        "id": "kmuhfesb9tu323311",
-        "vin": "KMUHFESB9TU323311",
-        "year": 2026,
-        "make": "Genesis",
-        "model": "GV80",
-        "trim": "2.5T",
-        "price": 38590,
-        "mileage": 14887,
-        "exteriorColor": "Silver",
-        "interiorColor": "Black",
-        "seats": 5,
-        "drivetrain": "AWD",
-        "powertrain": "Gasoline",
-        "dealer": "Carvana",
-        "officialBrandDealer": false,
-        "city": "Seattle",
-        "state": "WA",
-        "zip": "98115",
-        "cpo": false,
-        "oneOwner": false,
-        "accidentFree": true,
-        "accidentCount": 0,
-        "usageType": "Rental Use",
-        "image": "https://retail.photos.vin/KMUHFESB9TU323311-1.jpg",
-        "photoCount": 58,
-        "url": "https://www.carvana.com/vehicle/4749964",
-        "listedAt": "2026-09-16 07:00:00",
-        "firstSeenDate": "2026-11-18"
-      },
-      "observations": [
+        },
         {
-          "date": "2026-12-22",
-          "price": 38590,
-          "mileage": 14887,
+          "date": "2026-12-30",
+          "price": 30990,
+          "mileage": 46218,
           "dealer": "Carvana"
         }
       ]
@@ -1739,9 +1642,9 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "2.5T Prestige",
-        "price": 63195,
+        "price": 62995,
         "mileage": 5891,
-        "exteriorColor": "Savile Silver",
+        "exteriorColor": "Silver",
         "interiorColor": "Green",
         "seats": 7,
         "drivetrain": "AWD",
@@ -1751,11 +1654,11 @@
         "city": "Everett",
         "state": "WA",
         "zip": "98203",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Corporate Use",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/KMUHCESB3TU305668-1.jpg",
         "photoCount": 33,
         "url": "https://www.autorightmotors.com/auto/used-2026-genesis-gv80-25t-prestige/127293714/",
@@ -1763,12 +1666,6 @@
         "firstSeenDate": "2026-11-18"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 63195,
-          "mileage": 5891,
-          "dealer": "Genesis of Kirkland"
-        },
         {
           "date": "2026-12-24",
           "price": 63195,
@@ -1784,6 +1681,12 @@
         {
           "date": "2026-12-28",
           "price": 63195,
+          "mileage": 5891,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 62995,
           "mileage": 5891,
           "dealer": "Hyundai of Everett"
         }
@@ -1797,9 +1700,9 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T Advanced",
-        "price": 64395,
+        "price": 64195,
         "mileage": 8137,
-        "exteriorColor": "Alta White",
+        "exteriorColor": "White",
         "interiorColor": "Green",
         "seats": 7,
         "drivetrain": "AWD",
@@ -1809,7 +1712,7 @@
         "city": "Everett",
         "state": "WA",
         "zip": "98203",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": true,
         "accidentFree": true,
         "accidentCount": 0,
@@ -1821,12 +1724,6 @@
         "firstSeenDate": "2026-11-18"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 64395,
-          "mileage": 8137,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-12-24",
           "price": 64395,
@@ -1842,6 +1739,12 @@
         {
           "date": "2026-12-28",
           "price": 64395,
+          "mileage": 8137,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 64195,
           "mileage": 8137,
           "dealer": "Hyundai of Everett"
         }
@@ -1855,9 +1758,9 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T Prestige",
-        "price": 72195,
+        "price": 71995,
         "mileage": 8430,
-        "exteriorColor": "Uyuni White",
+        "exteriorColor": "White",
         "interiorColor": "Blue",
         "seats": 7,
         "drivetrain": "AWD",
@@ -1867,7 +1770,7 @@
         "city": "Everett",
         "state": "WA",
         "zip": "98203",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
@@ -1879,12 +1782,6 @@
         "firstSeenDate": "2026-11-18"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 72195,
-          "mileage": 8430,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-12-24",
           "price": 72195,
@@ -1900,6 +1797,12 @@
         {
           "date": "2026-12-28",
           "price": 72195,
+          "mileage": 8430,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 71995,
           "mileage": 8430,
           "dealer": "Hyundai of Everett"
         }
@@ -1913,9 +1816,9 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T Prestige",
-        "price": 72744,
+        "price": 72544,
         "mileage": 7398,
-        "exteriorColor": "Savile Silver",
+        "exteriorColor": "Silver",
         "interiorColor": "Gray",
         "seats": 7,
         "drivetrain": "AWD",
@@ -1925,11 +1828,11 @@
         "city": "Everett",
         "state": "WA",
         "zip": "98203",
-        "cpo": false,
-        "oneOwner": true,
+        "cpo": true,
+        "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Corporate Use",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/KMUHEESC0TU305999-1.jpg",
         "photoCount": 34,
         "url": "https://www.autorightmotors.com/auto/used-2026-genesis-gv80-35t-prestige/127490106/",
@@ -1937,12 +1840,6 @@
         "firstSeenDate": "2026-12-04"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 72744,
-          "mileage": 7398,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-12-24",
           "price": 72744,
@@ -1958,6 +1855,12 @@
         {
           "date": "2026-12-28",
           "price": 72744,
+          "mileage": 7398,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 72544,
           "mileage": 7398,
           "dealer": "Hyundai of Everett"
         }
@@ -1971,9 +1874,9 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T Prestige",
-        "price": 75195,
+        "price": 74995,
         "mileage": 7986,
-        "exteriorColor": "Savile Silver",
+        "exteriorColor": "Silver",
         "interiorColor": "Blue",
         "seats": 7,
         "drivetrain": "AWD",
@@ -1983,11 +1886,11 @@
         "city": "Everett",
         "state": "WA",
         "zip": "98203",
-        "cpo": false,
-        "oneOwner": true,
+        "cpo": true,
+        "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
-        "usageType": "Corporate Use",
+        "usageType": "Personal Use",
         "image": "https://retail.photos.vin/KMUHEESC0TU322043-1.jpg",
         "photoCount": 48,
         "url": "https://www.autorightmotors.com/auto/used-2026-genesis-gv80-35t-prestige/127490107/",
@@ -1995,12 +1898,6 @@
         "firstSeenDate": "2026-12-04"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 75195,
-          "mileage": 7986,
-          "dealer": "Genesis of Kirkland"
-        },
         {
           "date": "2026-12-24",
           "price": 75195,
@@ -2016,6 +1913,12 @@
         {
           "date": "2026-12-28",
           "price": 75195,
+          "mileage": 7986,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 74995,
           "mileage": 7986,
           "dealer": "Hyundai of Everett"
         }
@@ -2029,9 +1932,9 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T Prestige",
-        "price": 74195,
+        "price": 73995,
         "mileage": 5291,
-        "exteriorColor": "Uyuni White",
+        "exteriorColor": "White",
         "interiorColor": "Blue",
         "seats": 7,
         "drivetrain": "AWD",
@@ -2041,7 +1944,7 @@
         "city": "Everett",
         "state": "WA",
         "zip": "98203",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
@@ -2053,12 +1956,6 @@
         "firstSeenDate": "2026-12-04"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 74195,
-          "mileage": 5291,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-12-24",
           "price": 74195,
@@ -2074,6 +1971,12 @@
         {
           "date": "2026-12-28",
           "price": 74195,
+          "mileage": 5291,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 73995,
           "mileage": 5291,
           "dealer": "Hyundai of Everett"
         }
@@ -2087,9 +1990,9 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T Prestige",
-        "price": 73482,
+        "price": 73282,
         "mileage": 6693,
-        "exteriorColor": "Savile Silver",
+        "exteriorColor": "Silver",
         "interiorColor": "Gray",
         "seats": 7,
         "drivetrain": "AWD",
@@ -2099,7 +2002,7 @@
         "city": "Everett",
         "state": "WA",
         "zip": "98203",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
@@ -2111,12 +2014,6 @@
         "firstSeenDate": "2026-12-04"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 73482,
-          "mileage": 6693,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-12-24",
           "price": 73482,
@@ -2132,6 +2029,12 @@
         {
           "date": "2026-12-28",
           "price": 73482,
+          "mileage": 6693,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 73282,
           "mileage": 6693,
           "dealer": "Hyundai of Everett"
         }
@@ -2145,9 +2048,9 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T Prestige",
-        "price": 74940,
+        "price": 74740,
         "mileage": 8414,
-        "exteriorColor": "Uyuni White",
+        "exteriorColor": "White",
         "interiorColor": "Blue",
         "seats": 7,
         "drivetrain": "AWD",
@@ -2157,7 +2060,7 @@
         "city": "Everett",
         "state": "WA",
         "zip": "98203",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
@@ -2169,12 +2072,6 @@
         "firstSeenDate": "2026-12-04"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 74940,
-          "mileage": 8414,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-12-24",
           "price": 74940,
@@ -2190,6 +2087,12 @@
         {
           "date": "2026-12-28",
           "price": 74940,
+          "mileage": 8414,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 74740,
           "mileage": 8414,
           "dealer": "Hyundai of Everett"
         }
@@ -2203,9 +2106,9 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T Prestige",
-        "price": 74780,
+        "price": 74580,
         "mileage": 2985,
-        "exteriorColor": "Capri Blue",
+        "exteriorColor": "Blue",
         "interiorColor": "Blue",
         "seats": 7,
         "drivetrain": "AWD",
@@ -2215,7 +2118,7 @@
         "city": "Everett",
         "state": "WA",
         "zip": "98203",
-        "cpo": false,
+        "cpo": true,
         "oneOwner": false,
         "accidentFree": true,
         "accidentCount": 0,
@@ -2227,12 +2130,6 @@
         "firstSeenDate": "2026-12-04"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 74780,
-          "mileage": 2985,
-          "dealer": "Hyundai of Everett"
-        },
         {
           "date": "2026-12-24",
           "price": 74780,
@@ -2248,6 +2145,12 @@
         {
           "date": "2026-12-28",
           "price": 74780,
+          "mileage": 2985,
+          "dealer": "Hyundai of Everett"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 74580,
           "mileage": 2985,
           "dealer": "Hyundai of Everett"
         }
@@ -2286,12 +2189,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 40195,
-          "mileage": 23111,
-          "dealer": "Speck Ford of Prosser"
-        },
-        {
           "date": "2026-12-24",
           "price": 40195,
           "mileage": 23111,
@@ -2305,6 +2202,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 40195,
+          "mileage": 23111,
+          "dealer": "Speck Chevrolet of Prosser"
+        },
+        {
+          "date": "2026-12-30",
           "price": 40195,
           "mileage": 23111,
           "dealer": "Speck Chevrolet of Prosser"
@@ -2344,12 +2247,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 38588,
-          "mileage": 34419,
-          "dealer": "Ruddell Chevrolet"
-        },
-        {
           "date": "2026-12-24",
           "price": 38588,
           "mileage": 34419,
@@ -2366,6 +2263,12 @@
           "price": 38588,
           "mileage": 34419,
           "dealer": "Ruddell Chevrolet"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 38588,
+          "mileage": 34419,
+          "dealer": "Ruddell Chevrolet"
         }
       ]
     },
@@ -2377,14 +2280,14 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "2.5T",
-        "price": 42074,
+        "price": 41874,
         "mileage": 14775,
-        "exteriorColor": "Uyuni White",
-        "interiorColor": "Obsidian Black",
-        "seats": 5,
+        "exteriorColor": "White",
+        "interiorColor": "Black",
+        "seats": 7,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Lee Johnson Mazda of Seattle",
+        "dealer": "Mazda of Seattle",
         "officialBrandDealer": false,
         "city": "Seattle",
         "state": "WA",
@@ -2402,12 +2305,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 42074,
-          "mileage": 14775,
-          "dealer": "Hyundai of Everett"
-        },
-        {
           "date": "2026-12-24",
           "price": 42074,
           "mileage": 14775,
@@ -2424,6 +2321,12 @@
           "price": 42074,
           "mileage": 14775,
           "dealer": "Lee Johnson Mazda of Seattle"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 41874,
+          "mileage": 14775,
+          "dealer": "Mazda of Seattle"
         }
       ]
     },
@@ -2459,12 +2362,6 @@
         "firstSeenDate": "2026-12-08"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 32651,
-          "mileage": 45758,
-          "dealer": "BMW of Lynnwood"
-        },
         {
           "date": "2026-12-24",
           "price": 32651,
@@ -2512,12 +2409,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 43881,
-          "mileage": 19763,
-          "dealer": "Bruce Titus Port Orchard Ford"
-        },
-        {
           "date": "2026-12-24",
           "price": 43881,
           "mileage": 19763,
@@ -2531,6 +2422,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 43381,
+          "mileage": 19763,
+          "dealer": "Bruce Titus Port Orchard Ford"
+        },
+        {
+          "date": "2026-12-30",
           "price": 43381,
           "mileage": 19763,
           "dealer": "Bruce Titus Port Orchard Ford"
@@ -2549,32 +2446,26 @@
         "mileage": 22582,
         "exteriorColor": "Gray",
         "interiorColor": "Black",
-        "seats": 7,
+        "seats": 5,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
-        "dealer": "Titus Will Chevrolet Tacoma",
+        "dealer": "Titus-Will Chevrolet Tacoma",
         "officialBrandDealer": false,
         "city": "Tacoma",
         "state": "WA",
         "zip": "98444",
-        "cpo": true,
+        "cpo": false,
         "oneOwner": null,
         "accidentFree": null,
         "accidentCount": null,
         "usageType": "Not listed",
         "image": "https://retail.photos.vin/KMUHBDSB3NU075744-1.jpg",
         "photoCount": 6,
-        "url": "https://www.tituswillgmc.com/used-Olympia-2022-Genesis-GV80-+-KMUHBDSB3NU075744",
+        "url": "https://www.tituswillchevrolet.com/used-Parkland-2022-Genesis-GV80-+-KMUHBDSB3NU075744",
         "listedAt": "2026-12-09 00:00:00",
         "firstSeenDate": "2026-12-12"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 34630,
-          "mileage": 22582,
-          "dealer": "Titus-Will Chevrolet"
-        },
         {
           "date": "2026-12-24",
           "price": 34630,
@@ -2592,6 +2483,12 @@
           "price": 34630,
           "mileage": 22582,
           "dealer": "Titus Will Chevrolet Tacoma"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 34630,
+          "mileage": 22582,
+          "dealer": "Titus-Will Chevrolet Tacoma"
         }
       ]
     },
@@ -2603,7 +2500,7 @@
         "make": "Genesis",
         "model": "GV80",
         "trim": "3.5T Prestige Signature",
-        "price": 44590,
+        "price": 43990,
         "mileage": 38900,
         "exteriorColor": "Blue",
         "interiorColor": "Black",
@@ -2628,12 +2525,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 44590,
-          "mileage": 38900,
-          "dealer": "Carvana"
-        },
-        {
           "date": "2026-12-24",
           "price": 44590,
           "mileage": 38900,
@@ -2648,6 +2539,12 @@
         {
           "date": "2026-12-28",
           "price": 44590,
+          "mileage": 38900,
+          "dealer": "Carvana"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 43990,
           "mileage": 38900,
           "dealer": "Carvana"
         }
@@ -2680,17 +2577,11 @@
         "usageType": "Personal Use",
         "image": "https://retail.photos.vin/KMUHCESC7MU070251-1.jpg",
         "photoCount": 25,
-        "url": "https://www.fordofkirkland.com/inventory/used-2021-genesis-gv80-3-5t-advanced-awd-4-door-suv-kmuhcesc7mu070251/",
+        "url": "https://hyundaiofkirkland.com/used/Genesis/2021-Genesis-GV80-near-seattle-wa-762aee07ac18193366ac5bbd2deb9b8b.htm",
         "listedAt": "2026-12-13 18:59:11",
         "firstSeenDate": "2026-12-16"
       },
       "observations": [
-        {
-          "date": "2026-12-22",
-          "price": 36191,
-          "mileage": 22802,
-          "dealer": "Ford of Kirkland"
-        },
         {
           "date": "2026-12-24",
           "price": 35991,
@@ -2708,6 +2599,12 @@
           "price": 36191,
           "mileage": 22815,
           "dealer": "Hyundai of Kirkland"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 36191,
+          "mileage": 22815,
+          "dealer": "Hyundai of Kirkland"
         }
       ]
     },
@@ -2718,12 +2615,12 @@
         "year": 2022,
         "make": "Genesis",
         "model": "GV80",
-        "trim": "3.5T Prestige Signature",
+        "trim": "3.5T",
         "price": 36611,
         "mileage": 68811,
-        "exteriorColor": "Melbourne Gray",
-        "interiorColor": "Black/Black",
-        "seats": 4,
+        "exteriorColor": "Gray",
+        "interiorColor": "Black",
+        "seats": 7,
         "drivetrain": "AWD",
         "powertrain": "Gasoline",
         "dealer": "Vancouver Toyota",
@@ -2744,12 +2641,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 36611,
-          "mileage": 68811,
-          "dealer": "Vancouver Toyota"
-        },
-        {
           "date": "2026-12-24",
           "price": 36611,
           "mileage": 68811,
@@ -2763,6 +2654,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 36611,
+          "mileage": 68811,
+          "dealer": "Vancouver Toyota"
+        },
+        {
+          "date": "2026-12-30",
           "price": 36611,
           "mileage": 68811,
           "dealer": "Vancouver Toyota"
@@ -2802,12 +2699,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-22",
-          "price": 74888,
-          "mileage": 3533,
-          "dealer": "Infiniti of Lynnwood"
-        },
-        {
           "date": "2026-12-24",
           "price": 75088,
           "mileage": 3533,
@@ -2821,6 +2712,12 @@
         },
         {
           "date": "2026-12-28",
+          "price": 74888,
+          "mileage": 3590,
+          "dealer": "Infiniti of Lynnwood"
+        },
+        {
+          "date": "2026-12-30",
           "price": 74888,
           "mileage": 3590,
           "dealer": "Infiniti of Lynnwood"
