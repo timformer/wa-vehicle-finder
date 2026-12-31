@@ -1,15 +1,7 @@
 {
   "retentionDays": 7,
-  "updatedAt": "2026-12-30T20:22:22.141862+00:00",
+  "updatedAt": "2026-12-31T17:11:05.657798+00:00",
   "snapshots": [
-    {
-      "date": "2026-12-24",
-      "vins": [
-        "7JDDA3VL3TG060621",
-        "7JDE23VK5SG000718",
-        "7JDEV3VK9SG010031"
-      ]
-    },
     {
       "date": "2026-12-25",
       "vins": [
@@ -52,6 +44,13 @@
         "7JDE23VK5SG000718",
         "7JDEV3VK9SG010031"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "vins": [
+        "7JDE23VK5SG000718",
+        "7JDEV3VK9SG010031"
+      ]
     }
   ],
   "vehicles": {
@@ -88,12 +87,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-24",
-          "price": 55888,
-          "mileage": 25698,
-          "dealer": "Volvo Cars Bellevue"
-        },
-        {
           "date": "2026-12-25",
           "price": 56088,
           "mileage": 25698,
@@ -125,6 +118,12 @@
         },
         {
           "date": "2026-12-30",
+          "price": 56088,
+          "mileage": 25698,
+          "dealer": "Volvo Cars Bellevue"
+        },
+        {
+          "date": "2026-12-31",
           "price": 56088,
           "mileage": 25698,
           "dealer": "Volvo Cars Bellevue"
@@ -164,12 +163,6 @@
       },
       "observations": [
         {
-          "date": "2026-12-24",
-          "price": 82140,
-          "mileage": 78,
-          "dealer": "Volvo Cars of Tacoma at Fife"
-        },
-        {
           "date": "2026-12-25",
           "price": 82140,
           "mileage": 78,
@@ -201,6 +194,12 @@
         },
         {
           "date": "2026-12-30",
+          "price": 82140,
+          "mileage": 78,
+          "dealer": "Volvo Cars of Tacoma at Fife"
+        },
+        {
+          "date": "2026-12-31",
           "price": 82140,
           "mileage": 78,
           "dealer": "Volvo Cars of Tacoma at Fife"
@@ -239,12 +238,6 @@
         "firstSeenDate": "2026-09-19"
       },
       "observations": [
-        {
-          "date": "2026-12-24",
-          "price": 80388,
-          "mileage": 8299,
-          "dealer": "Volvo Cars Bellevue"
-        },
         {
           "date": "2026-12-25",
           "price": 80088,
